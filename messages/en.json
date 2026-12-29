@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "siteTitle": "Ortopèdia Soler · Girona — Over 50 years caring for your mobility",
+    "siteDescription": "Technical orthopedics in Girona. Custom CAD-CAM prostheses, orthoses, wheelchairs, homecare beds, and personalized clinical advice."
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "services": "Clinical Services",
+    "about": "About Us",
+    "contact": "Contact & Appointments",
+    "skipToContent": "Skip to main content"
+  },
+  "theme": {
+    "toggleLabel": "Toggle light/dark theme",
+    "light": "Light mode",
+    "dark": "Dark mode",
+    "system": "System"
+  },
+  "lang": {
+    "label": "Language",
+    "ca": "Catalan",
+    "es": "Spanish",
+    "en": "English",
+    "fr": "French"
+  },
+  "home": {
+    "badge": "Over 50 years in Girona · 3rd Generation",
+    "heroTitle": "Advanced orthopedic technology with personal, human care",
+    "heroSubtitle": "Specialists in custom prostheses, orthoses, mobility, and home adaptation. Comprehensive support in-store, at hospitals, and in care homes.",
+    "ctaCatalog": "Explore catalog",
+    "ctaAppointment": "Request appointment or quote",
+    "solutionsTitle": "Solutions for every need",
+    "solutionsSubtitle": "Find the right assistive technology guided by our certified prosthetists and orthotists.",
+    "servicesTitle": "Specialized clinical services",
+    "servicesSubtitle": "Otto Bock certified for C-Leg, Genium, and myoelectric systems, CAD-CAM design, and Laser Posture alignment.",
+    "featuredTitle": "Featured products",
+    "viewAll": "View all",
+    "trustTitle": "Why trust Ortopèdia Soler",
+    "trust1Title": "50+ years of experience",
+    "trust1Desc": "Family business founded by Narcís Soler Tomàs, now led by the third generation.",
+    "trust2Title": "Home & hospital visits",
+    "trust2Desc": "We visit and fit solutions directly at hospitals, care residences, and private homes.",
+    "trust3Title": "Social commitment",
+    "trust3Desc": "International solidarity collaboration in wheelchair recycling and prosthetic training."
+  },
+  "catalog": {
+    "title": "Product Catalog",
+    "subtitle": "Mobility, homecare, bathroom safety, orthoses, and accessories selected by our specialists.",
+    "searchPlaceholder": "Search wheelchair, scooter, bed, crutch...",
+    "allCategories": "All categories",
+    "allBrands": "All brands",
+    "clearFilters": "Clear filters",
+    "showMore": "Show more products ({remaining} remaining)",
+    "resultsCount": "{count} products found",
+    "noResults": "No products matched your criteria.",
+    "quoteOnly": "Quote on request / Clinical advice",
+    "viewProduct": "View details",
+    "backToCatalog": "Back to catalog",
+    "specsTitle": "Technical specifications",
+    "requestQuote": "Request quote or appointment",
+    "callSpecialist": "Call a specialist",
+    "medicalNotice": "Medical device / assistive equipment: we recommend a personalized assessment by a certified orthotist. This information does not replace medical prescription.",
+    "machineTranslationNotice": "Automatically translated using an orthopedic glossary. For clinical or technical questions, please contact our team."
+  },
+  "services": {
+    "title": "Clinical Services & Technical Orthopedics",
+    "subtitle": "Custom fabrication and fitting powered by state-of-the-art orthopedic technology.",
+    "processTitle": "Our care pathway",
+    "step1": "1. Clinical assessment",
+    "step2": "2. Measurements / CAD-CAM",
+    "step3": "3. Fitting & alignment",
+    "step4": "4. Ongoing follow-up"
+  },
+  "contact": {
+    "title": "Contact & Appointments",
+    "subtitle": "Visit us in Girona or send your inquiry. We will assist you with no obligation.",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hoursLabel": "Opening hours",
+    "formTitle": "Send us your inquiry",
+    "nameLabel": "Full name",
+    "emailInputLabel": "Email address",
+    "phoneInputLabel": "Phone (optional)",
+    "productLabel": "Product or service of interest (optional)",
+    "messageLabel": "How can we help you?",
+    "privacyWarning": "For your privacy (GDPR Art. 9), please DO NOT include detailed medical diagnoses, clinical reports, or prescriptions in this form.",
+    "consentLabel": "I have read and accept the privacy policy to process my inquiry.",
+    "submit": "Send inquiry",
+    "sending": "Sending...",
+    "success": "Inquiry received. Our team will get back to you shortly.",
+    "error": "Could not send inquiry. Please check your details or call us at +34 972 20 84 45.",
+    "mapFacadeTitle": "Location map in Girona (Bernat Boades, 15-17)",
+    "mapFacadeButton": "Load interactive map (Google Maps)",
+    "mapFacadeNote": "To protect your privacy, the interactive map is only loaded upon request."
+  },
+  "cookies": {
+    "title": "Cookie & privacy settings",
+    "description": "We only use strictly necessary technical cookies (language and theme). Third-party content is never loaded without your consent.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "configure": "Configure",
+    "footerLink": "Cookie settings"
+  },
+  "footer": {
+    "tagline": "Technical orthopedics and mobility aids in Girona for over 50 years.",
+    "legalTitle": "Legal information",
+    "legal": "Legal Notice",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "accessibility": "Accessibility",
+    "healthNotice": "Licensed orthopedic health establishment (E.4). Published information is for guidance only and does not replace professional medical advice.",
+    "rights": "All rights reserved."
+  }
+}

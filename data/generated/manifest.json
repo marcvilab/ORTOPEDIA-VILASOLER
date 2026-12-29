@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "2026-12-29T18-20-16-635Z",
+  "generatedAt": "2026-12-29T18:20:16.674Z",
+  "lastSuccessfulSyncAt": "2026-12-29T18:20:16.674Z",
+  "sourceBaseUrl": "https://www.ortopediasoler.cat",
+  "glossaryVersion": "1.0.0",
+  "counts": {
+    "totalActive": 196,
+    "pendingRemoval": 0,
+    "archived": 0,
+    "categories": 27,
+    "services": 6
+  },
+  "checksum": "6320381946ea640cd60ebd74fd308298e6cee79a6d9a105cd752c41891a81c70"
+}

@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "siteTitle": "Ortopèdia Soler · Gérone — Plus de 50 ans au service de votre mobilité",
+    "siteDescription": "Orthopédie technique à Gérone. Prothèses sur mesure CAD-CAM, orthèses, fauteuils roulants, lits médicalisés et conseil clinique personnalisé."
+  },
+  "nav": {
+    "home": "Accueil",
+    "catalog": "Catalogue",
+    "services": "Services Cliniques",
+    "about": "À propos",
+    "contact": "Contact & Rendez-vous",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "theme": {
+    "toggleLabel": "Changer le thème clair/sombre",
+    "light": "Mode clair",
+    "dark": "Mode sombre",
+    "system": "Système"
+  },
+  "lang": {
+    "label": "Langue",
+    "ca": "Catalan",
+    "es": "Espagnol",
+    "en": "Anglais",
+    "fr": "Français"
+  },
+  "home": {
+    "badge": "Plus de 50 ans à Gérone · 3e Génération",
+    "heroTitle": "Technologie orthopédique de pointe avec un accompagnement humain",
+    "heroSubtitle": "Spécialistes en prothèses sur mesure, orthèses, mobilité et aménagement du domicile. Suivi complet en magasin, à l'hôpital et en résidence.",
+    "ctaCatalog": "Explorer le catalogue",
+    "ctaAppointment": "Demander un rendez-vous ou devis",
+    "solutionsTitle": "Des solutions pour chaque besoin",
+    "solutionsSubtitle": "Trouvez l'aide technique adaptée grâce aux conseils de nos orthoprothésistes certifiés.",
+    "servicesTitle": "Services cliniques spécialisés",
+    "servicesSubtitle": "Certifiés Otto Bock pour les systèmes C-Leg, Genium et myoélectriques, conception CAD-CAM et alignement Laser Posture.",
+    "featuredTitle": "Produits phares",
+    "viewAll": "Tout voir",
+    "trustTitle": "Pourquoi choisir Ortopèdia Soler",
+    "trust1Title": "+50 ans d'expérience",
+    "trust1Desc": "Entreprise familiale fondée par Narcís Soler Tomàs, aujourd'hui dirigée par la troisième génération.",
+    "trust2Title": "Visites à domicile et hôpitaux",
+    "trust2Desc": "Nous intervenons directement dans les hôpitaux, maisons de retraite et domiciles privés.",
+    "trust3Title": "Engagement social",
+    "trust3Desc": "Collaboration solidaire internationale pour le recyclage de fauteuils et la formation prothétique."
+  },
+  "catalog": {
+    "title": "Catalogue de produits",
+    "subtitle": "Solutions de mobilité, repos, salle de bain, orthèses et accessoires sélectionnés par nos spécialistes.",
+    "searchPlaceholder": "Rechercher fauteuil roulant, scooter, lit, béquille...",
+    "allCategories": "Toutes les catégories",
+    "allBrands": "Toutes les marques",
+    "clearFilters": "Effacer les filtres",
+    "showMore": "Afficher plus de produits ({remaining} restants)",
+    "resultsCount": "{count} produits trouvés",
+    "noResults": "Aucun produit ne correspond à ces critères.",
+    "quoteOnly": "Sur devis / Conseil clinique",
+    "viewProduct": "Voir la fiche",
+    "backToCatalog": "Retour au catalogue",
+    "specsTitle": "Caractéristiques techniques",
+    "requestQuote": "Demander un devis ou rendez-vous",
+    "callSpecialist": "Appeler un spécialiste",
+    "medicalNotice": "Dispositif médical / aide technique : nous recommandons l'évaluation personnalisée d'un orthoprothésiste. Ces informations ne remplacent pas une prescription médicale.",
+    "machineTranslationNotice": "Fiche traduite automatiquement avec un glossaire orthopédique. Pour toute question clinique, contactez notre équipe."
+  },
+  "services": {
+    "title": "Services Cliniques et Orthopédie Technique",
+    "subtitle": "Fabrication et adaptation sur mesure grâce aux technologies orthopédiques les plus avancées.",
+    "processTitle": "Notre parcours de soins",
+    "step1": "1. Évaluation clinique",
+    "step2": "2. Prise de mesures / CAD-CAM",
+    "step3": "3. Essayage et alignement",
+    "step4": "4. Suivi continu"
+  },
+  "contact": {
+    "title": "Contact et Prise de Rendez-vous",
+    "subtitle": "Rendez-nous visite à Gérone ou envoyez-nous votre demande sans engagement.",
+    "addressLabel": "Adresse",
+    "phoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "hoursLabel": "Horaires",
+    "formTitle": "Envoyez-nous votre demande",
+    "nameLabel": "Nom et prénom",
+    "emailInputLabel": "Adresse e-mail",
+    "phoneInputLabel": "Téléphone (facultatif)",
+    "productLabel": "Produit ou service concerné (facultatif)",
+    "messageLabel": "Comment pouvons-nous vous aider ?",
+    "privacyWarning": "Pour votre vie privée (RGPD art. 9), veuillez NE PAS inclure de diagnostics médicaux détaillés, rapports cliniques ou ordonnances dans ce formulaire.",
+    "consentLabel": "J'ai lu et j'accepte la politique de confidentialité pour le traitement de ma demande.",
+    "submit": "Envoyer la demande",
+    "sending": "Envoi en cours...",
+    "success": "Demande reçue avec succès. Notre équipe vous contactera rapidement.",
+    "error": "Impossible d'envoyer la demande. Veuillez vérifier vos informations ou appeler le +34 972 20 84 45.",
+    "mapFacadeTitle": "Plan d'accès à Gérone (Bernat Boades, 15-17)",
+    "mapFacadeButton": "Charger la carte interactive (Google Maps)",
+    "mapFacadeNote": "Pour protéger votre vie privée, la carte interactive n'est chargée qu'à votre demande."
+  },
+  "cookies": {
+    "title": "Paramètres des cookies et confidentialité",
+    "description": "Nous utilisons uniquement des cookies techniques indispensables (langue et thème). Aucun contenu tiers n'est activé sans votre consentement.",
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "configure": "Configurer",
+    "footerLink": "Gérer les cookies"
+  },
+  "footer": {
+    "tagline": "Orthopédie technique et aides à la mobilité à Gérone depuis plus de 50 ans.",
+    "legalTitle": "Informations légales",
+    "legal": "Mentions Légales",
+    "privacy": "Confidentialité",
+    "cookies": "Cookies",
+    "accessibility": "Accessibilité",
+    "healthNotice": "Établissement de santé orthopédique (E.4). Les informations publiées sont indicatives et ne remplacent pas l'avis d'un professionnel de santé.",
+    "rights": "Tous droits réservés."
+  }
+}

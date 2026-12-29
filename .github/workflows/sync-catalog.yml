@@ -1,0 +1,44 @@
+name: Sync Catalog (Ortopedia Soler)
+
+on:
+  schedule:
+    - cron: '30 3 * * *' # Diari a les 03:30 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Run resilient catalog sync
+        env:
+          SOURCE_BASE_URL: https://www.ortopediasoler.cat
+          TRANSLATION_PROVIDER: ${{ vars.TRANSLATION_PROVIDER || 'mock' }}
+          TRANSLATION_API_KEY: ${{ secrets.TRANSLATION_API_KEY }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          HEALTHCHECK_PING_URL: ${{ secrets.HEALTHCHECK_PING_URL }}
+        run: npx tsx scripts/sync/run-sync.ts
+      - name: Validate generated catalog
+        run: npx tsx scripts/validate-data.ts
+      - name: Commit updated data if changed
+        run: |
+          git config user.name "ortopedia-sync-bot"
+          git config user.email "sync-bot@ortopediasoler.cat"
+          git add data/ public/media/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(sync): update catalog snapshot"
+            git push
+          else
+            echo "No catalog changes detected."
+          fi

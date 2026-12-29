@@ -1,0 +1,57 @@
+name: Canary Source Audit (Ortopedia Soler)
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Dilluns a les 06:00 UTC (setmanal)
+  workflow_dispatch:
+
+concurrency:
+  group: canary-source-audit
+  cancel-in-progress: true
+
+jobs:
+  canary-audit:
+    name: Dry-run source DOM & availability check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - run: npm ci
+
+      - name: Audit https://www.ortopediasoler.cat (dry-run)
+        env:
+          DRY_RUN: 'true'
+        run: |
+          npx tsx scripts/sync/audit-source.ts --dry-run
+          node -e '
+            const fs = require("node:fs");
+            const report = JSON.parse(fs.readFileSync("docs/audit-source.json", "utf8"));
+            if (report.caHome?.status !== 200 || report.esHome?.status !== 200) {
+              console.error("Source site returned non-200 status:", report.caHome?.status, report.esHome?.status);
+              process.exit(1);
+            }
+            if (!Array.isArray(report.categoryUrls) || report.categoryUrls.length === 0) {
+              console.error("No category URLs discovered — possible DOM change.");
+              process.exit(1);
+            }
+            if (!report.sampleCategoryInfo?.productCountOnPage || report.sampleCategoryInfo.productCountOnPage === 0) {
+              console.error("No products found on sample category page — possible DOM selector change.");
+              process.exit(1);
+            }
+            if (report.sampleProductInfo?.status !== 200 || !report.sampleProductInfo?.title) {
+              console.error("Sample product page failed or missing title — possible DOM change.");
+              process.exit(1);
+            }
+            console.log("Canary audit PASSED:", {
+              categories: report.categoryUrls.length,
+              sampleProducts: report.sampleCategoryInfo.productCountOnPage,
+              sampleProductTitle: report.sampleProductInfo.title,
+            });
+          '

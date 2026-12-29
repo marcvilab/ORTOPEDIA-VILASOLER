@@ -1,0 +1,146 @@
+{
+  "version": "1.0.0",
+  "doNotTranslate": [
+    "Ortopèdia Soler",
+    "Otto Bock",
+    "Ottobock",
+    "C-Leg",
+    "Genium",
+    "Anita",
+    "Invacare",
+    "Sunrise Medical",
+    "Breezy",
+    "CAD-CAM",
+    "Laser Posture",
+    "Girona",
+    "Bernat Boades"
+  ],
+  "terms": [
+    {
+      "ca": "òrtesi",
+      "es": "órtesis",
+      "en": "orthosis",
+      "fr": "orthèse"
+    },
+    {
+      "ca": "òrtesis",
+      "es": "órtesis",
+      "en": "orthoses",
+      "fr": "orthèses"
+    },
+    {
+      "ca": "pròtesi",
+      "es": "prótesis",
+      "en": "prosthesis",
+      "fr": "prothèse"
+    },
+    {
+      "ca": "pròtesis",
+      "es": "prótesis",
+      "en": "prostheses",
+      "fr": "prothèses"
+    },
+    {
+      "ca": "cadira de rodes",
+      "es": "silla de ruedas",
+      "en": "wheelchair",
+      "fr": "fauteuil roulant"
+    },
+    {
+      "ca": "cadira de rodes elèctrica",
+      "es": "silla de ruedas eléctrica",
+      "en": "electric wheelchair",
+      "fr": "fauteuil roulant électrique"
+    },
+    {
+      "ca": "crosses",
+      "es": "muletas",
+      "en": "crutches",
+      "fr": "béquilles"
+    },
+    {
+      "ca": "caminador",
+      "es": "andador",
+      "en": "walker",
+      "fr": "déambulateur"
+    },
+    {
+      "ca": "rollator",
+      "es": "rollator",
+      "en": "rollator",
+      "fr": "rollator"
+    },
+    {
+      "ca": "llit articulat",
+      "es": "cama articulada",
+      "en": "adjustable medical bed",
+      "fr": "lit médicalisé articulé"
+    },
+    {
+      "ca": "matalàs antiescares",
+      "es": "colchón antiescaras",
+      "en": "pressure-relief mattress",
+      "fr": "matelas anti-escarres"
+    },
+    {
+      "ca": "grua de transferència",
+      "es": "grúa de transferencia",
+      "en": "patient hoist",
+      "fr": "lève-personne"
+    },
+    {
+      "ca": "cadira de dutxa",
+      "es": "silla de ducha",
+      "en": "shower chair",
+      "fr": "chaise de douche"
+    },
+    {
+      "ca": "sedestació",
+      "es": "sedestación",
+      "en": "seating",
+      "fr": "position assise"
+    },
+    {
+      "ca": "bipedestació",
+      "es": "bipedestación",
+      "en": "standing",
+      "fr": "verticalisation"
+    },
+    {
+      "ca": "plantilles a mida",
+      "es": "plantillas a medida",
+      "en": "custom orthotic insoles",
+      "fr": "semelles orthopédiques sur mesure"
+    },
+    {
+      "ca": "mastectomia",
+      "es": "mastectomía",
+      "en": "mastectomy",
+      "fr": "mastectomie"
+    },
+    {
+      "ca": "pressoteràpia",
+      "es": "presoterapia",
+      "en": "pressotherapy",
+      "fr": "pressothérapie"
+    },
+    {
+      "ca": "mobilitat",
+      "es": "movilidad",
+      "en": "mobility",
+      "fr": "mobilité"
+    },
+    {
+      "ca": "descans",
+      "es": "descanso",
+      "en": "rest & homecare",
+      "fr": "repos & confort"
+    },
+    {
+      "ca": "bany",
+      "es": "baño",
+      "en": "bathroom safety",
+      "fr": "salle de bain"
+    }
+  ]
+}

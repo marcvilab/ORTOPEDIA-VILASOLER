@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+tsconfig.tsbuildinfo
+data/.sync.lock
+data/.staging-sync/
+data/backups/
+playwright-report/
+test-results/

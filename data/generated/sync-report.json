@@ -1,0 +1,21 @@
+{
+  "runId": "2026-12-29T18-20-16-635Z",
+  "finishedAt": "2026-12-29T18:20:16.674Z",
+  "scrapeStats": {
+    "requests": 291,
+    "errors": 0,
+    "errorRatio": 0
+  },
+  "translationStats": {
+    "charsTranslated": 3136,
+    "cacheHits": 1366,
+    "cacheMisses": 23
+  },
+  "counts": {
+    "totalActive": 196,
+    "pendingRemoval": 0,
+    "archived": 0,
+    "categories": 27,
+    "services": 6
+  }
+}

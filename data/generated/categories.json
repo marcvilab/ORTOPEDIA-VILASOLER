@@ -1,0 +1,704 @@
+[
+  {
+    "id": "cat-2",
+    "cmsId": "2",
+    "parentId": null,
+    "slugs": {
+      "ca": "2-mobilitat",
+      "es": "2-movilidad",
+      "en": "2-mobility",
+      "fr": "2-mobilite"
+    },
+    "name": {
+      "ca": "MOBILITAT",
+      "es": "Movilidad",
+      "en": "Mobility",
+      "fr": "Mobilité"
+    },
+    "description": {
+      "ca": "MOBILITAT",
+      "es": "Movilidad",
+      "en": "Mobility",
+      "fr": "Mobilité"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/2-mobilitat",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/2-movilidad",
+    "order": 0
+  },
+  {
+    "id": "cat-3",
+    "cmsId": "3",
+    "parentId": null,
+    "slugs": {
+      "ca": "3-descans",
+      "es": "3-descanso",
+      "en": "3-rest-homecare",
+      "fr": "3-repos-confort"
+    },
+    "name": {
+      "ca": "DESCANS",
+      "es": "Descanso",
+      "en": "Rest & homecare",
+      "fr": "Repos & confort"
+    },
+    "description": {
+      "ca": "DESCANS",
+      "es": "Descanso",
+      "en": "Rest & homecare",
+      "fr": "Repos & confort"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/3-descans",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/3-descanso",
+    "order": 1
+  },
+  {
+    "id": "cat-4",
+    "cmsId": "4",
+    "parentId": null,
+    "slugs": {
+      "ca": "4-bany",
+      "es": "4-bano",
+      "en": "4-bathroom-safety",
+      "fr": "4-salle-de-bain"
+    },
+    "name": {
+      "ca": "BANY",
+      "es": "Baño",
+      "en": "Bathroom safety",
+      "fr": "Salle de bain"
+    },
+    "description": {
+      "ca": "BANY",
+      "es": "Baño",
+      "en": "Bathroom safety",
+      "fr": "Salle de bain"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/4-banys",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/4-bano",
+    "order": 2
+  },
+  {
+    "id": "cat-8",
+    "cmsId": "8",
+    "parentId": null,
+    "slugs": {
+      "ca": "8-ortesis",
+      "es": "8-ortesis",
+      "en": "8-ortesis",
+      "fr": "8-ortesis"
+    },
+    "name": {
+      "ca": "ÒRTESIS",
+      "es": "ÒRTESIS",
+      "en": "ÒRTESIS",
+      "fr": "ÒRTESIS"
+    },
+    "description": {
+      "ca": "ÒRTESIS",
+      "es": "ÒRTESIS",
+      "en": "ÒRTESIS",
+      "fr": "ÒRTESIS"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/8-esportius",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/8-ortesis",
+    "order": 3
+  },
+  {
+    "id": "cat-9",
+    "cmsId": "9",
+    "parentId": null,
+    "slugs": {
+      "ca": "9-complements",
+      "es": "9-complements",
+      "en": "9-complements",
+      "fr": "9-complements"
+    },
+    "name": {
+      "ca": "COMPLEMENTS",
+      "es": "COMPLEMENTS",
+      "en": "COMPLEMENTS",
+      "fr": "COMPLEMENTS"
+    },
+    "description": {
+      "ca": "COMPLEMENTS",
+      "es": "COMPLEMENTS",
+      "en": "COMPLEMENTS",
+      "fr": "COMPLEMENTS"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/9-complements",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/9-complementos",
+    "order": 4
+  },
+  {
+    "id": "cat-38",
+    "cmsId": "38",
+    "parentId": null,
+    "slugs": {
+      "ca": "38-material-esportiu",
+      "es": "38-material-esportiu",
+      "en": "38-material-esportiu",
+      "fr": "38-material-esportiu"
+    },
+    "name": {
+      "ca": "MATERIAL ESPORTIU",
+      "es": "MATERIAL ESPORTIU",
+      "en": "MATERIAL ESPORTIU",
+      "fr": "MATERIAL ESPORTIU"
+    },
+    "description": {
+      "ca": "MATERIAL ESPORTIU",
+      "es": "MATERIAL ESPORTIU",
+      "en": "MATERIAL ESPORTIU",
+      "fr": "MATERIAL ESPORTIU"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/38-material-esportiu",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/38-material-deportivo",
+    "order": 5
+  },
+  {
+    "id": "cat-13",
+    "cmsId": "13",
+    "parentId": null,
+    "slugs": {
+      "ca": "13-scooters",
+      "es": "13-scooters",
+      "en": "13-scooters",
+      "fr": "13-scooters"
+    },
+    "name": {
+      "ca": "Scooters",
+      "es": "Scooters",
+      "en": "Scooters",
+      "fr": "Scooters"
+    },
+    "description": {
+      "ca": "Scooters",
+      "es": "Scooters",
+      "en": "Scooters",
+      "fr": "Scooters"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/13-scooter",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/13-scooter",
+    "order": 6
+  },
+  {
+    "id": "cat-14",
+    "cmsId": "14",
+    "parentId": null,
+    "slugs": {
+      "ca": "14-cadira-rodes",
+      "es": "14-cadira-rodes",
+      "en": "14-cadira-rodes",
+      "fr": "14-cadira-rodes"
+    },
+    "name": {
+      "ca": "Cadira Rodes",
+      "es": "Cadira Rodes",
+      "en": "Cadira Rodes",
+      "fr": "Cadira Rodes"
+    },
+    "description": {
+      "ca": "Cadira Rodes",
+      "es": "Cadira Rodes",
+      "en": "Cadira Rodes",
+      "fr": "Cadira Rodes"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/14-cadira-rodes",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/14-sillas-de-ruedas",
+    "order": 7
+  },
+  {
+    "id": "cat-15",
+    "cmsId": "15",
+    "parentId": null,
+    "slugs": {
+      "ca": "15-cadira-rodes-electrica",
+      "es": "15-cadira-rodes-electrica",
+      "en": "15-cadira-rodes-electrica",
+      "fr": "15-cadira-rodes-electrica"
+    },
+    "name": {
+      "ca": "Cadira rodes elèctrica",
+      "es": "Cadira rodes elèctrica",
+      "en": "Cadira rodes elèctrica",
+      "fr": "Cadira rodes elèctrica"
+    },
+    "description": {
+      "ca": "Cadira rodes elèctrica",
+      "es": "Cadira rodes elèctrica",
+      "en": "Cadira rodes elèctrica",
+      "fr": "Cadira rodes elèctrica"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/15-cadira-rodes-electrica",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/15-sillas-de-ruedas-electrica",
+    "order": 8
+  },
+  {
+    "id": "cat-16",
+    "cmsId": "16",
+    "parentId": null,
+    "slugs": {
+      "ca": "16-cadira-rodes-infantil",
+      "es": "16-cadira-rodes-infantil",
+      "en": "16-cadira-rodes-infantil",
+      "fr": "16-cadira-rodes-infantil"
+    },
+    "name": {
+      "ca": "Cadira rodes infantil",
+      "es": "Cadira rodes infantil",
+      "en": "Cadira rodes infantil",
+      "fr": "Cadira rodes infantil"
+    },
+    "description": {
+      "ca": "Cadira rodes infantil",
+      "es": "Cadira rodes infantil",
+      "en": "Cadira rodes infantil",
+      "fr": "Cadira rodes infantil"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/16-cadira-rodes-infantil",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/16-silla-de-ruedas-infantil",
+    "order": 9
+  },
+  {
+    "id": "cat-18",
+    "cmsId": "18",
+    "parentId": null,
+    "slugs": {
+      "ca": "18-crosses-i-bastons",
+      "es": "18-muletas-i-bastons",
+      "en": "18-crutches-i-bastons",
+      "fr": "18-bequilles-i-bastons"
+    },
+    "name": {
+      "ca": "Crosses i bastons",
+      "es": "Muletas i bastons",
+      "en": "Crutches i bastons",
+      "fr": "Béquilles i bastons"
+    },
+    "description": {
+      "ca": "Crosses i bastons",
+      "es": "Muletas i bastons",
+      "en": "Crutches i bastons",
+      "fr": "Béquilles i bastons"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/18-crosses-i-bastons",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/18-muletas-y-bastones",
+    "order": 10
+  },
+  {
+    "id": "cat-19",
+    "cmsId": "19",
+    "parentId": null,
+    "slugs": {
+      "ca": "19-accessoris",
+      "es": "19-accessoris",
+      "en": "19-accessoris",
+      "fr": "19-accessoris"
+    },
+    "name": {
+      "ca": "Accessoris",
+      "es": "Accessoris",
+      "en": "Accessoris",
+      "fr": "Accessoris"
+    },
+    "description": {
+      "ca": "Accessoris",
+      "es": "Accessoris",
+      "en": "Accessoris",
+      "fr": "Accessoris"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/19-accessoris",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/19-accesorios",
+    "order": 11
+  },
+  {
+    "id": "cat-20",
+    "cmsId": "20",
+    "parentId": null,
+    "slugs": {
+      "ca": "20-llits",
+      "es": "20-llits",
+      "en": "20-llits",
+      "fr": "20-llits"
+    },
+    "name": {
+      "ca": "Llits",
+      "es": "Llits",
+      "en": "Llits",
+      "fr": "Llits"
+    },
+    "description": {
+      "ca": "Llits",
+      "es": "Llits",
+      "en": "Llits",
+      "fr": "Llits"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/20-llits",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/20-camas",
+    "order": 12
+  },
+  {
+    "id": "cat-21",
+    "cmsId": "21",
+    "parentId": null,
+    "slugs": {
+      "ca": "21-matalassos",
+      "es": "21-matalassos",
+      "en": "21-matalassos",
+      "fr": "21-matalassos"
+    },
+    "name": {
+      "ca": "Matalassos",
+      "es": "Matalassos",
+      "en": "Matalassos",
+      "fr": "Matalassos"
+    },
+    "description": {
+      "ca": "Matalassos",
+      "es": "Matalassos",
+      "en": "Matalassos",
+      "fr": "Matalassos"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/21-matalassos",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/21-colchones",
+    "order": 13
+  },
+  {
+    "id": "cat-22",
+    "cmsId": "22",
+    "parentId": null,
+    "slugs": {
+      "ca": "22-grues-i-elevadors",
+      "es": "22-grues-i-elevadors",
+      "en": "22-grues-i-elevadors",
+      "fr": "22-grues-i-elevadors"
+    },
+    "name": {
+      "ca": "Grues i elevadors",
+      "es": "Grues i elevadors",
+      "en": "Grues i elevadors",
+      "fr": "Grues i elevadors"
+    },
+    "description": {
+      "ca": "Grues i elevadors",
+      "es": "Grues i elevadors",
+      "en": "Grues i elevadors",
+      "fr": "Grues i elevadors"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/22-grues-i-elevadors",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/22-gruas-y-elevadores",
+    "order": 14
+  },
+  {
+    "id": "cat-23",
+    "cmsId": "23",
+    "parentId": null,
+    "slugs": {
+      "ca": "23-butaca",
+      "es": "23-butaca",
+      "en": "23-butaca",
+      "fr": "23-butaca"
+    },
+    "name": {
+      "ca": "Butaca",
+      "es": "Butaca",
+      "en": "Butaca",
+      "fr": "Butaca"
+    },
+    "description": {
+      "ca": "Butaca",
+      "es": "Butaca",
+      "en": "Butaca",
+      "fr": "Butaca"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/23-butaca",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/23-butacas",
+    "order": 15
+  },
+  {
+    "id": "cat-24",
+    "cmsId": "24",
+    "parentId": null,
+    "slugs": {
+      "ca": "24-accessoris",
+      "es": "24-accessoris",
+      "en": "24-accessoris",
+      "fr": "24-accessoris"
+    },
+    "name": {
+      "ca": "Accessoris",
+      "es": "Accessoris",
+      "en": "Accessoris",
+      "fr": "Accessoris"
+    },
+    "description": {
+      "ca": "Accessoris",
+      "es": "Accessoris",
+      "en": "Accessoris",
+      "fr": "Accessoris"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/24-accessoris",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/24-accesorios",
+    "order": 16
+  },
+  {
+    "id": "cat-25",
+    "cmsId": "25",
+    "parentId": null,
+    "slugs": {
+      "ca": "25-cadira-i-seient-de-dutxa",
+      "es": "25-cadira-i-seient-de-dutxa",
+      "en": "25-cadira-i-seient-de-dutxa",
+      "fr": "25-cadira-i-seient-de-dutxa"
+    },
+    "name": {
+      "ca": "Cadira i seient de dutxa",
+      "es": "Cadira i seient de dutxa",
+      "en": "Cadira i seient de dutxa",
+      "fr": "Cadira i seient de dutxa"
+    },
+    "description": {
+      "ca": "Cadira i seient de dutxa",
+      "es": "Cadira i seient de dutxa",
+      "en": "Cadira i seient de dutxa",
+      "fr": "Cadira i seient de dutxa"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/25-cadira-i-seient-de-dutxa",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/25-silla-i-asiento-de-ducha",
+    "order": 17
+  },
+  {
+    "id": "cat-26",
+    "cmsId": "26",
+    "parentId": null,
+    "slugs": {
+      "ca": "26-seient-i-banqueta-de-banyera",
+      "es": "26-seient-i-banqueta-de-banyera",
+      "en": "26-seient-i-banqueta-de-banyera",
+      "fr": "26-seient-i-banqueta-de-banyera"
+    },
+    "name": {
+      "ca": "Seient i banqueta de banyera",
+      "es": "Seient i banqueta de banyera",
+      "en": "Seient i banqueta de banyera",
+      "fr": "Seient i banqueta de banyera"
+    },
+    "description": {
+      "ca": "Seient i banqueta de banyera",
+      "es": "Seient i banqueta de banyera",
+      "en": "Seient i banqueta de banyera",
+      "fr": "Seient i banqueta de banyera"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/26-seient-i-banqueta-de-banyera",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/26-asiento-y-banqueta-de-banera-",
+    "order": 18
+  },
+  {
+    "id": "cat-27",
+    "cmsId": "27",
+    "parentId": null,
+    "slugs": {
+      "ca": "27-ajudes-vater",
+      "es": "27-ajudes-vater",
+      "en": "27-ajudes-vater",
+      "fr": "27-ajudes-vater"
+    },
+    "name": {
+      "ca": "Ajudes vàter",
+      "es": "Ajudes vàter",
+      "en": "Ajudes vàter",
+      "fr": "Ajudes vàter"
+    },
+    "description": {
+      "ca": "Ajudes vàter",
+      "es": "Ajudes vàter",
+      "en": "Ajudes vàter",
+      "fr": "Ajudes vàter"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/27-ajudes-vater",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/27-ayudas-wc",
+    "order": 19
+  },
+  {
+    "id": "cat-28",
+    "cmsId": "28",
+    "parentId": null,
+    "slugs": {
+      "ca": "28-barres",
+      "es": "28-barres",
+      "en": "28-barres",
+      "fr": "28-barres"
+    },
+    "name": {
+      "ca": "Barres",
+      "es": "Barres",
+      "en": "Barres",
+      "fr": "Barres"
+    },
+    "description": {
+      "ca": "Barres",
+      "es": "Barres",
+      "en": "Barres",
+      "fr": "Barres"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/28-barres",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/28-barras",
+    "order": 20
+  },
+  {
+    "id": "cat-29",
+    "cmsId": "29",
+    "parentId": null,
+    "slugs": {
+      "ca": "29-accessoris",
+      "es": "29-accessoris",
+      "en": "29-accessoris",
+      "fr": "29-accessoris"
+    },
+    "name": {
+      "ca": "Accessoris",
+      "es": "Accessoris",
+      "en": "Accessoris",
+      "fr": "Accessoris"
+    },
+    "description": {
+      "ca": "Accessoris",
+      "es": "Accessoris",
+      "en": "Accessoris",
+      "fr": "Accessoris"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/29-accessoris",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/29-accesorios",
+    "order": 21
+  },
+  {
+    "id": "cat-37",
+    "cmsId": "37",
+    "parentId": null,
+    "slugs": {
+      "ca": "37-cadires-wc",
+      "es": "37-cadires-wc",
+      "en": "37-cadires-wc",
+      "fr": "37-cadires-wc"
+    },
+    "name": {
+      "ca": "Cadires WC",
+      "es": "Cadires WC",
+      "en": "Cadires WC",
+      "fr": "Cadires WC"
+    },
+    "description": {
+      "ca": "Cadires WC",
+      "es": "Cadires WC",
+      "en": "Cadires WC",
+      "fr": "Cadires WC"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/37-cadires-wc",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/37-sillas-wc",
+    "order": 22
+  },
+  {
+    "id": "cat-30",
+    "cmsId": "30",
+    "parentId": null,
+    "slugs": {
+      "ca": "30-extremitat-superior",
+      "es": "30-extremitat-superior",
+      "en": "30-extremitat-superior",
+      "fr": "30-extremitat-superior"
+    },
+    "name": {
+      "ca": "Extremitat superior",
+      "es": "Extremitat superior",
+      "en": "Extremitat superior",
+      "fr": "Extremitat superior"
+    },
+    "description": {
+      "ca": "Extremitat superior",
+      "es": "Extremitat superior",
+      "en": "Extremitat superior",
+      "fr": "Extremitat superior"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/30-extremitat-superior",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/30-extremidad-superior",
+    "order": 23
+  },
+  {
+    "id": "cat-31",
+    "cmsId": "31",
+    "parentId": null,
+    "slugs": {
+      "ca": "31-extremitats-inferiors",
+      "es": "31-extremitats-inferiors",
+      "en": "31-extremitats-inferiors",
+      "fr": "31-extremitats-inferiors"
+    },
+    "name": {
+      "ca": "Extremitats inferiors",
+      "es": "Extremitats inferiors",
+      "en": "Extremitats inferiors",
+      "fr": "Extremitats inferiors"
+    },
+    "description": {
+      "ca": "Extremitats inferiors",
+      "es": "Extremitats inferiors",
+      "en": "Extremitats inferiors",
+      "fr": "Extremitats inferiors"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/31-extremitat-inferior",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/31-extremidad-inferior",
+    "order": 24
+  },
+  {
+    "id": "cat-32",
+    "cmsId": "32",
+    "parentId": null,
+    "slugs": {
+      "ca": "32-tronc",
+      "es": "32-tronc",
+      "en": "32-tronc",
+      "fr": "32-tronc"
+    },
+    "name": {
+      "ca": "Tronc",
+      "es": "Tronc",
+      "en": "Tronc",
+      "fr": "Tronc"
+    },
+    "description": {
+      "ca": "Tronc",
+      "es": "Tronc",
+      "en": "Tronc",
+      "fr": "Tronc"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/32-tronc",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/32-tronco",
+    "order": 25
+  },
+  {
+    "id": "cat-41",
+    "cmsId": "41",
+    "parentId": null,
+    "slugs": {
+      "ca": "41-pediatric",
+      "es": "41-pediatric",
+      "en": "41-pediatric",
+      "fr": "41-pediatric"
+    },
+    "name": {
+      "ca": "Pediàtric",
+      "es": "Pediàtric",
+      "en": "Pediàtric",
+      "fr": "Pediàtric"
+    },
+    "description": {
+      "ca": "Pediàtric",
+      "es": "Pediàtric",
+      "en": "Pediàtric",
+      "fr": "Pediàtric"
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/41-pediatric",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/41-pediatrico",
+    "order": 26
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "auditedAt": "2026-12-29T17:42:35.253Z",
+  "baseUrl": "https://www.ortopediasoler.cat",
+  "cmsGenerator": "PrestaShop",
+  "rendering": "SSR (XHTML 1.1 / PrestaShop, no JS required for catalog)",
+  "caHome": {
+    "status": 200,
+    "ms": 1102,
+    "headers": {
+      "contentType": "text/html; charset=utf-8",
+      "etag": null,
+      "lastModified": null
+    },
+    "linksCount": 42
+  },
+  "esHome": {
+    "status": 200,
+    "ms": 703,
+    "headers": {
+      "contentType": "text/html; charset=utf-8",
+      "etag": null,
+      "lastModified": null
+    },
+    "linksCount": 42
+  },
+  "hreflangs": [],
+  "categoryUrls": [
+    "http://www.ortopediasoler.cat/ca/1-home",
+    "http://www.ortopediasoler.cat/ca/2-mobilitat",
+    "http://www.ortopediasoler.cat/ca/3-descans",
+    "http://www.ortopediasoler.cat/ca/4-banys",
+    "http://www.ortopediasoler.cat/ca/8-esportius",
+    "http://www.ortopediasoler.cat/ca/9-complements",
+    "http://www.ortopediasoler.cat/ca/38-material-esportiu",
+    "https://www.ortopediasoler.cat/ca/13-scooter",
+    "https://www.ortopediasoler.cat/ca/4-banys",
+    "https://www.ortopediasoler.cat/ca/3-descans",
+    "https://www.ortopediasoler.cat/ca/2-mobilitat",
+    "http://www.ortopediasoler.cat/ca/353-cadira-infinityx.html",
+    "http://www.ortopediasoler.cat/ca/352-scooter-enzo.html",
+    "http://www.ortopediasoler.cat/ca/379-targeta-acreditativa-de-la-discapacitat.html",
+    "http://www.ortopediasoler.cat/ca/14-cadira-rodes",
+    "http://www.ortopediasoler.cat/ca/15-cadira-rodes-electrica",
+    "http://www.ortopediasoler.cat/ca/16-cadira-rodes-infantil",
+    "http://www.ortopediasoler.cat/ca/18-crosses-i-bastons",
+    "http://www.ortopediasoler.cat/ca/19-accessoris",
+    "http://www.ortopediasoler.cat/ca/13-scooter",
+    "http://www.ortopediasoler.cat/ca/20-llits",
+    "http://www.ortopediasoler.cat/ca/21-matalassos",
+    "http://www.ortopediasoler.cat/ca/22-grues-i-elevadors",
+    "http://www.ortopediasoler.cat/ca/23-butaca",
+    "http://www.ortopediasoler.cat/ca/24-accessoris",
+    "http://www.ortopediasoler.cat/ca/25-cadira-i-seient-de-dutxa",
+    "http://www.ortopediasoler.cat/ca/26-seient-i-banqueta-de-banyera",
+    "http://www.ortopediasoler.cat/ca/27-ajudes-vater",
+    "http://www.ortopediasoler.cat/ca/28-barres",
+    "http://www.ortopediasoler.cat/ca/29-accessoris",
+    "http://www.ortopediasoler.cat/ca/37-cadires-wc",
+    "http://www.ortopediasoler.cat/ca/30-extremitat-superior",
+    "http://www.ortopediasoler.cat/ca/31-extremitat-inferior",
+    "http://www.ortopediasoler.cat/ca/32-tronc",
+    "http://www.ortopediasoler.cat/ca/41-pediatric"
+  ],
+  "contentUrls": [
+    "http://www.ortopediasoler.cat/ca/content/6-protesis",
+    "http://www.ortopediasoler.cat/ca/content/7-ortesis",
+    "http://www.ortopediasoler.cat/ca/content/10-plantilles",
+    "http://www.ortopediasoler.cat/ca/content/8-masectomia-i-presoterapia",
+    "http://www.ortopediasoler.cat/ca/content/9-ortopedia-esportiva",
+    "http://www.ortopediasoler.cat/ca/content/11-coneixe-ns"
+  ],
+  "sampleCategoryInfo": {
+    "url": "http://www.ortopediasoler.cat/ca/2-mobilitat",
+    "status": 200,
+    "title": "MOBILITAT - Ortopèdia Soler",
+    "productCountOnPage": 3,
+    "sampleProducts": [
+      "http://www.ortopediasoler.cat/ca/scooter/312-scooter-eris.html",
+      "http://www.ortopediasoler.cat/ca/352-scooter-enzo.html",
+      "http://www.ortopediasoler.cat/ca/353-cadira-infinityx.html"
+    ],
+    "hasPagination": true
+  },
+  "sampleProductInfo": {
+    "url": "http://www.ortopediasoler.cat/ca/scooter/312-scooter-eris.html",
+    "status": 200,
+    "title": "Scooter ERIS",
+    "priceText": "",
+    "shortDesc": "Scooter compacte de 4 rodes per exteriors i de gran versalitat.",
+    "hasFullDesc": true,
+    "reference": "",
+    "images": [
+      "http://www.ortopediasoler.cat/312-702-large/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-702-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-703-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-704-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-705-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-706-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-707-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-708-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-709-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-710-medium/scooter-eris.jpg",
+      "http://www.ortopediasoler.cat/312-711-medium/scooter-eris.jpg"
+    ],
+    "langLinks": [
+      {
+        "title": "Español ",
+        "href": "http://www.ortopediasoler.cat/es/scooter/312-scooter-eris.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "svc-6",
+    "cmsId": "6",
+    "slugs": {
+      "ca": "6-protesis",
+      "es": "6-protesis",
+      "en": "6-prostheses",
+      "fr": "6-protheses"
+    },
+    "title": {
+      "ca": "Pròtesis",
+      "es": "Prótesis",
+      "en": "Prostheses",
+      "fr": "Prothèses"
+    },
+    "summary": {
+      "ca": "",
+      "es": "Cuando se pierde una parte del cuerpo por una enfermedad o por un accidente, y afecta a su funcionamiento, se puede sustituir por un componente artificial que imita la forma y/o función. Estos elementos sustitutivos son…",
+      "en": "",
+      "fr": ""
+    },
+    "body": {
+      "ca": "",
+      "es": "Cuando se pierde una parte del cuerpo por una enfermedad o por un accidente, y afecta a su funcionamiento, se puede sustituir por un componente artificial que imita la forma y/o función. Estos elementos sustitutivos son las prótesis. Por lo tanto, se puede afirmar que una prótesis es una extensión artificial que sustituye o proviene una parte del cuerpo que falta por distintas razones. Su principal objetivo es sustituir una parte del cuerpo que se ha perdido por una amputación o que no existe a causa de agenesia, cumpliendo las mismas funciones de la parte que falta. La técnica de confección de una prótesis no es generalizada ya que para cada caso seguimos indicaciones y criterios individuales. PRÓTESIS DE EXTREMIDAD INFERIOR En Ortopedia Soler ofrecemos una amplia gamma de componentes para protetizaciones de amputaciones de las extremidades. Para las prótesis de extremidad inferior, fabricamos prótesis exoesqueléticas, endoesqueléticas y estéticas; con sistema convencional o tecnología CAD-CAM (prótesis que se diseñan por ordenador) o con el sistema de alineamiento Laser Posture. Nuestros técnicos están certificados por Otto Bock, y, por lo tanto, se nos permite la protetización con sistemas C-Leg y Genium. Además, disponemos de una gran variedad de rodillas y adaptadores para poder confeccionar su prótesis. PRÓTESIS DE EXTREMIDAD SUPERIOR En Ortopedia Soler ofrecemos una amplia gamma de componentes para la protetización de amputaciones de extremidades. Para las prótesis de extremidad superior, fabricamos prótesis estéticas, mecánicas y mioeléctricas. Nuestros técnicos están certificados por Otto Bock en sistemas mioeléctricos.",
+      "en": "",
+      "fr": ""
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/content/6-protesis",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/content/6-protesis",
+    "highlights": [],
+    "syncMeta": {
+      "contentHash": "67f55978d61920793f87e5ed00573879da935fc753c999a3f6c01d22b640a2f5",
+      "lastSeenAt": "2026-12-29T18:20:16.674Z",
+      "lastChangedAt": "2026-12-29T18:20:16.674Z"
+    },
+    "translations": {
+      "es": {
+        "status": "source",
+        "sourceLocale": "es",
+        "sourceHash": "2f327c609c7f90eb5efb22084b4d5c8f464330566d67fde78a87b9414d41747f",
+        "glossaryVersion": "1.0.0",
+        "provider": "origin-es",
+        "updatedAt": "2026-12-29T18:20:16.674Z",
+        "reviewRequired": false
+      },
+      "en": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "1b63d43b4fed825ba96aa1e113ab135094916c5daacc7e38c73ed3f4f600d856",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:17.861Z",
+        "reviewRequired": false
+      },
+      "fr": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "1b63d43b4fed825ba96aa1e113ab135094916c5daacc7e38c73ed3f4f600d856",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:17.861Z",
+        "reviewRequired": false
+      }
+    }
+  },
+  {
+    "id": "svc-7",
+    "cmsId": "7",
+    "slugs": {
+      "ca": "7-ortesis",
+      "es": "7-ortesis",
+      "en": "7-ortesis",
+      "fr": "7-ortesis"
+    },
+    "title": {
+      "ca": "Òrtesis",
+      "es": "Órtesis",
+      "en": "Òrtesis",
+      "fr": "Òrtesis"
+    },
+    "summary": {
+      "ca": "",
+      "es": "Una ortesis es un soporte externo que, aplicado al cuerpo, modifica los aspectos funcionales o estructurales del sistema neuromusculoesquelético. Las ortesis no remplazan, sino que refuerzan, corrigen, estabilizan y/o in…",
+      "en": "",
+      "fr": ""
+    },
+    "body": {
+      "ca": "",
+      "es": "Una ortesis es un soporte externo que, aplicado al cuerpo, modifica los aspectos funcionales o estructurales del sistema neuromusculoesquelético. Las ortesis no remplazan, sino que refuerzan, corrigen, estabilizan y/o inmovilizan total o parcialmente el miembro afectado, con el objetivo de recuperar sus funciones. Nosotros disponemos de una gran variedad de ortesis activas, pasivas y compresivas, con una fabricación o adaptación personalizada, tanto de extremidad superior, inferior y columna, como para niños. ORTESIS EXTREMIDAD INFERIOR También tenemos una gamma muy diversa de ortesis de extremidad inferior como férulas de ayuda a la marcha, férulas inmovilizadoras y férulas de corrección. Además, ofrecemos antequinos nocturnos, antequinos para la marcha de última generación, ortesis de rodilla, ortesis de pierna, ortesis de tobillo y aparatos bitutores también de última generación. CORSÉS Disponemos de ortesis de columna como pueden ser corsés rígidos con cierre de cremallera o velcro, corsés correctores, corsés semirrígidos y espalderas. También ofrecemos una gran variedad de ortesis cervicales.",
+      "en": "",
+      "fr": ""
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/content/7-ortesis",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/content/7-ortesis",
+    "highlights": [],
+    "syncMeta": {
+      "contentHash": "70fa1b1323c301948038ce3e826b5308062e3108ac82753a03d9b89a73e5b562",
+      "lastSeenAt": "2026-12-29T18:20:16.674Z",
+      "lastChangedAt": "2026-12-29T18:20:16.674Z"
+    },
+    "translations": {
+      "es": {
+        "status": "source",
+        "sourceLocale": "es",
+        "sourceHash": "8ec82209f44383339a1bb2885c33d2a6b8a84b0be61e808ab7c38efc11e13a15",
+        "glossaryVersion": "1.0.0",
+        "provider": "origin-es",
+        "updatedAt": "2026-12-29T18:20:16.674Z",
+        "reviewRequired": false
+      },
+      "en": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "133bbeab134abfd77dabd7c17797bb559cacc4893064e797b40b8f596b023e04",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:18.379Z",
+        "reviewRequired": false
+      },
+      "fr": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "133bbeab134abfd77dabd7c17797bb559cacc4893064e797b40b8f596b023e04",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:18.379Z",
+        "reviewRequired": false
+      }
+    }
+  },
+  {
+    "id": "svc-10",
+    "cmsId": "10",
+    "slugs": {
+      "ca": "10-plantilles",
+      "es": "10-plantillas",
+      "en": "10-plantilles",
+      "fr": "10-plantilles"
+    },
+    "title": {
+      "ca": "Plantilles",
+      "es": "Plantillas",
+      "en": "Plantilles",
+      "fr": "Plantilles"
+    },
+    "summary": {
+      "ca": "",
+      "es": "INSOLER · Salud para sus pies INSOLER es el nuevo proyecto de Ortopedia Soler, dedicado exclusivamente a todo tipo de plantillas individualizadas. Se trata de un sistema integral para la fabricación de plantillas en 3D,…",
+      "en": "",
+      "fr": ""
+    },
+    "body": {
+      "ca": "",
+      "es": "INSOLER · Salud para sus pies INSOLER es el nuevo proyecto de Ortopedia Soler, dedicado exclusivamente a todo tipo de plantillas individualizadas. Se trata de un sistema integral para la fabricación de plantillas en 3D, con la más alta tecnología. Además, se trata de un centro especializado en el pie diabético. Para ello disponemos de: - Plataforma baropodométrica - Plantillas sensorizades - Escáner 2D - Escáner 3D - Fresadora CAD-CAM - Sistema de filmación en video INSOLER fabrica las plantillas individualizadas para cada paciente en su centro, controlando así todo el proceso de fabricación, sin necesidad de externalizar ningún servicio. Este hecho, se lo permite ofrecer la máxima calidad a sus clientes en el menor tiempo posible. Las plantillas diseñadas con tecnología 2D y 3D son fabricadas con fresadoras 3D, que permiten la combinación de materiales con diferentes durezas, flexibilidades y absorciones, minimizando el uso de los adhesivos y mejorando el comportamiento de los materiales, ya que no es necesario que se expongan a temperaturas elevadas durante el proceso de fabricación. La utilización de forros de piel con curtición ecológica sin cromo o certificados de no toxicidad, colas sin tuolé son garantía de nuestro compromiso con sus pies.",
+      "en": "",
+      "fr": ""
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/content/10-plantilles",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/content/10-plantillas",
+    "highlights": [],
+    "syncMeta": {
+      "contentHash": "0892a672d0b3624c33cfabf22957dc6ca53a8063428a85c3914905a099bb0fa6",
+      "lastSeenAt": "2026-12-29T18:20:16.674Z",
+      "lastChangedAt": "2026-12-29T18:20:16.674Z"
+    },
+    "translations": {
+      "es": {
+        "status": "source",
+        "sourceLocale": "es",
+        "sourceHash": "cf9a907442af6aa6f3bd77b04d0961442094e01d7399fb650a4149184f3d333b",
+        "glossaryVersion": "1.0.0",
+        "provider": "origin-es",
+        "updatedAt": "2026-12-29T18:20:16.674Z",
+        "reviewRequired": false
+      },
+      "en": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "52e7209520f86e0585438220e696d47317d315fc43a286f1b013e3feab45881d",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:20.219Z",
+        "reviewRequired": false
+      },
+      "fr": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "52e7209520f86e0585438220e696d47317d315fc43a286f1b013e3feab45881d",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:20.219Z",
+        "reviewRequired": false
+      }
+    }
+  },
+  {
+    "id": "svc-8",
+    "cmsId": "8",
+    "slugs": {
+      "ca": "8-mastectomia-i-pressoterapia",
+      "es": "8-masectomia-y-presoterapia",
+      "en": "8-mastectomy-i-pressotherapy",
+      "fr": "8-mastectomie-i-pressotherapie"
+    },
+    "title": {
+      "ca": "Mastectomia i pressoteràpia",
+      "es": "Masectomía y presoterapia",
+      "en": "Mastectomy i pressotherapy",
+      "fr": "Mastectomie i pressothérapie"
+    },
+    "summary": {
+      "ca": "",
+      "es": "La mastectomía es la extirpación quirúrgica parcial o total de mama. La presoterapia es un tratamiento médico que utiliza la presión del aire para realizar un drenaje linfático. Entre sus beneficios destacan el tratamien…",
+      "en": "",
+      "fr": ""
+    },
+    "body": {
+      "ca": "",
+      "es": "La mastectomía es la extirpación quirúrgica parcial o total de mama. La presoterapia es un tratamiento médico que utiliza la presión del aire para realizar un drenaje linfático. Entre sus beneficios destacan el tratamiento de edemas, la corrección de alteraciones en el sistema circulatorio y los tratamientos para quemaduras. Disponemos de medias terapéuticas que trabajan comprimiendo el sistema venoso. A través de una compresión bien equilibrada, se fundamenta el retorno sanguíneo. Para obtener la adaptación terapéuticamente idónea de una media de compresión, es imprescindible tomar las medidas con precisión. Ver las tablas de medidas En Ortopedia Soler realizamos piezas compresivas para todas las partes del cuerpo.",
+      "en": "",
+      "fr": ""
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/content/8-masectomia-i-presoterapia",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/content/8-masectomia-y-presoterapia",
+    "highlights": [],
+    "syncMeta": {
+      "contentHash": "fa78b39ab9db43a11d04c3f5aa480287a8c8f515b5f7b307313b38de7e93eea4",
+      "lastSeenAt": "2026-12-29T18:20:16.674Z",
+      "lastChangedAt": "2026-12-29T18:20:16.674Z"
+    },
+    "translations": {
+      "es": {
+        "status": "source",
+        "sourceLocale": "es",
+        "sourceHash": "a521d7f0a42fada31dc6e53d16263e89ccd50b698732b22b61b7cd25f121beab",
+        "glossaryVersion": "1.0.0",
+        "provider": "origin-es",
+        "updatedAt": "2026-12-29T18:20:16.674Z",
+        "reviewRequired": false
+      },
+      "en": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "bdd67c1ec1469b6e485b834a913dd597f6127fa98bfdc12f8b67e9ed7c43386e",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:22:22.368Z",
+        "reviewRequired": false
+      },
+      "fr": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "bdd67c1ec1469b6e485b834a913dd597f6127fa98bfdc12f8b67e9ed7c43386e",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:22:22.369Z",
+        "reviewRequired": false
+      }
+    }
+  },
+  {
+    "id": "svc-9",
+    "cmsId": "9",
+    "slugs": {
+      "ca": "9-ortopedia-esportiva",
+      "es": "9-ortopedia-deportiva",
+      "en": "9-ortopedia-esportiva",
+      "fr": "9-ortopedia-esportiva"
+    },
+    "title": {
+      "ca": "Ortopèdia esportiva",
+      "es": "Ortopedia deportiva",
+      "en": "Ortopèdia esportiva",
+      "fr": "Ortopèdia esportiva"
+    },
+    "summary": {
+      "ca": "",
+      "es": "Ortopèdia Esportiva La práctica del deporte requiere, muchas veces, el uso de productos que permitan un buen desarrollo de la actividad deportiva y eviten lesiones. En Ortopedia Soler te podemos ofrecer nuestra amplia ga…",
+      "en": "",
+      "fr": ""
+    },
+    "body": {
+      "ca": "",
+      "es": "Ortopèdia Esportiva La práctica del deporte requiere, muchas veces, el uso de productos que permitan un buen desarrollo de la actividad deportiva y eviten lesiones. En Ortopedia Soler te podemos ofrecer nuestra amplia gama de productos destinados a todo tipo de deportistas. Disponemos de diferentes líneas de productos según el nivel de la práctica deportiva: plantillas, muñequeras, rodilleras, tobilleras, coderas, ropa térmica, etc. .",
+      "en": "",
+      "fr": ""
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/content/9-ortopedia-esportiva",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/content/9-ortopedia-deportiva",
+    "highlights": [],
+    "syncMeta": {
+      "contentHash": "ea6c9eec995c971e598a166a7997fe45ce96ef899ab58ac05bc46d394385e96e",
+      "lastSeenAt": "2026-12-29T18:20:16.674Z",
+      "lastChangedAt": "2026-12-29T18:20:16.674Z"
+    },
+    "translations": {
+      "es": {
+        "status": "source",
+        "sourceLocale": "es",
+        "sourceHash": "58eb861d9137efb17282c8b4d195d8f1b4d108c2f945b15f15382b59043cf023",
+        "glossaryVersion": "1.0.0",
+        "provider": "origin-es",
+        "updatedAt": "2026-12-29T18:20:16.674Z",
+        "reviewRequired": false
+      },
+      "en": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "c0847e660c97101a1bf8fcd641094bac63884ab9761bf501cd1da3e74bf3a97c",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:22.562Z",
+        "reviewRequired": false
+      },
+      "fr": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "c0847e660c97101a1bf8fcd641094bac63884ab9761bf501cd1da3e74bf3a97c",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:22.562Z",
+        "reviewRequired": false
+      }
+    }
+  },
+  {
+    "id": "svc-11",
+    "cmsId": "11",
+    "slugs": {
+      "ca": "11-coneixe-ns",
+      "es": "11-conocenos",
+      "en": "11-coneixe-ns",
+      "fr": "11-coneixe-ns"
+    },
+    "title": {
+      "ca": "Coneixe'ns",
+      "es": "Conócenos",
+      "en": "Coneixe'ns",
+      "fr": "Coneixe'ns"
+    },
+    "summary": {
+      "ca": "",
+      "es": "Quiénes somos Ortopedia Soler es una empresa familiar con más de 50 años de experiencia en el sector. Su fundador fue Narcís Soler Tomàs. Años más tarde, su hijo y actual propietario, Joan Soler i Galí se formó como Técn…",
+      "en": "",
+      "fr": ""
+    },
+    "body": {
+      "ca": "",
+      "es": "Quiénes somos Ortopedia Soler es una empresa familiar con más de 50 años de experiencia en el sector. Su fundador fue Narcís Soler Tomàs. Años más tarde, su hijo y actual propietario, Joan Soler i Galí se formó como Técnico Ortopeda y comenzó a trabajar en el negocio. Actualmente, la tercera generación de la familia también está trabajando y estudiando en el sector. Ortopedia Soler cuenta con una plantilla veterana de expertos que, además de cuidar y satisfacer las necesidades de los clientes, visitan y ayudan a los pacientes de diversos hospitales, residencias geriátricas, etc. RESPONSABILIDAD SOCIAL CORPORATIVA Ayudar a la sociedad más desfavorecida es uno de los valores de la empresa, ejemplo de ello es la colaboración del Ortopeda Joan Soler con la ONG Gerds, con la que realizó varios viajes a Cuba. En uno de ellos, llevaron sillas usadas y enseñaron a los disminuidos de Guantánamo (Cuba) a reciclarlas y adaptarlas para su correcto uso. En otros viajes a Cuba, colaboraron en la instalación de una fábrica para producir sillas de ruedas para la gente del país, también realizaron una conferencia sobre nuevas tecnologías en la Ortopedia a la Universidad de Holguín (Cuba). Además, realizaron cursos específicos para la protetización de amputados de extremidad inferior destinado a los ortoprotesistas del Cuba rada, entidad que aglutina todas las ortopedias cubanas. A modo de ejemplo, también se puede destacar el material de ayuda que se envió, desde Ortopedia Soler, a Haití el año 2010, cuando hubo el terremoto. Ver el video de TV3: http://www.tv3.cat/videos/196318685/Capacos-de-tot",
+      "en": "",
+      "fr": ""
+    },
+    "sourceUrlCa": "https://www.ortopediasoler.cat/ca/content/11-coneixe-ns",
+    "sourceUrlEs": "https://www.ortopediasoler.cat/es/content/11-conocenos",
+    "highlights": [],
+    "syncMeta": {
+      "contentHash": "f5292ded3ba8fda4a1cfaf92d7a0837fd1efc3cf800e6c70098afe88c1f9fd63",
+      "lastSeenAt": "2026-12-29T18:20:16.674Z",
+      "lastChangedAt": "2026-12-29T18:20:16.674Z"
+    },
+    "translations": {
+      "es": {
+        "status": "source",
+        "sourceLocale": "es",
+        "sourceHash": "67bcf579e03b4675cdc3ff9281147d1eba40fb80acf13094477524509ee3d76a",
+        "glossaryVersion": "1.0.0",
+        "provider": "origin-es",
+        "updatedAt": "2026-12-29T18:20:16.674Z",
+        "reviewRequired": false
+      },
+      "en": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "683caf34f96313d3dc4be716fd70f87a113763eb463f5cfeb334a8588a1244a5",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:25.002Z",
+        "reviewRequired": false
+      },
+      "fr": {
+        "status": "machine",
+        "sourceLocale": "ca",
+        "sourceHash": "683caf34f96313d3dc4be716fd70f87a113763eb463f5cfeb334a8588a1244a5",
+        "glossaryVersion": "1.0.0",
+        "provider": "glossary-fallback",
+        "updatedAt": "2026-12-29T18:17:25.002Z",
+        "reviewRequired": false
+      }
+    }
+  }
+]

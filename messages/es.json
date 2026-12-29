@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "siteTitle": "Ortopedia Soler · Girona — Más de 50 años cuidando tu movilidad",
+    "siteDescription": "Ortopedia técnica en Girona. Prótesis a medida CAD-CAM, órtesis, sillas de ruedas, descanso y asesoramiento clínico personalizado."
+  },
+  "nav": {
+    "home": "Inicio",
+    "catalog": "Catálogo",
+    "services": "Servicios Clínicos",
+    "about": "Conócenos",
+    "contact": "Contacto y Citas",
+    "skipToContent": "Ir al contenido principal"
+  },
+  "theme": {
+    "toggleLabel": "Cambiar tema claro/oscuro",
+    "light": "Modo claro",
+    "dark": "Modo oscuro",
+    "system": "Automático"
+  },
+  "lang": {
+    "label": "Idioma",
+    "ca": "Catalán",
+    "es": "Español",
+    "en": "Inglés",
+    "fr": "Francés"
+  },
+  "home": {
+    "badge": "Más de 50 años en Girona · 3ª Generación",
+    "heroTitle": "Tecnología ortopédica avanzada con trato humano y cercano",
+    "heroSubtitle": "Especialistas en prótesis personalizadas, órtesis, movilidad y adaptación del hogar. Acompañamiento integral en tienda, hospitales y residencias.",
+    "ctaCatalog": "Explorar el catálogo",
+    "ctaAppointment": "Pedir cita o presupuesto",
+    "solutionsTitle": "Soluciones para cada necesidad",
+    "solutionsSubtitle": "Encuentra la ayuda técnica adecuada con el asesoramiento de nuestros técnicos ortoprotésicos certificados.",
+    "servicesTitle": "Servicios clínicos especializados",
+    "servicesSubtitle": "Certificados por Otto Bock en sistemas C-Leg, Genium y mioeléctricos, tecnología CAD-CAM y alineamiento Laser Posture.",
+    "featuredTitle": "Productos destacados",
+    "viewAll": "Ver todo",
+    "trustTitle": "Por qué confiar en Ortopedia Soler",
+    "trust1Title": "+50 años de experiencia",
+    "trust1Desc": "Empresa familiar fundada por Narcís Soler Tomàs, hoy con la tercera generación al frente.",
+    "trust2Title": "Atención a domicilio y hospitales",
+    "trust2Desc": "Visitamos y adaptamos soluciones directamente en hospitales, residencias geriátricas y domicilios.",
+    "trust3Title": "Compromiso social",
+    "trust3Desc": "Colaboración solidaria internacional en talleres de reciclaje de sillas y protetización."
+  },
+  "catalog": {
+    "title": "Catálogo de productos",
+    "subtitle": "Soluciones de movilidad, descanso, baño, órtesis y complementos seleccionados por nuestros especialistas.",
+    "searchPlaceholder": "Buscar silla de ruedas, scooter, cama, muleta...",
+    "allCategories": "Todas las categorías",
+    "allBrands": "Todas las marcas",
+    "clearFilters": "Limpiar filtros",
+    "showMore": "Mostrar más productos ({remaining} restantes)",
+    "resultsCount": "{count} productos encontrados",
+    "noResults": "No se han encontrado productos con estos criterios.",
+    "quoteOnly": "Bajo presupuesto / Asesoramiento",
+    "viewProduct": "Ver ficha",
+    "backToCatalog": "Volver al catálogo",
+    "specsTitle": "Especificaciones técnicas",
+    "requestQuote": "Solicitar presupuesto o cita",
+    "callSpecialist": "Llamar a un especialista",
+    "medicalNotice": "Producto sanitario / ayuda técnica: recomendamos la valoración personalizada de un técnico ortoprotésico. Esta información no sustituye la prescripción médica.",
+    "machineTranslationNotice": "Ficha traducida automáticamente con glosario ortopédico. Para dudas técnicas o clínicas, consulta a nuestro equipo."
+  },
+  "services": {
+    "title": "Servicios Clínicos y Ortopedia Técnica",
+    "subtitle": "Fabricación y adaptación individualizada con tecnología de última generación.",
+    "processTitle": "Nuestro proceso asistencial",
+    "step1": "1. Valoración clínica",
+    "step2": "2. Toma de medidas / CAD-CAM",
+    "step3": "3. Prueba y alineamiento",
+    "step4": "4. Seguimiento continuo"
+  },
+  "contact": {
+    "title": "Contacto y Solicitud de Cita",
+    "subtitle": "Visítanos en Girona o envíanos tu consulta. Te atenderemos sin compromiso.",
+    "addressLabel": "Dirección",
+    "phoneLabel": "Teléfono",
+    "emailLabel": "Correo electrónico",
+    "hoursLabel": "Horario",
+    "formTitle": "Envíanos tu consulta",
+    "nameLabel": "Nombre y apellidos",
+    "emailInputLabel": "Correo electrónico",
+    "phoneInputLabel": "Teléfono (opcional)",
+    "productLabel": "Producto o servicio de interés (opcional)",
+    "messageLabel": "¿Cómo podemos ayudarte?",
+    "privacyWarning": "Por tu privacidad (RGPD art. 9), por favor NO incluyas diagnósticos médicos detallados, informes clínicos ni recetas en este formulario.",
+    "consentLabel": "He leído y acepto la política de privacidad para gestionar mi consulta.",
+    "submit": "Enviar consulta",
+    "sending": "Enviando...",
+    "success": "Consulta recibida correctamente. Nos pondremos en contacto contigo muy pronto.",
+    "error": "No se ha podido enviar la consulta. Por favor, revisa los datos o llámanos al 972 20 84 45.",
+    "mapFacadeTitle": "Mapa de ubicación en Girona (Bernat Boades, 15-17)",
+    "mapFacadeButton": "Cargar mapa interactivo (Google Maps)",
+    "mapFacadeNote": "Para proteger tu privacidad, el mapa interactivo solo se carga si lo solicitas."
+  },
+  "cookies": {
+    "title": "Configuración de cookies y privacidad",
+    "description": "Utilizamos únicamente cookies técnicas necesarias para el funcionamiento básico (idioma y tema). No activamos contenidos de terceros sin tu consentimiento.",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "configure": "Configurar",
+    "footerLink": "Configurar cookies"
+  },
+  "footer": {
+    "tagline": "Ortopedia técnica y ayudas para la movilidad en Girona desde hace más de 50 años.",
+    "legalTitle": "Información legal",
+    "legal": "Aviso Legal",
+    "privacy": "Privacidad",
+    "cookies": "Cookies",
+    "accessibility": "Accesibilidad",
+    "healthNotice": "Establecimiento sanitario de ortopedia (E.4). La información publicada tiene carácter orientativo y no sustituye la valoración de un profesional sanitario.",
+    "rights": "Todos los derechos reservados."
+  }
+}
