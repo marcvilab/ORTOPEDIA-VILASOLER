@@ -5,11 +5,22 @@ import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { ProductGallery } from '@/components/ProductGallery';
 import { siteConfig } from '@/config/site';
-import { getProductBySlug } from '@/lib/catalog/repository';
-import { Locale } from '@/lib/catalog/schema';
+import { getActiveProducts, getProductBySlug } from '@/lib/catalog/repository';
+import { LOCALES, Locale } from '@/lib/catalog/schema';
 import { getEnv } from '@/lib/env';
 import { buildBreadcrumbJsonLd, buildProductJsonLd } from '@/lib/seo/jsonld';
 import { buildAlternates } from '@/lib/seo/metadata';
+
+export async function generateStaticParams() {
+  const products = await getActiveProducts();
+  const params: Array<{ locale: string; slug: string }> = [];
+  for (const product of products) {
+    for (const locale of LOCALES) {
+      params.push({ locale, slug: product.slugs[locale] });
+    }
+  }
+  return params;
+}
 
 export async function generateMetadata({
   params,

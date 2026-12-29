@@ -8,6 +8,7 @@ import {
   getFeaturedProducts,
 } from '@/lib/catalog/repository';
 import { Locale } from '@/lib/catalog/schema';
+import { resolveMediaUrl } from '@/lib/media-url';
 
 export default async function HomePage({
   params,
@@ -145,7 +146,7 @@ export default async function HomePage({
                   <div className="relative aspect-[4/3] bg-[var(--surface-muted)]">
                     {img && (
                       <Image
-                        src={img.url}
+                        src={resolveMediaUrl(img.url)}
                         alt={img.alt[loc]}
                         fill
                         sizes="(max-width: 768px) 100vw, 33vw"

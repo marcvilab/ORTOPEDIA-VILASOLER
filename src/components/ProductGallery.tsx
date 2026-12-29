@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { useState } from 'react';
 import { Locale, ProductImage } from '@/lib/catalog/schema';
+import { resolveMediaUrl } from '@/lib/media-url';
 
 export function ProductGallery({
   images,
@@ -26,7 +27,7 @@ export function ProductGallery({
         {activeImg ? (
           <Image
             key={activeImg.id}
-            src={activeImg.url}
+            src={resolveMediaUrl(activeImg.url)}
             alt={activeImg.alt[locale] || productName}
             fill
             priority
@@ -60,7 +61,7 @@ export function ProductGallery({
                 }`}
               >
                 <Image
-                  src={img.url}
+                  src={resolveMediaUrl(img.url)}
                   alt={img.alt[locale] || `${productName} ${idx + 1}`}
                   fill
                   sizes="150px"

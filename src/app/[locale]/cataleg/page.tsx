@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { Suspense } from 'react';
 import { CatalogBrowser } from '@/components/CatalogBrowser';
 import { getActiveProducts, getCategories } from '@/lib/catalog/repository';
 import { Locale } from '@/lib/catalog/schema';
@@ -27,13 +28,10 @@ export async function generateMetadata({
 
 export default async function CatalogPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ cat?: string }>;
 }) {
   const { locale } = await params;
-  const { cat } = await searchParams;
   const loc = locale as Locale;
   setRequestLocale(loc);
 
@@ -52,12 +50,13 @@ export default async function CatalogPage({
         <p className="mt-3 text-[var(--fg-muted)]">{t('subtitle')}</p>
       </div>
 
-      <CatalogBrowser
-        locale={loc}
-        products={products}
-        categories={categories}
-        initialCategory={cat || 'all'}
-      />
+      <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-[var(--surface-muted)]" />}>
+        <CatalogBrowser
+          locale={loc}
+          products={products}
+          categories={categories}
+        />
+      </Suspense>
     </div>
   );
 }

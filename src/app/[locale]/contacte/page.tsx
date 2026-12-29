@@ -1,5 +1,6 @@
 import { Clock, Mail, MapPin, Phone } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { Suspense } from 'react';
 import { ContactForm } from '@/components/ContactForm';
 import { siteConfig } from '@/config/site';
 import { Locale } from '@/lib/catalog/schema';
@@ -27,13 +28,10 @@ export async function generateMetadata({
 
 export default async function ContactPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ product?: string }>;
 }) {
   const { locale } = await params;
-  const { product } = await searchParams;
   const loc = locale as Locale;
   setRequestLocale(loc);
 
@@ -108,7 +106,9 @@ export default async function ContactPage({
         </div>
 
         <div className="lg:col-span-8">
-          <ContactForm initialProduct={product ?? ''} />
+          <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-[var(--surface-muted)]" />}>
+            <ContactForm />
+          </Suspense>
         </div>
       </div>
     </div>

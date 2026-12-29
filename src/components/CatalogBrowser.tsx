@@ -5,14 +5,15 @@ import MiniSearch from 'minisearch';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
+import { useEffect, useMemo, useState } from 'react';
 import { Category, Locale, Product } from '@/lib/catalog/schema';
+import { resolveMediaUrl } from '@/lib/media-url';
 
 interface CatalogBrowserProps {
   locale: Locale;
   products: Product[];
   categories: Category[];
-  initialCategory?: string;
 }
 
 const PAGE_SIZE = 24;
@@ -21,13 +22,18 @@ export function CatalogBrowser({
   locale,
   products,
   categories,
-  initialCategory = 'all',
 }: CatalogBrowserProps) {
   const t = useTranslations('catalog');
+  const searchParams = useSearchParams();
   const [query, setQuery] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState(initialCategory);
+  const [selectedCategory, setSelectedCategory] = useState(() => searchParams.get('cat') || 'all');
   const [selectedBrand, setSelectedBrand] = useState('all');
   const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
+
+  useEffect(() => {
+    const cat = searchParams.get('cat');
+    if (cat) setSelectedCategory(cat);
+  }, [searchParams]);
 
   const brands = useMemo(() => {
     const set = new Set<string>();
@@ -217,7 +223,7 @@ export function CatalogBrowser({
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-[var(--surface-muted)]">
                     {primaryImg ? (
                       <Image
-                        src={primaryImg.url}
+                        src={resolveMediaUrl(primaryImg.url)}
                         alt={primaryImg.alt[locale]}
                         fill
                         sizes="(max-width: 768px) 100vw, 33vw"

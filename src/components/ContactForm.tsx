@@ -2,25 +2,48 @@
 
 import { MapPin, ShieldAlert } from 'lucide-react';
 import { useTranslations } from 'next-intl';
-import { useState } from 'react';
+import { useSearchParams } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { siteConfig } from '@/config/site';
 
-export function ContactForm({ initialProduct = '' }: { initialProduct?: string }) {
+export function ContactForm() {
   const t = useTranslations('contact');
+  const searchParams = useSearchParams();
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [mapLoaded, setMapLoaded] = useState(false);
   const [form, setForm] = useState({
     name: '',
     email: '',
     phone: '',
-    productInterest: initialProduct,
+    productInterest: '',
     message: '',
     consent: false,
     website: '',
   });
 
+  useEffect(() => {
+    const prod = searchParams.get('product');
+    if (prod) {
+      setForm((prev) => ({ ...prev, productInterest: prod }));
+    }
+  }, [searchParams]);
+
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     setStatus('sending');
+
+    if (process.env.NEXT_PUBLIC_STATIC_EXPORT === 'true') {
+      const subject = encodeURIComponent(
+        `Consulta web Ortopèdia Soler${form.productInterest ? `: ${form.productInterest}` : ''}`
+      );
+      const body = encodeURIComponent(
+        `Nom: ${form.name}\nEmail: ${form.email}\nTelèfon: ${form.phone || '-'}\nProducte: ${form.productInterest || '-'}\n\n${form.message}`
+      );
+      window.location.href = `mailto:${siteConfig.contact.email}?subject=${subject}&body=${body}`;
+      setStatus('success');
+      return;
+    }
+
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',

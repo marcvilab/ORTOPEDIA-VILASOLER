@@ -19,19 +19,24 @@ export function LanguageSwitcher() {
   const t = useTranslations('lang');
 
   function handleChange(nextLocale: Locale) {
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+    const stripBase = (p: string) =>
+      basePath && p.startsWith(`${basePath}/`) ? p.slice(basePath.length) : p;
+
     const altLink = document.querySelector<HTMLLinkElement>(
       `link[rel="alternate"][hreflang="${nextLocale}"]`
     );
     if (altLink?.href) {
       try {
         const parsed = new URL(altLink.href);
-        router.push(`${parsed.pathname}${window.location.search}`);
+        router.push(`${stripBase(parsed.pathname)}${window.location.search}`);
         return;
       } catch {
         // Fallback to prefix swap below
       }
     }
-    const segments = pathname.split('/');
+    const cleanPath = stripBase(pathname);
+    const segments = cleanPath.split('/');
     if (segments.length > 1 && LOCALES.includes(segments[1] as Locale)) {
       segments[1] = nextLocale;
     } else {
