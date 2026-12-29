@@ -1,8 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import { normalizeSourceUrl, sanitizePlainText, slugify } from '../../src/lib/security/sanitize';
-import { evaluateCircuitBreaker } from '../../scripts/sync/run-sync';
-import { extractCmsIdFromUrl } from '../../scripts/sync/scraper';
-import { buildCacheKey, hashSourceText, TranslationPipeline } from '../../scripts/sync/translate';
+import {
+  evaluateCircuitBreaker,
+  hasCatalanLeaks,
+  normalizeCatalogText,
+  normalizeCategoryNameCa,
+} from '../../scripts/sync/run-sync';
+import { cleanCmsBodyText, extractCmsIdFromUrl } from '../../scripts/sync/scraper';
+import {
+  applyGlossaryFallback,
+  buildCacheKey,
+  hashSourceText,
+  TranslationPipeline,
+} from '../../scripts/sync/translate';
 import { GlossaryFile } from '../../src/lib/catalog/schema';
 
 const mockGlossary: GlossaryFile = {
@@ -102,5 +112,56 @@ describe('Translation Pipeline', () => {
     const k1 = buildCacheKey('ca', 'en', '1.0.0', 'Hola');
     const k2 = buildCacheKey('ca', 'en', '1.0.0', '  Hola ');
     expect(k1).toBe(k2);
+  });
+
+  it('matches accented and ALL-CAPS glossary terms while protecting doNotTranslate brands', () => {
+    const glossaryWithAccents: GlossaryFile = {
+      version: '2.0.0',
+      doNotTranslate: ['Otto Bock', 'C-Leg'],
+      terms: [
+        { ca: 'òrtesis', es: 'órtesis', en: 'orthoses', fr: 'orthèses' },
+        { ca: 'complements', es: 'complementos', en: 'daily living aids', fr: 'compléments et aides' },
+        { ca: 'material esportiu', es: 'material deportivo', en: 'sports medicine & recovery', fr: 'matériel sportif' },
+        { ca: 'cama', es: 'pierna', en: 'leg', fr: 'jambe' },
+      ],
+    };
+
+    expect(applyGlossaryFallback('ÒRTESIS', 'ca', 'en', glossaryWithAccents)).toBe('Orthoses');
+    expect(applyGlossaryFallback('ÒRTESIS', 'ca', 'fr', glossaryWithAccents)).toBe('Orthèses');
+    expect(applyGlossaryFallback('COMPLEMENTS', 'ca', 'en', glossaryWithAccents)).toBe('Daily living aids');
+    expect(applyGlossaryFallback('MATERIAL ESPORTIU', 'ca', 'es', glossaryWithAccents)).toBe('Material deportivo');
+    expect(applyGlossaryFallback('Otto Bock C-Leg', 'ca', 'en', glossaryWithAccents)).toBe('Otto Bock C-Leg');
+  });
+});
+
+describe('Catalog & Service Normalization', () => {
+  it('cleans PrestaShop CMS breadcrumbs, CSS, and jQuery without wiping body text', () => {
+    const rawBody =
+      "Inici>Pròtesis Pròtesis Quan per una malaltia es perd una part del cos. div#big_image{ width:256px; } div#thumbs ul li{ float:left; } $(document).ready(function(){ $(\"a.thumb\").click(function(){ return false; }); }) PRÒTESIS EXTREMITAT INFERIOR Oferim pròtesis certificades.";
+    const cleaned = cleanCmsBodyText(rawBody, 'Pròtesis');
+    expect(cleaned).toContain('Quan per una malaltia es perd una part del cos.');
+    expect(cleaned).toContain('PRÒTESIS EXTREMITAT INFERIOR Oferim pròtesis certificades.');
+    expect(cleaned).not.toContain('div#big_image');
+    expect(cleaned).not.toContain('$(document).ready');
+  });
+
+  it('normalizes ALL-CAPS product text, categories, and detects Catalan leaks in ES', () => {
+    expect(normalizeCategoryNameCa('ÒRTESIS', '8')).toBe('Òrtesis');
+    expect(normalizeCategoryNameCa('Accessoris', '19')).toBe('Accessoris de mobilitat');
+    expect(normalizeCategoryNameCa('Accessoris', '29')).toBe('Accessoris de bany');
+    expect(normalizeCategoryNameCa('Extremidades inferiores', '31')).toBe('Extremitats inferiors');
+
+    expect(normalizeCatalogText('Scooter MALLORKA PLUS', { isTitle: true, locale: 'ca' })).toBe(
+      'Scooter Mallorka Plus'
+    );
+    expect(normalizeCatalogText('Llums LED i PVC amb SEDEO PRO', { locale: 'ca' })).toBe(
+      'Llums LED i PVC amb Sedeo Pro'
+    );
+    expect(normalizeCatalogText('fins a170 kgi 12 kgde pes', { locale: 'ca' })).toBe(
+      'fins a 170 kg i 12 kg de pes'
+    );
+
+    expect(hasCatalanLeaks('Silla de ruedas eléctrica amb tracció posterior.')).toBe(true);
+    expect(hasCatalanLeaks('Los reposabrazos son abatibles y extraíbles.')).toBe(false);
   });
 });

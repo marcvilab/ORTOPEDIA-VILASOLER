@@ -31,6 +31,253 @@ const MAX_DROP_RATIO = Number(process.env.SYNC_MAX_DROP_RATIO ?? 0.15);
 const MAX_ERROR_RATIO = Number(process.env.SYNC_MAX_ERROR_RATIO ?? 0.2);
 const MAX_BACKUPS = 14;
 
+const ACRONYM_ALLOWLIST = new Set([
+  'LED',
+  'WC',
+  'APP',
+  'PVC',
+  'ABS',
+  'EVA',
+  'LCA',
+  'LCP',
+  'IC',
+  'ROM',
+  'BOA',
+  'MCP',
+  'VIP',
+  'E-VIP',
+  'RGK',
+  'XL',
+  'IV',
+  'II',
+  'III',
+  'TOM',
+  'TIB-ROT',
+  'TIP-ROT',
+  'INSOLER',
+  'ONG',
+  'TV3',
+  'CAD-CAM',
+  'CA',
+  'ES',
+  'EN',
+  'FR',
+  'EU',
+  'CE',
+  'RGPD',
+  'GDPR',
+  'LSSI-CE',
+  '3D',
+  '2D',
+]);
+
+const SPECIAL_CASE_TOKENS: Record<string, string> = {
+  INFINITYX: 'InfinityX',
+  ADVCANCED: 'Advanced',
+};
+
+const TITLE_CASE_WORDS = new Set([
+  'ERIS',
+  'ENZO',
+  'CERDEÑA',
+  'IBIZA',
+  'TENERIFE',
+  'MENORKA',
+  'MALLORKA',
+  'PLUS',
+  'SEDEO',
+  'PRO',
+  'LITE',
+  'FLEXIBLE',
+  'ADVANCED',
+  'ALUX',
+  'LINAK',
+  'UP',
+  'OVAL',
+]);
+
+export const CATEGORY_PARENT_MAP: Record<string, string> = {
+  '13': '2',
+  '14': '2',
+  '15': '2',
+  '16': '2',
+  '18': '2',
+  '19': '2',
+  '20': '3',
+  '21': '3',
+  '22': '3',
+  '23': '3',
+  '24': '3',
+  '25': '4',
+  '26': '4',
+  '27': '4',
+  '28': '4',
+  '29': '4',
+  '37': '4',
+  '30': '8',
+  '31': '8',
+  '32': '8',
+  '41': '8',
+};
+
+const CATEGORY_NAME_FIXES: Record<string, string> = {
+  mobilitat: 'Mobilitat',
+  descans: 'Descans',
+  bany: 'Bany',
+  òrtesis: 'Òrtesis',
+  ortesis: 'Òrtesis',
+  complements: 'Complements',
+  'material esportiu': 'Material esportiu',
+  scooter: 'Scooters',
+  'cadira rodes': 'Cadires de rodes',
+  'cadira rodes elèctrica': 'Cadires de rodes elèctriques',
+  'cadira rodes infantil': 'Cadires de rodes infantils',
+  'extremidades inferiores': 'Extremitats inferiors',
+  butaca: 'Butaques',
+};
+
+const ACCESSORIS_NAME_BY_CMS_ID: Record<string, string> = {
+  '19': 'Accessoris de mobilitat',
+  '24': 'Accessoris de descans',
+  '29': 'Accessoris de bany',
+};
+
+const CATEGORY_DESCRIPTIONS_CA: Record<string, string> = {
+  '2': 'Scooters elèctrics, cadires de rodes manuals i elèctriques, crosses, bastons i accessoris de mobilitat.',
+  '3': 'Llits articulats elèctrics, matalassos antiescares, grues de transferència i butaques assistencials.',
+  '4': 'Cadires i banquetes de dutxa, elevadors de banyera i vàter, barres de suport i cadires WC.',
+  '8': "Òrtesis d'extremitat superior, extremitats inferiors, columna vertebral i ortopèdia pediàtrica.",
+  '9': 'Ajudes tècniques per a la vida diària, alimentació adaptada, medicació i descans.',
+  '38': 'Crioteràpia instantània i suports ortopèdics per a la recuperació esportiva.',
+};
+
+export function normalizeCategoryNameCa(rawName: string, cmsId: string): string {
+  const trimmed = rawName.trim().replace(/\s+/g, ' ');
+  const key = trimmed.toLowerCase();
+  if (key === 'accessoris' && ACCESSORIS_NAME_BY_CMS_ID[cmsId]) {
+    return ACCESSORIS_NAME_BY_CMS_ID[cmsId]!;
+  }
+  return CATEGORY_NAME_FIXES[key] ?? trimmed;
+}
+
+export function normalizeCatalogText(
+  input: string,
+  options: { isTitle?: boolean; locale?: 'ca' | 'es' | 'en' | 'fr' } = {}
+): string {
+  if (!input) return '';
+  const { isTitle = false, locale = 'ca' } = options;
+
+  let text = input
+    .replace(/\s+/g, ' ')
+    .trim()
+    // Fix common HTML-tag stripping spacing artifacts
+    .replace(/\b(a|de)(\d+)\b/g, '$1 $2')
+    .replace(/(\d+\s*(?:kg|cm|mm))([iy]|de)\b/gi, '$1 $2')
+    .replace(/(\d+)\s*amp\b/gi, '$1 Ah')
+    .replace(/mal\s*·\s*leable/gi, 'mal·leable')
+    .replace(/\bfi ns\b/gi, 'fins')
+    .replace(/\bdifi cultat\b/gi, 'dificultat')
+    .replace(/\bdeincòmodes\b/gi, "d'incòmodes")
+    .replace(/\bdeincómodas\b/gi, 'de incómodas')
+    .replace(/\s+\.([a-zà-ÿ]{4,})/gi, ' $1')
+    .replace(/\bADVCANCED\b/g, 'ADVANCED')
+    .replace(/\blluces\b/gi, 'luces')
+    .replace(/\bresplado\b/gi, 'respaldo')
+    .replace(/\baagresivos\b/gi, 'agresivos')
+    .replace(/\bform anatómica\b/gi, 'forma anatómica')
+    .replace(/\bdisminució de la força o de la mobilitat\b/gi, 'disminució de la força o de la mobilitat');
+
+  if (locale === 'ca') {
+    text = text
+      .replace(/\b(\d+)\s+y\s+(\d+\s*km\/h)\b/gi, '$1 i $2')
+      .replace(/\bde incómodas pressions\b/gi, "d'incòmodes pressions")
+      .replace(/^Silla con o sin respaldo\./i, 'Cadira amb respatller o sense.')
+      .replace(/\bambn\b/gi, 'amb')
+      .replace(/\bredniment\b/gi, 'rendiment')
+      .replace(/\bssuport\b/gi, 'suport')
+      .replace(/\bbatera\b/gi, 'bateria')
+      .replace(/\bhosteoporosis\b/gi, 'osteoporosi');
+  } else if (locale === 'es') {
+    text = text
+      .replace(/\(pacient i matalàs\)/gi, '(paciente y colchón)')
+      .replace(/\bSegura i estable\b/g, 'Segura y estable')
+      .replace(/\bSilla i taburete\b/g, 'Silla y taburete')
+      .replace(/\bi irritaciones\b/g, 'e irritaciones')
+      .replace(/\bi immovilización\b/gi, 'e inmovilización')
+      .replace(/\bmecano-?i\b/g, 'y')
+      .replace(/\b([a-záéíóúñ]+) i (los|sensación|metacarpofalángica)\b/gi, '$1 y $2');
+  }
+
+  // Normalize ALL-CAPS words (>=3 uppercase letters) not in acronym allowlist
+  text = text.replace(
+    /(?<![\p{L}\p{N}_-])([\p{Lu}]{3,}(?:-[\p{Lu}]{2,})*)(?![\p{L}\p{N}_-])/gu,
+    (word, _g, offset: number) => {
+      if (ACRONYM_ALLOWLIST.has(word)) return word;
+      if (SPECIAL_CASE_TOKENS[word]) return SPECIAL_CASE_TOKENS[word]!;
+      if (isTitle || TITLE_CASE_WORDS.has(word)) {
+        return word.charAt(0) + word.slice(1).toLowerCase();
+      }
+      // At start of string or sentence, sentence-case; mid-sentence, lowercase
+      const before = text.slice(0, offset).trimEnd();
+      const isSentenceStart = offset === 0 || /[.!?]$/.test(before);
+      if (isSentenceStart) {
+        return word.charAt(0) + word.slice(1).toLowerCase();
+      }
+      return word.toLowerCase();
+    }
+  );
+
+  // Also normalize standalone 2-letter "UP" in Sedeo Pro Advanced UP
+  text = text.replace(/\bSedeo Pro Advanced UP\b/g, 'Sedeo Pro Advanced Up');
+
+  return text.replace(/\s+/g, ' ').trim();
+}
+
+const CATALAN_LEAK_REGEX =
+  /(?<![\p{L}\p{N}_])(?:amb|per a|dels|pels|lleugera?|lleugers|lleugeres|ultralleugera?|genoll|espatlla|colze|turmell|canell|coix[ií]|coixins|cadira|cadires|banyera|crossa|crosses|f[èe]rula|f[èe]rules|llit|llits|matal[àa]s|matalassos|grua|tractament|recolzament|respatller|respatllers|reposapeus|reposabra[çc]os|el[èe]ctric|el[èe]ctrica|el[èe]ctrics|el[èe]ctriques|mitjan[çc]ant|permet|disposa|estan|són|tancament|microganxet|bresca|colzera|genollera|turmellera|canellera|ombrera|musclera|neopr[èe]|anat[òo]mica?|r[òo]tula|obertura|millora|d[óo]na|suport|barres|disponible en diferents)(?![\p{L}\p{N}_])|(?:^|\s)[dls]['’][\p{L}]|\bsilla i taburete\b/iu;
+
+export function hasCatalanLeaks(text: string): boolean {
+  if (!text.trim()) return false;
+  return CATALAN_LEAK_REGEX.test(text);
+}
+
+export function normalizeServiceBody(rawBody: string, locale: 'ca' | 'es' | 'en' | 'fr'): string {
+  let text = rawBody
+    .replace(/\s*Vegeu taula de mesures\s*/gi, ' ')
+    .replace(/\s*Ver las tablas de medidas\s*/gi, ' ')
+    .replace(/\s*View measurement tables\s*/gi, ' ')
+    .replace(/\s*Voir les tableaux de mesures\s*/gi, ' ')
+    .replace(/\.([A-ZÀÈÉÍÒÓÚÜÑÇ])/g, '. $1')
+    .replace(/\s*-\s*Plataforma baropodomètrica\s*-\s*/gi, ' - Plataforma baropodomètrica - ')
+    .replace(/PRÒTESIS EXTREMITAT INFERIOR/g, "PRÒTESIS D'EXTREMITAT INFERIOR")
+    .replace(/PRÒTESIS EXTREMITAT SUPERIORS/g, "PRÒTESIS D'EXTREMITAT SUPERIOR")
+    .replace(/ÒRTESIS EXTREMITAT INFERIOR/g, "ÒRTESIS D'EXTREMITAT INFERIOR")
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (locale === 'ca') {
+    text = text
+      .replace(/^Qui som\s+/i, '')
+      .replace(/\b(a|de)(\d+)\b/g, '$1 $2')
+      .replace(/\bmasectomia\b/gi, 'mastectomia')
+      .replace(/\bsubstituteix\b/gi, 'substitueix')
+      .replace(/\bindiviudals\b/gi, 'individuals')
+      .replace(/\bconvensional\b/gi, 'convencional')
+      .replace(/(?<![\p{L}\p{N}_])neuromusclesquelètic(?![\p{L}\p{N}_])/giu, 'neuromusculoesquelètic')
+      .replace(/(?<![\p{L}\p{N}_])protetizació(?![\p{L}\p{N}_])/giu, 'protetització')
+      .replace(/(?<![\p{L}\p{N}_])tuolè(?![\p{L}\p{N}_])/giu, 'toluè');
+  } else if (locale === 'es') {
+    text = text
+      .replace(/^Quiénes somos\s+/i, '')
+      .replace(/^Ortopèdia Esportiva\s+/i, '')
+      .replace(/\bsensorizades\b/gi, 'sensorizadas')
+      .replace(/(?<![\p{L}\p{N}_])tuolé(?![\p{L}\p{N}_])/giu, 'tolueno')
+      .replace(/\bgamma\b/gi, 'gama');
+  }
+
+  return text;
+}
+
 export function computeContentHash(payload: unknown): string {
   return crypto.createHash('sha256').update(JSON.stringify(payload)).digest('hex');
 }
@@ -136,6 +383,10 @@ async function main() {
       path.join(generatedDir, 'catalog.json'),
       []
     );
+    const existingServices = await readJsonSafe<ClinicalService[]>(
+      path.join(generatedDir, 'services.json'),
+      []
+    );
     const previousActiveCount = existingCatalog.filter((p) => p.syncMeta.status === 'active').length;
 
     const useRaw = process.argv.includes('--from-raw');
@@ -185,6 +436,7 @@ async function main() {
 
     const now = new Date().toISOString();
     const existingById = new Map(existingCatalog.map((p) => [p.id, p]));
+    const existingServicesById = new Map(existingServices.map((s) => [s.id, s]));
     const seenIds = new Set<string>();
     const nextProducts: Product[] = [];
 
@@ -208,68 +460,126 @@ async function main() {
       });
       const esData = await fetchSpanishProduct(workerFetcher, raw, urlOverrides);
 
-      const nameEs = esData?.nameEs || (await translator.translateText({
-        text: raw.nameCa,
-        sourceLocale: 'ca',
-        targetLocale: 'es',
-        existingTranslation: prev?.name.es,
-        existingMeta: prev?.translations.es,
-      })).text;
+      const cleanNameCa = normalizeCatalogText(raw.nameCa, { isTitle: true, locale: 'ca' });
+      const cleanShortCa = normalizeCatalogText(raw.shortDescriptionCa, { locale: 'ca' });
+      const cleanDescCa = normalizeCatalogText(raw.descriptionCa, { locale: 'ca' });
+
+      const rawNameEs = esData?.nameEs
+        ? normalizeCatalogText(esData.nameEs, { isTitle: true, locale: 'es' })
+        : '';
+      const useOriginNameEs = Boolean(rawNameEs) && !hasCatalanLeaks(rawNameEs);
+      const nameEsRes = useOriginNameEs
+        ? null
+        : await translator.translateText({
+            text: cleanNameCa,
+            sourceLocale: 'ca',
+            targetLocale: 'es',
+            existingTranslation: prev?.name.es,
+            existingMeta: prev?.translations.es,
+          });
+      const nameEs = normalizeCatalogText(
+        useOriginNameEs ? rawNameEs : nameEsRes!.text,
+        { isTitle: true, locale: 'es' }
+      );
 
       const nameEnRes = await translator.translateText({
-        text: raw.nameCa,
+        text: cleanNameCa,
         sourceLocale: 'ca',
         targetLocale: 'en',
         existingTranslation: prev?.name.en,
         existingMeta: prev?.translations.en,
       });
       const nameFrRes = await translator.translateText({
-        text: raw.nameCa,
+        text: cleanNameCa,
         sourceLocale: 'ca',
         targetLocale: 'fr',
         existingTranslation: prev?.name.fr,
         existingMeta: prev?.translations.fr,
       });
+      const nameEn = normalizeCatalogText(nameEnRes.text, { isTitle: true, locale: 'en' });
+      const nameFr = normalizeCatalogText(nameFrRes.text, { isTitle: true, locale: 'fr' });
 
-      const shortEs = esData?.shortDescriptionEs || (await translator.translateText({
-        text: raw.shortDescriptionCa,
-        sourceLocale: 'ca',
-        targetLocale: 'es',
-      })).text;
-      const shortEn = (await translator.translateText({
-        text: raw.shortDescriptionCa,
-        sourceLocale: 'ca',
-        targetLocale: 'en',
-      })).text;
-      const shortFr = (await translator.translateText({
-        text: raw.shortDescriptionCa,
-        sourceLocale: 'ca',
-        targetLocale: 'fr',
-      })).text;
+      const rawShortEs = esData?.shortDescriptionEs
+        ? normalizeCatalogText(esData.shortDescriptionEs, { locale: 'es' })
+        : '';
+      const useOriginShortEs = Boolean(rawShortEs) && !hasCatalanLeaks(rawShortEs);
+      const shortEs = normalizeCatalogText(
+        useOriginShortEs
+          ? rawShortEs
+          : (
+              await translator.translateText({
+                text: cleanShortCa,
+                sourceLocale: 'ca',
+                targetLocale: 'es',
+              })
+            ).text,
+        { locale: 'es' }
+      );
+      const shortEn = normalizeCatalogText(
+        (
+          await translator.translateText({
+            text: cleanShortCa,
+            sourceLocale: 'ca',
+            targetLocale: 'en',
+          })
+        ).text,
+        { locale: 'en' }
+      );
+      const shortFr = normalizeCatalogText(
+        (
+          await translator.translateText({
+            text: cleanShortCa,
+            sourceLocale: 'ca',
+            targetLocale: 'fr',
+          })
+        ).text,
+        { locale: 'fr' }
+      );
 
-      const descEs = esData?.descriptionEs || (await translator.translateText({
-        text: raw.descriptionCa,
-        sourceLocale: 'ca',
-        targetLocale: 'es',
-      })).text;
-      const descEn = (await translator.translateText({
-        text: raw.descriptionCa,
-        sourceLocale: 'ca',
-        targetLocale: 'en',
-      })).text;
-      const descFr = (await translator.translateText({
-        text: raw.descriptionCa,
-        sourceLocale: 'ca',
-        targetLocale: 'fr',
-      })).text;
+      const rawDescEs = esData?.descriptionEs
+        ? normalizeCatalogText(esData.descriptionEs, { locale: 'es' })
+        : '';
+      const useOriginDescEs = Boolean(rawDescEs) && !hasCatalanLeaks(rawDescEs);
+      const descEs = normalizeCatalogText(
+        useOriginDescEs
+          ? rawDescEs
+          : (
+              await translator.translateText({
+                text: cleanDescCa,
+                sourceLocale: 'ca',
+                targetLocale: 'es',
+              })
+            ).text,
+        { locale: 'es' }
+      );
+      const descEn = normalizeCatalogText(
+        (
+          await translator.translateText({
+            text: cleanDescCa,
+            sourceLocale: 'ca',
+            targetLocale: 'en',
+          })
+        ).text,
+        { locale: 'en' }
+      );
+      const descFr = normalizeCatalogText(
+        (
+          await translator.translateText({
+            text: cleanDescCa,
+            sourceLocale: 'ca',
+            targetLocale: 'fr',
+          })
+        ).text,
+        { locale: 'fr' }
+      );
 
       const images = await downloadAndOptimizeImages(
         id,
         raw.imageUrls,
-        raw.nameCa,
+        cleanNameCa,
         nameEs,
-        nameEnRes.text,
-        nameFrRes.text
+        nameEn,
+        nameFr
       );
 
       const contentHash = computeContentHash({
@@ -285,13 +595,17 @@ async function main() {
           key: s.key,
           label: {
             ca: s.label,
-            es: esData?.specsEs[sIdx]?.label || s.label,
+            es:
+              esData?.specsEs[sIdx]?.label ||
+              (await translator.translateText({ text: s.label, sourceLocale: 'ca', targetLocale: 'es' })).text,
             en: (await translator.translateText({ text: s.label, sourceLocale: 'ca', targetLocale: 'en' })).text,
             fr: (await translator.translateText({ text: s.label, sourceLocale: 'ca', targetLocale: 'fr' })).text,
           },
           value: {
             ca: s.value,
-            es: esData?.specsEs[sIdx]?.value || s.value,
+            es:
+              esData?.specsEs[sIdx]?.value ||
+              (await translator.translateText({ text: s.value, sourceLocale: 'ca', targetLocale: 'es' })).text,
             en: (await translator.translateText({ text: s.value, sourceLocale: 'ca', targetLocale: 'en' })).text,
             fr: (await translator.translateText({ text: s.value, sourceLocale: 'ca', targetLocale: 'fr' })).text,
           },
@@ -307,17 +621,17 @@ async function main() {
           cmsId: raw.cmsId,
         },
         slugs: {
-          ca: `${id}-${slugify(raw.nameCa)}`,
+          ca: `${id}-${slugify(cleanNameCa)}`,
           es: `${id}-${slugify(nameEs)}`,
-          en: `${id}-${slugify(nameEnRes.text)}`,
-          fr: `${id}-${slugify(nameFrRes.text)}`,
+          en: `${id}-${slugify(nameEn)}`,
+          fr: `${id}-${slugify(nameFr)}`,
         },
         categoryId: `cat-${raw.categoryId}`,
         subcategoryIds: raw.subcategoryIds.map((s) => `cat-${s}`),
         brand: raw.brand,
-        name: { ca: raw.nameCa, es: nameEs, en: nameEnRes.text, fr: nameFrRes.text },
-        shortDescription: { ca: raw.shortDescriptionCa, es: shortEs, en: shortEn, fr: shortFr },
-        description: { ca: raw.descriptionCa, es: descEs, en: descEn, fr: descFr },
+        name: { ca: cleanNameCa, es: nameEs, en: nameEn, fr: nameFr },
+        shortDescription: { ca: cleanShortCa, es: shortEs, en: shortEn, fr: shortFr },
+        description: { ca: cleanDescCa, es: descEs, en: descEn, fr: descFr },
         specs,
         price: {
           amount: raw.priceAmount,
@@ -336,16 +650,16 @@ async function main() {
         isHidden: prev?.isHidden ?? false,
         seo: {
           title: {
-            ca: `${raw.nameCa} | Ortopèdia Soler Girona`,
+            ca: `${cleanNameCa} | Ortopèdia Soler Girona`,
             es: `${nameEs} | Ortopedia Soler Girona`,
-            en: `${nameEnRes.text} | Ortopèdia Soler Girona`,
-            fr: `${nameFrRes.text} | Ortopèdia Soler Girona`,
+            en: `${nameEn} | Ortopèdia Soler Girona`,
+            fr: `${nameFr} | Ortopèdia Soler Gérone`,
           },
           description: {
-            ca: raw.shortDescriptionCa || raw.nameCa,
-            es: shortEs || nameEs,
-            en: shortEn || nameEnRes.text,
-            fr: shortFr || nameFrRes.text,
+            ca: cleanShortCa || cleanDescCa || cleanNameCa,
+            es: shortEs || descEs || nameEs,
+            en: shortEn || descEn || nameEn,
+            fr: shortFr || descFr || nameFr,
           },
         },
         syncMeta: {
@@ -358,25 +672,26 @@ async function main() {
           missingRuns: 0,
         },
         translations: {
-          es: esData
-            ? {
-                status: 'source',
-                sourceLocale: 'es',
-                sourceHash: hashSourceText(nameEs),
-                glossaryVersion: glossary.version,
-                provider: 'origin-es',
-                updatedAt: now,
-                reviewRequired: false,
-              }
-            : {
-                status: 'machine',
-                sourceLocale: 'ca',
-                sourceHash: hashSourceText(raw.nameCa),
-                glossaryVersion: glossary.version,
-                provider: 'glossary-fallback',
-                updatedAt: now,
-                reviewRequired: false,
-              },
+          es:
+            useOriginNameEs && useOriginDescEs
+              ? {
+                  status: 'source',
+                  sourceLocale: 'es',
+                  sourceHash: hashSourceText(nameEs),
+                  glossaryVersion: glossary.version,
+                  provider: 'origin-es',
+                  updatedAt: now,
+                  reviewRequired: false,
+                }
+              : nameEsRes?.meta ?? {
+                  status: 'machine',
+                  sourceLocale: 'ca',
+                  sourceHash: hashSourceText(cleanNameCa),
+                  glossaryVersion: glossary.version,
+                  provider: 'glossary-fallback',
+                  updatedAt: now,
+                  reviewRequired: false,
+                },
           en: nameEnRes.meta,
           fr: nameFrRes.meta,
         },
@@ -422,26 +737,45 @@ async function main() {
     }
 
     console.log(`3/5 Processing ${scraped.categories.length} categories & ${scraped.services.length} services...`);
-    const CATEGORY_NAME_FIXES: Record<string, string> = {
-      'scooter': 'Scooters',
-      'extremidades inferiores': 'Extremitats inferiors',
-    };
     const categories: Category[] = [];
     for (const c of scraped.categories) {
-      const normalizedNameCa = CATEGORY_NAME_FIXES[c.name.trim().toLowerCase()] ?? c.name.trim();
-      const nameEs = (await translator.translateText({ text: normalizedNameCa, sourceLocale: 'ca', targetLocale: 'es' })).text;
-      const nameEn = (await translator.translateText({ text: normalizedNameCa, sourceLocale: 'ca', targetLocale: 'en' })).text;
-      const nameFr = (await translator.translateText({ text: normalizedNameCa, sourceLocale: 'ca', targetLocale: 'fr' })).text;
-      const descCa = c.description || normalizedNameCa;
-      const descEs = (await translator.translateText({ text: descCa, sourceLocale: 'ca', targetLocale: 'es' })).text;
-      const descEn = (await translator.translateText({ text: descCa, sourceLocale: 'ca', targetLocale: 'en' })).text;
-      const descFr = (await translator.translateText({ text: descCa, sourceLocale: 'ca', targetLocale: 'fr' })).text;
+      const normalizedNameCa = normalizeCategoryNameCa(c.name, c.cmsId);
+      const nameEs = normalizeCatalogText(
+        (await translator.translateText({ text: normalizedNameCa, sourceLocale: 'ca', targetLocale: 'es' })).text,
+        { isTitle: true, locale: 'es' }
+      );
+      const nameEn = normalizeCatalogText(
+        (await translator.translateText({ text: normalizedNameCa, sourceLocale: 'ca', targetLocale: 'en' })).text,
+        { isTitle: true, locale: 'en' }
+      );
+      const nameFr = normalizeCatalogText(
+        (await translator.translateText({ text: normalizedNameCa, sourceLocale: 'ca', targetLocale: 'fr' })).text,
+        { isTitle: true, locale: 'fr' }
+      );
+      const descCa =
+        (c.description ? normalizeCatalogText(c.description, { locale: 'ca' }) : '') ||
+        CATEGORY_DESCRIPTIONS_CA[c.cmsId] ||
+        normalizedNameCa;
+      const descEs = normalizeCatalogText(
+        (await translator.translateText({ text: descCa, sourceLocale: 'ca', targetLocale: 'es' })).text,
+        { locale: 'es' }
+      );
+      const descEn = normalizeCatalogText(
+        (await translator.translateText({ text: descCa, sourceLocale: 'ca', targetLocale: 'en' })).text,
+        { locale: 'en' }
+      );
+      const descFr = normalizeCatalogText(
+        (await translator.translateText({ text: descCa, sourceLocale: 'ca', targetLocale: 'fr' })).text,
+        { locale: 'fr' }
+      );
+
+      const resolvedParentCmsId = c.parentCmsId ?? CATEGORY_PARENT_MAP[c.cmsId] ?? null;
 
       categories.push(
         CategorySchema.parse({
           id: `cat-${c.cmsId}`,
           cmsId: c.cmsId,
-          parentId: c.parentCmsId ? `cat-${c.parentCmsId}` : null,
+          parentId: resolvedParentCmsId ? `cat-${resolvedParentCmsId}` : null,
           slugs: {
             ca: `${c.cmsId}-${slugify(normalizedNameCa)}`,
             es: `${c.cmsId}-${slugify(nameEs)}`,
@@ -460,23 +794,80 @@ async function main() {
     const SERVICE_TITLE_FIXES: Record<string, string> = {
       'masectomia i presoteràpia': 'Mastectomia i pressoteràpia',
     };
+    const SERVICE_TITLE_FIXES_ES: Record<string, string> = {
+      'masectomía y presoterapia': 'Mastectomía y presoterapia',
+    };
+    const SERVICE_HIGHLIGHTS: Record<string, Array<{ ca: string; es: string; en: string; fr: string }>> = {
+      '6': [
+        { ca: 'Tecnologia CAD-CAM', es: 'Tecnología CAD-CAM', en: 'CAD-CAM technology', fr: 'Technologie CAD-CAM' },
+        { ca: 'Alineament Laser Posture', es: 'Alineación Laser Posture', en: 'Laser Posture alignment', fr: 'Alignement Laser Posture' },
+        { ca: 'Certificació Otto Bock C-Leg i Genium', es: 'Certificación Otto Bock C-Leg y Genium', en: 'Otto Bock C-Leg & Genium certified', fr: 'Certifié Otto Bock C-Leg et Genium' },
+      ],
+      '7': [
+        { ca: 'Adaptació a mida', es: 'Adaptación a medida', en: 'Custom fitting', fr: 'Adaptation sur mesure' },
+        { ca: 'Extremitat superior, inferior i columna', es: 'Extremidad superior, inferior y columna', en: 'Upper limb, lower limb & spine', fr: 'Membre supérieur, inférieur et rachis' },
+        { ca: 'Ortopèdia infantil', es: 'Ortopedia infantil', en: 'Pediatric orthopedics', fr: 'Orthopédie pédiatrique' },
+      ],
+      '10': [
+        { ca: 'INSOLER · Escàner 2D i 3D', es: 'INSOLER · Escáner 2D y 3D', en: 'INSOLER · 2D & 3D scanning', fr: 'INSOLER · Scanner 2D et 3D' },
+        { ca: 'Plataforma baropodomètrica', es: 'Plataforma baropodométrica', en: 'Baropodometric platform', fr: 'Plateforme baropodométrique' },
+        { ca: 'Especialistes en peu diabètic', es: 'Especialistas en pie diabético', en: 'Diabetic foot specialists', fr: 'Spécialistes du pied diabétique' },
+      ],
+      '8': [
+        { ca: 'Drenatge limfàtic', es: 'Drenaje linfático', en: 'Lymphatic drainage', fr: 'Drainage lymphatique' },
+        { ca: 'Peces compressives a mida', es: 'Prendas compresivas a medida', en: 'Custom compression garments', fr: 'Vêtements compressifs sur mesure' },
+        { ca: 'Atenció íntima personalitzada', es: 'Atención íntima personalizada', en: 'Personalized private fitting', fr: 'Accompagnement personnalisé' },
+      ],
+      '9': [
+        { ca: 'Prevenció de lesions', es: 'Prevención de lesiones', en: 'Injury prevention', fr: 'Prévention des blessures' },
+        { ca: 'Plantilles i ortesis esportives', es: 'Plantillas y órtesis deportivas', en: 'Sports insoles & braces', fr: 'Semelles et orthèses sportives' },
+      ],
+    };
+
     const services: ClinicalService[] = [];
     for (const s of scraped.services) {
+      const prevSvc = existingServicesById.get(`svc-${s.cmsId}`);
       const normalizedTitleCa = SERVICE_TITLE_FIXES[s.titleCa.trim().toLowerCase()] ?? s.titleCa.trim();
-      const cleanBodyCa = cleanCmsBodyText(s.bodyCa, s.titleCa);
-      const cleanSummaryCa = cleanBodyCa.slice(0, 220).trim() + (cleanBodyCa.length > 220 ? '…' : '');
+      const rawBodyCa = cleanCmsBodyText(s.bodyCa, s.titleCa);
+      const cleanBodyCa = normalizeServiceBody(rawBodyCa, 'ca');
+      const cleanSummaryCa =
+        cleanBodyCa.replace(/\s+/g, ' ').slice(0, 220).trim() +
+        (cleanBodyCa.length > 220 ? '…' : '');
+
       const esSvc = await fetchSpanishService(fetcher, s, urlOverrides);
-      const titleEs = esSvc?.titleEs || (await translator.translateText({ text: normalizedTitleCa, sourceLocale: 'ca', targetLocale: 'es' })).text;
+      const rawTitleEs =
+        esSvc?.titleEs ||
+        (prevSvc?.translations.es.provider === 'origin-es' ? prevSvc.title.es : '') ||
+        (await translator.translateText({ text: normalizedTitleCa, sourceLocale: 'ca', targetLocale: 'es' })).text;
+      const titleEs = SERVICE_TITLE_FIXES_ES[rawTitleEs.trim().toLowerCase()] ?? rawTitleEs.trim();
+
       const titleEn = await translator.translateText({ text: normalizedTitleCa, sourceLocale: 'ca', targetLocale: 'en' });
       const titleFr = await translator.translateText({ text: normalizedTitleCa, sourceLocale: 'ca', targetLocale: 'fr' });
 
-      const summaryEs = esSvc?.summaryEs || (await translator.translateText({ text: cleanSummaryCa, sourceLocale: 'ca', targetLocale: 'es' })).text;
-      const summaryEn = (await translator.translateText({ text: cleanSummaryCa, sourceLocale: 'ca', targetLocale: 'en' })).text;
-      const summaryFr = (await translator.translateText({ text: cleanSummaryCa, sourceLocale: 'ca', targetLocale: 'fr' })).text;
+      const rawBodyEs =
+        esSvc?.bodyEs ||
+        (prevSvc?.translations.es.provider === 'origin-es' ? prevSvc.body.es : '') ||
+        (await translator.translateText({ text: cleanBodyCa, sourceLocale: 'ca', targetLocale: 'es' })).text;
+      const bodyEs = normalizeServiceBody(rawBodyEs, 'es');
+      const summaryEs =
+        bodyEs.replace(/\s+/g, ' ').slice(0, 220).trim() +
+        (bodyEs.length > 220 ? '…' : '');
 
-      const bodyEs = esSvc?.bodyEs || (await translator.translateText({ text: cleanBodyCa, sourceLocale: 'ca', targetLocale: 'es' })).text;
-      const bodyEn = (await translator.translateText({ text: cleanBodyCa, sourceLocale: 'ca', targetLocale: 'en' })).text;
-      const bodyFr = (await translator.translateText({ text: cleanBodyCa, sourceLocale: 'ca', targetLocale: 'fr' })).text;
+      const bodyEn = normalizeServiceBody(
+        (await translator.translateText({ text: cleanBodyCa, sourceLocale: 'ca', targetLocale: 'en' })).text,
+        'en'
+      );
+      const summaryEn =
+        bodyEn.replace(/\s+/g, ' ').slice(0, 220).trim() +
+        (bodyEn.length > 220 ? '…' : '');
+
+      const bodyFr = normalizeServiceBody(
+        (await translator.translateText({ text: cleanBodyCa, sourceLocale: 'ca', targetLocale: 'fr' })).text,
+        'fr'
+      );
+      const summaryFr =
+        bodyFr.replace(/\s+/g, ' ').slice(0, 220).trim() +
+        (bodyFr.length > 220 ? '…' : '');
 
       services.push(
         ClinicalServiceSchema.parse({
@@ -493,19 +884,19 @@ async function main() {
           body: { ca: cleanBodyCa, es: bodyEs, en: bodyEn, fr: bodyFr },
           sourceUrlCa: s.urlCa,
           sourceUrlEs: s.urlEs,
-          highlights: [],
+          highlights: SERVICE_HIGHLIGHTS[s.cmsId] ?? [],
           syncMeta: {
-            contentHash: computeContentHash({ titleCa: s.titleCa, bodyCa: cleanBodyCa }),
+            contentHash: computeContentHash({ titleCa: normalizedTitleCa, bodyCa: cleanBodyCa }),
             lastSeenAt: now,
             lastChangedAt: now,
           },
           translations: {
             es: {
-              status: esSvc ? 'source' : 'machine',
-              sourceLocale: esSvc ? 'es' : 'ca',
+              status: esSvc || prevSvc?.translations.es.provider === 'origin-es' ? 'source' : 'machine',
+              sourceLocale: esSvc || prevSvc?.translations.es.provider === 'origin-es' ? 'es' : 'ca',
               sourceHash: hashSourceText(titleEs),
               glossaryVersion: glossary.version,
-              provider: esSvc ? 'origin-es' : 'glossary-fallback',
+              provider: esSvc || prevSvc?.translations.es.provider === 'origin-es' ? 'origin-es' : 'glossary-fallback',
               updatedAt: now,
               reviewRequired: false,
             },

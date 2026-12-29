@@ -1,12 +1,23 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { describe, expect, it } from 'vitest';
-import { GlossaryFileSchema, LOCALES, Product } from '../../src/lib/catalog/schema';
+import { afterEach, describe, expect, it } from 'vitest';
+import {
+  ClinicalService,
+  GlossaryFileSchema,
+  LOCALES,
+  Product,
+} from '../../src/lib/catalog/schema';
 import {
   buildBreadcrumbJsonLd,
   buildMedicalBusinessJsonLd,
   buildProductJsonLd,
+  buildServiceJsonLd,
+  buildServicesJsonLd,
 } from '../../src/lib/seo/jsonld';
+import {
+  buildSitemapEntries,
+  formatLocalizedUrl,
+} from '../../src/lib/seo/metadata';
 
 function collectLeafKeys(obj: Record<string, unknown>, prefix = ''): string[] {
   const keys: string[] = [];
@@ -301,5 +312,158 @@ describe('SEO JSON-LD builders', () => {
         },
       ],
     });
+  });
+
+  afterEach(() => {
+    delete process.env.GITHUB_PAGES;
+    delete process.env.NEXT_PUBLIC_STATIC_EXPORT;
+  });
+
+  it('buildServiceJsonLd and buildServicesJsonLd build valid Schema.org Service and ItemList entries', () => {
+    const sampleService: ClinicalService = {
+      id: 'svc-6',
+      cmsId: '6',
+      slugs: { ca: '6-protesis', es: '6-protesis', en: '6-prostheses', fr: '6-protheses' },
+      title: { ca: 'Pròtesis', es: 'Prótesis', en: 'Prostheses', fr: 'Prothèses' },
+      summary: {
+        ca: 'Pròtesis a mida amb tecnologia CAD-CAM.',
+        es: 'Prótesis a medida con tecnología CAD-CAM.',
+        en: 'Custom prostheses with CAD-CAM technology.',
+        fr: 'Prothèses sur mesure avec technologie CAD-CAM.',
+      },
+      body: {
+        ca: 'Cos complet en català.',
+        es: 'Cuerpo completo en español.',
+        en: 'Full English description.',
+        fr: 'Description complète en français.',
+      },
+      sourceUrlCa: 'https://www.ortopediasoler.cat/ca/content/6-protesis',
+      highlights: [],
+      syncMeta: {
+        contentHash: 'hash',
+        lastSeenAt: '2026-01-01T00:00:00.000Z',
+        lastChangedAt: '2026-01-01T00:00:00.000Z',
+      },
+      translations: {
+        es: {
+          status: 'source',
+          sourceLocale: 'es',
+          sourceHash: 'h',
+          glossaryVersion: '2.0.0',
+          updatedAt: '2026-01-01T00:00:00.000Z',
+          reviewRequired: false,
+        },
+        en: {
+          status: 'machine',
+          sourceLocale: 'ca',
+          sourceHash: 'h',
+          glossaryVersion: '2.0.0',
+          updatedAt: '2026-01-01T00:00:00.000Z',
+          reviewRequired: false,
+        },
+        fr: {
+          status: 'machine',
+          sourceLocale: 'ca',
+          sourceHash: 'h',
+          glossaryVersion: '2.0.0',
+          updatedAt: '2026-01-01T00:00:00.000Z',
+          reviewRequired: false,
+        },
+      },
+    };
+
+    const single = buildServiceJsonLd(sampleService, 'en', baseUrl);
+    expect(single['@context']).toBe('https://schema.org');
+    expect(single['@type']).toBe('Service');
+    expect(single.name).toBe('Prostheses');
+    expect(single.serviceType).toBe('Prostheses');
+    expect(single.url).toBe(`${baseUrl}/en/serveis#svc-6`);
+    expect(single.provider).toMatchObject({
+      '@type': 'MedicalBusiness',
+      name: 'Ortopèdia Soler',
+      telephone: '+34972208445',
+    });
+    expect(single.availableLanguage).toEqual(['ca', 'es', 'en', 'fr']);
+
+    process.env.GITHUB_PAGES = 'true';
+    const list = buildServicesJsonLd(
+      [sampleService],
+      'ca',
+      'https://marcvilab.github.io/ORTOPEDIA-VILASOLER'
+    );
+    expect(list['@type']).toBe('ItemList');
+    expect(list.url).toBe('https://marcvilab.github.io/ORTOPEDIA-VILASOLER/ca/serveis/');
+    expect(list.numberOfItems).toBe(1);
+    expect(list.itemListElement[0]?.item.url).toBe(
+      'https://marcvilab.github.io/ORTOPEDIA-VILASOLER/ca/serveis/#svc-6'
+    );
+  });
+
+  it('buildSitemapEntries enforces trailingSlash and x-default hreflang for GitHub Pages export', () => {
+    const prod = makeSampleProduct();
+    const pagesBase = 'https://marcvilab.github.io/ORTOPEDIA-VILASOLER';
+
+    const pagesEntries = buildSitemapEntries({
+      baseUrl: pagesBase,
+      products: [prod],
+      trailingSlash: true,
+    });
+    const homeCa = pagesEntries.find((e) => e.url === `${pagesBase}/ca/`);
+    expect(homeCa).toBeDefined();
+    expect(homeCa?.alternates?.languages?.ca).toBe(`${pagesBase}/ca/`);
+    expect(homeCa?.alternates?.languages?.['x-default']).toBe(`${pagesBase}/ca/`);
+
+    const prodEn = pagesEntries.find(
+      (e) => e.url === `${pagesBase}/en/producte/os-101-wheelchair/`
+    );
+    expect(prodEn).toBeDefined();
+    expect(prodEn?.alternates?.languages?.fr).toBe(
+      `${pagesBase}/fr/producte/os-101-fauteuil-roulant/`
+    );
+
+    const standardEntries = buildSitemapEntries({
+      baseUrl,
+      products: [prod],
+      trailingSlash: false,
+    });
+    expect(standardEntries[0]?.url).toBe(`${baseUrl}/ca`);
+    expect(formatLocalizedUrl(baseUrl, 'es', '/cataleg', true)).toBe(
+      `${baseUrl}/es/cataleg/`
+    );
+    expect(formatLocalizedUrl(baseUrl, 'es', '/cataleg', false)).toBe(
+      `${baseUrl}/es/cataleg`
+    );
+  });
+});
+
+describe('i18n message placeholder parity', () => {
+  it('keeps identical interpolation placeholders across ca, es, en, and fr', async () => {
+    const messagesDir = path.join(process.cwd(), 'messages');
+    const flatten = (obj: Record<string, unknown>, prefix = ''): Record<string, string> => {
+      const out: Record<string, string> = {};
+      for (const [k, v] of Object.entries(obj)) {
+        const key = prefix ? `${prefix}.${k}` : k;
+        if (v !== null && typeof v === 'object' && !Array.isArray(v)) {
+          Object.assign(out, flatten(v as Record<string, unknown>, key));
+        } else {
+          out[key] = String(v);
+        }
+      }
+      return out;
+    };
+
+    const caMap = flatten(
+      JSON.parse(await fs.readFile(path.join(messagesDir, 'ca.json'), 'utf8'))
+    );
+    for (const loc of LOCALES) {
+      const locMap = flatten(
+        JSON.parse(await fs.readFile(path.join(messagesDir, `${loc}.json`), 'utf8'))
+      );
+      for (const key of Object.keys(caMap)) {
+        const phCa = (caMap[key]!.match(/\{[a-zA-Z0-9_]+\}/g) || []).sort();
+        const phLoc = (locMap[key]!.match(/\{[a-zA-Z0-9_]+\}/g) || []).sort();
+        expect(phLoc, `Placeholder mismatch at ${loc}.${key}`).toEqual(phCa);
+      }
+    }
   });
 });

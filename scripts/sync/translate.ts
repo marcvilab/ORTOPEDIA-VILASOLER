@@ -60,14 +60,34 @@ export async function saveTranslationCache(cache: TranslationCache): Promise<voi
   await fs.writeFile(filePath, JSON.stringify(cache, null, 2), 'utf8');
 }
 
-function applyGlossaryFallback(
+export function applyGlossaryFallback(
   text: string,
   sourceLocale: 'ca' | 'es',
   targetLocale: 'ca' | 'es' | 'en' | 'fr',
   glossary: GlossaryFile
 ): string {
   if (!text.trim()) return '';
+
+  // Protect doNotTranslate terms longest-first so partial glossary rules cannot alter brand/model names
+  const placeholders: string[] = [];
   let result = text;
+  const protectedTerms = [...glossary.doNotTranslate]
+    .filter((t) => t.trim().length > 0)
+    .sort((a, b) => b.length - a.length);
+
+  for (const brand of protectedTerms) {
+    const escaped = brand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(
+      `(?<![\\p{L}\\p{N}_])${escaped}(?![\\p{L}\\p{N}_])`,
+      'gu'
+    );
+    result = result.replace(regex, (matched) => {
+      const token = `\uE000${placeholders.length}\uE001`;
+      placeholders.push(matched);
+      return token;
+    });
+  }
+
   // Sort longest terms first to avoid partial replacements
   const sortedTerms = [...glossary.terms].sort(
     (a, b) => b[sourceLocale].length - a[sourceLocale].length
@@ -77,14 +97,32 @@ function applyGlossaryFallback(
     const tgt = term[targetLocale];
     if (!src || !tgt) continue;
     const escaped = src.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const regex = new RegExp(`\\b${escaped}\\b`, 'gi');
+    const regex = new RegExp(
+      `(?<![\\p{L}\\p{N}_])${escaped}(?![\\p{L}\\p{N}_])`,
+      'giu'
+    );
     result = result.replace(regex, (matched) => {
-      if (matched[0] && matched[0] === matched[0].toUpperCase()) {
+      const isAllCaps =
+        matched.length > 1 &&
+        matched === matched.toUpperCase() &&
+        matched !== matched.toLowerCase();
+      if (isAllCaps) {
+        return tgt.charAt(0).toUpperCase() + tgt.slice(1);
+      }
+      if (
+        matched[0] &&
+        matched[0] === matched[0].toUpperCase() &&
+        matched[0] !== matched[0].toLowerCase()
+      ) {
         return tgt.charAt(0).toUpperCase() + tgt.slice(1);
       }
       return tgt;
     });
   }
+
+  // Restore protected terms
+  result = result.replace(/\uE000(\d+)\uE001/g, (_, idx) => placeholders[Number(idx)] ?? '');
+
   return result;
 }
 

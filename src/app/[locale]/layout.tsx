@@ -7,6 +7,7 @@ import { notFound } from 'next/navigation';
 import { CookieBanner } from '@/components/CookieBanner';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
+import { MobileActionBar } from '@/components/MobileActionBar';
 import { routing } from '@/i18n/routing';
 import { Locale } from '@/lib/catalog/schema';
 import { getEnv } from '@/lib/env';
@@ -75,7 +76,10 @@ export default async function LocaleLayout({
             <main id="main-content" className="flex-1">
               {children}
             </main>
-            <Footer />
+            <div className="pb-20 md:pb-0">
+              <Footer />
+            </div>
+            <MobileActionBar />
             <CookieBanner />
           </NextIntlClientProvider>
         </ThemeProvider>

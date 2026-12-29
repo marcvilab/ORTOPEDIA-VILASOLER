@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "doNotTranslate": [
     "Ortopèdia Soler",
     "Otto Bock",
@@ -10,41 +10,57 @@
     "Invacare",
     "Sunrise Medical",
     "Breezy",
+    "Quickie",
+    "RGK",
+    "Aquatec",
+    "Vermeiren",
+    "Bauerfeind",
+    "Aircast",
+    "Exos",
+    "Actimove",
+    "Medi",
+    "INSOLER",
+    "Flotech",
+    "Flo-Tech",
+    "Matrx",
+    "Sedeo",
+    "Sedeo Pro",
+    "Sedeo Lite",
+    "Sedeo Pro Flexible",
+    "Sedeo Pro Advanced",
+    "AirTech",
+    "Dartex",
+    "Kraton",
+    "BOA",
     "CAD-CAM",
     "Laser Posture",
     "Girona",
-    "Bernat Boades"
+    "Bernat Boades",
+    "Gerds",
+    "Narcís Soler Tomàs",
+    "Joan Soler i Galí",
+    "Palumbo",
+    "Pavlik",
+    "Kallabis",
+    "Jewett",
+    "Heart Hugger",
+    "Hallux Valgus",
+    "Norton",
+    "Waterlow",
+    "Haglund",
+    "Schlatter",
+    "Bennet",
+    "Rolando",
+    "Alux",
+    "Linak",
+    "Core Line"
   ],
   "terms": [
     {
-      "ca": "òrtesi",
-      "es": "órtesis",
-      "en": "orthosis",
-      "fr": "orthèse"
-    },
-    {
-      "ca": "òrtesis",
-      "es": "órtesis",
-      "en": "orthoses",
-      "fr": "orthèses"
-    },
-    {
-      "ca": "pròtesi",
-      "es": "prótesis",
-      "en": "prosthesis",
-      "fr": "prothèse"
-    },
-    {
-      "ca": "pròtesis",
-      "es": "prótesis",
-      "en": "prostheses",
-      "fr": "prothèses"
-    },
-    {
-      "ca": "cadira de rodes",
-      "es": "silla de ruedas",
-      "en": "wheelchair",
-      "fr": "fauteuil roulant"
+      "ca": "cadires de rodes elèctriques",
+      "es": "sillas de ruedas eléctricas",
+      "en": "electric wheelchairs",
+      "fr": "fauteuils roulants électriques"
     },
     {
       "ca": "cadira de rodes elèctrica",
@@ -53,10 +69,334 @@
       "fr": "fauteuil roulant électrique"
     },
     {
+      "ca": "cadires de rodes infantils",
+      "es": "sillas de ruedas infantiles",
+      "en": "pediatric wheelchairs",
+      "fr": "fauteuils roulants pédiatriques"
+    },
+    {
+      "ca": "cadira de rodes infantil",
+      "es": "silla de ruedas infantil",
+      "en": "pediatric wheelchair",
+      "fr": "fauteuil roulant pédiatrique"
+    },
+    {
+      "ca": "cadires de rodes",
+      "es": "sillas de ruedas",
+      "en": "wheelchairs",
+      "fr": "fauteuils roulants"
+    },
+    {
+      "ca": "cadira de rodes",
+      "es": "silla de ruedas",
+      "en": "wheelchair",
+      "fr": "fauteuil roulant"
+    },
+    {
+      "ca": "cadira rodes elèctrica",
+      "es": "silla de ruedas eléctrica",
+      "en": "electric wheelchair",
+      "fr": "fauteuil roulant électrique"
+    },
+    {
+      "ca": "cadira rodes infantil",
+      "es": "silla de ruedas infantil",
+      "en": "pediatric wheelchair",
+      "fr": "fauteuil roulant pédiatrique"
+    },
+    {
+      "ca": "cadira rodes",
+      "es": "silla de ruedas",
+      "en": "wheelchair",
+      "fr": "fauteuil roulant"
+    },
+    {
+      "ca": "cadira elèctrica infantil",
+      "es": "silla eléctrica infantil",
+      "en": "pediatric electric wheelchair",
+      "fr": "fauteuil roulant électrique pédiatrique"
+    },
+    {
+      "ca": "cadira i seient de dutxa",
+      "es": "silla y asiento de ducha",
+      "en": "shower chairs and seats",
+      "fr": "chaises et sièges de douche"
+    },
+    {
+      "ca": "seient i banqueta de banyera",
+      "es": "asiento y banqueta de bañera",
+      "en": "bath seats and benches",
+      "fr": "sièges et bancs de baignoire"
+    },
+    {
+      "ca": "cadira de dutxa i wc",
+      "es": "silla de ducha y WC",
+      "en": "shower and commode chair",
+      "fr": "chaise de douche et garde-robe"
+    },
+    {
+      "ca": "cadira de bany plegable",
+      "es": "silla de baño plegable",
+      "en": "foldable bath chair",
+      "fr": "chaise de bain pliante"
+    },
+    {
+      "ca": "cadira de dutxa",
+      "es": "silla de ducha",
+      "en": "shower chair",
+      "fr": "chaise de douche"
+    },
+    {
+      "ca": "cadires wc",
+      "es": "sillas WC",
+      "en": "commode chairs",
+      "fr": "chaises garde-robe"
+    },
+    {
+      "ca": "cadira wc",
+      "es": "silla WC",
+      "en": "commode chair",
+      "fr": "chaise garde-robe"
+    },
+    {
+      "ca": "accessoris de mobilitat",
+      "es": "accesorios de movilidad",
+      "en": "mobility accessories",
+      "fr": "accessoires de mobilité"
+    },
+    {
+      "ca": "accessoris de descans",
+      "es": "accesorios de descanso",
+      "en": "homecare accessories",
+      "fr": "accessoires de repos et confort"
+    },
+    {
+      "ca": "accessoris de bany",
+      "es": "accesorios de baño",
+      "en": "bathroom safety accessories",
+      "fr": "accessoires de salle de bain"
+    },
+    {
+      "ca": "crosses i bastons",
+      "es": "muletas y bastones",
+      "en": "crutches and canes",
+      "fr": "béquilles et cannes"
+    },
+    {
+      "ca": "grues i elevadors",
+      "es": "grúas y elevadores",
+      "en": "patient hoists and lifters",
+      "fr": "lève-personnes et élévateurs"
+    },
+    {
+      "ca": "grua de transferència",
+      "es": "grúa de transferencia",
+      "en": "patient hoist",
+      "fr": "lève-personne"
+    },
+    {
+      "ca": "grua bipedestadora",
+      "es": "grúa de bipedestación",
+      "en": "standing hoist",
+      "fr": "verticalisateur"
+    },
+    {
+      "ca": "elevador de vàter",
+      "es": "elevador de WC",
+      "en": "raised toilet seat",
+      "fr": "rehausseur de WC"
+    },
+    {
+      "ca": "ajudes vàter",
+      "es": "ayudas WC",
+      "en": "toilet safety aids",
+      "fr": "aides aux toilettes"
+    },
+    {
+      "ca": "material esportiu",
+      "es": "material deportivo",
+      "en": "sports medicine & recovery",
+      "fr": "matériel sportif"
+    },
+    {
+      "ca": "ortopèdia esportiva",
+      "es": "ortopedia deportiva",
+      "en": "sports orthopedics",
+      "fr": "orthopédie sportive"
+    },
+    {
+      "ca": "mastectomia i pressoteràpia",
+      "es": "mastectomía y presoterapia",
+      "en": "mastectomy & pressotherapy",
+      "fr": "mastectomie et pressothérapie"
+    },
+    {
+      "ca": "plantilles a mida",
+      "es": "plantillas a medida",
+      "en": "custom orthotic insoles",
+      "fr": "semelles orthopédiques sur mesure"
+    },
+    {
+      "ca": "extremitat superior",
+      "es": "extremidad superior",
+      "en": "upper limb",
+      "fr": "membre supérieur"
+    },
+    {
+      "ca": "extremitats superiors",
+      "es": "extremidades superiores",
+      "en": "upper limbs",
+      "fr": "membres supérieurs"
+    },
+    {
+      "ca": "extremitat inferior",
+      "es": "extremidad inferior",
+      "en": "lower limb",
+      "fr": "membre inférieur"
+    },
+    {
+      "ca": "extremitats inferiors",
+      "es": "extremidades inferiores",
+      "en": "lower limbs",
+      "fr": "membres inférieurs"
+    },
+    {
+      "ca": "membre inferior",
+      "es": "miembro inferior",
+      "en": "lower limb",
+      "fr": "membre inférieur"
+    },
+    {
+      "ca": "columna vertebral",
+      "es": "columna vertebral",
+      "en": "spine",
+      "fr": "colonne vertébrale"
+    },
+    {
+      "ca": "zona lumbar",
+      "es": "zona lumbar",
+      "en": "lumbar region",
+      "fr": "zone lombaire"
+    },
+    {
+      "ca": "zona isquial",
+      "es": "zona isquiática",
+      "en": "ischial area",
+      "fr": "zone ischiatique"
+    },
+    {
+      "ca": "òrtesis",
+      "es": "órtesis",
+      "en": "orthoses",
+      "fr": "orthèses"
+    },
+    {
+      "ca": "òrtesi",
+      "es": "órtesis",
+      "en": "orthosis",
+      "fr": "orthèse"
+    },
+    {
+      "ca": "ortesis",
+      "es": "órtesis",
+      "en": "orthosis",
+      "fr": "orthèse"
+    },
+    {
+      "ca": "ortesi",
+      "es": "órtesis",
+      "en": "orthosis",
+      "fr": "orthèse"
+    },
+    {
+      "ca": "pròtesis",
+      "es": "prótesis",
+      "en": "prostheses",
+      "fr": "prothèses"
+    },
+    {
+      "ca": "pròtesi",
+      "es": "prótesis",
+      "en": "prosthesis",
+      "fr": "prothèse"
+    },
+    {
+      "ca": "complements",
+      "es": "complementos",
+      "en": "daily living aids",
+      "fr": "compléments et aides"
+    },
+    {
+      "ca": "accessoris",
+      "es": "accesorios",
+      "en": "accessories",
+      "fr": "accessoires"
+    },
+    {
+      "ca": "mobilitat",
+      "es": "movilidad",
+      "en": "mobility",
+      "fr": "mobilité"
+    },
+    {
+      "ca": "descans",
+      "es": "descanso",
+      "en": "rest & homecare",
+      "fr": "repos & confort"
+    },
+    {
+      "ca": "bany",
+      "es": "baño",
+      "en": "bathroom safety",
+      "fr": "salle de bain"
+    },
+    {
+      "ca": "scooters",
+      "es": "scooters",
+      "en": "mobility scooters",
+      "fr": "scooters électriques"
+    },
+    {
+      "ca": "scooter elèctric",
+      "es": "scooter eléctrico",
+      "en": "electric mobility scooter",
+      "fr": "scooter électrique"
+    },
+    {
+      "ca": "scooter",
+      "es": "scooter",
+      "en": "mobility scooter",
+      "fr": "scooter"
+    },
+    {
       "ca": "crosses",
       "es": "muletas",
       "en": "crutches",
       "fr": "béquilles"
+    },
+    {
+      "ca": "crossa",
+      "es": "muleta",
+      "en": "crutch",
+      "fr": "béquille"
+    },
+    {
+      "ca": "bastons",
+      "es": "bastones",
+      "en": "walking canes",
+      "fr": "cannes"
+    },
+    {
+      "ca": "bastó",
+      "es": "bastón",
+      "en": "walking cane",
+      "fr": "canne"
+    },
+    {
+      "ca": "caminadors",
+      "es": "andadores",
+      "en": "walkers",
+      "fr": "déambulateurs"
     },
     {
       "ca": "caminador",
@@ -77,22 +417,196 @@
       "fr": "lit médicalisé articulé"
     },
     {
+      "ca": "llits medicalitzats",
+      "es": "camas medicalizadas",
+      "en": "hospital beds",
+      "fr": "lits médicalisés"
+    },
+    {
+      "ca": "llit elèctric",
+      "es": "cama eléctrica",
+      "en": "electric care bed",
+      "fr": "lit électrique médicalisé"
+    },
+    {
+      "ca": "llits",
+      "es": "camas",
+      "en": "medical beds",
+      "fr": "lits médicalisés"
+    },
+    {
+      "ca": "llit",
+      "es": "cama",
+      "en": "bed",
+      "fr": "lit"
+    },
+    {
+      "ca": "sobrematalàs",
+      "es": "sobrecolchón",
+      "en": "mattress overlay",
+      "fr": "surmatelas"
+    },
+    {
       "ca": "matalàs antiescares",
       "es": "colchón antiescaras",
       "en": "pressure-relief mattress",
       "fr": "matelas anti-escarres"
     },
     {
-      "ca": "grua de transferència",
-      "es": "grúa de transferencia",
+      "ca": "matalassos",
+      "es": "colchones",
+      "en": "pressure-relief mattresses",
+      "fr": "matelas anti-escarres"
+    },
+    {
+      "ca": "matalàs",
+      "es": "colchón",
+      "en": "mattress",
+      "fr": "matelas"
+    },
+    {
+      "ca": "grues",
+      "es": "grúas",
+      "en": "patient hoists",
+      "fr": "lève-personnes"
+    },
+    {
+      "ca": "grua",
+      "es": "grúa",
       "en": "patient hoist",
       "fr": "lève-personne"
     },
     {
-      "ca": "cadira de dutxa",
-      "es": "silla de ducha",
-      "en": "shower chair",
-      "fr": "chaise de douche"
+      "ca": "elevadors de bany",
+      "es": "elevadores de baño",
+      "en": "bath lifts",
+      "fr": "élévateurs de bain"
+    },
+    {
+      "ca": "elevadors",
+      "es": "elevadores",
+      "en": "lifts",
+      "fr": "élévateurs"
+    },
+    {
+      "ca": "elevador",
+      "es": "elevador",
+      "en": "lifter",
+      "fr": "élévateur"
+    },
+    {
+      "ca": "butaques",
+      "es": "butacas",
+      "en": "recliner armchairs",
+      "fr": "fauteuils releveurs"
+    },
+    {
+      "ca": "butaca",
+      "es": "butaca",
+      "en": "recliner armchair",
+      "fr": "fauteuil de repos"
+    },
+    {
+      "ca": "barres de recolzament",
+      "es": "barras de apoyo",
+      "en": "grab bars",
+      "fr": "barres d'appui"
+    },
+    {
+      "ca": "barra de recolzament",
+      "es": "barra de apoyo",
+      "en": "grab bar",
+      "fr": "barre d'appui"
+    },
+    {
+      "ca": "barres estriades",
+      "es": "barras estriadas",
+      "en": "fluted grab bars",
+      "fr": "barres d'appui rainurées"
+    },
+    {
+      "ca": "barra d'acer inoxidable",
+      "es": "barra de acero inoxidable",
+      "en": "stainless steel grab bar",
+      "fr": "barre d'appui en acier inoxydable"
+    },
+    {
+      "ca": "barres",
+      "es": "barras",
+      "en": "grab bars",
+      "fr": "barres d'appui"
+    },
+    {
+      "ca": "agafador de paret",
+      "es": "asidera de pared",
+      "en": "wall grab rail",
+      "fr": "poignée murale"
+    },
+    {
+      "ca": "barana abatible universal",
+      "es": "barandilla abatible universal",
+      "en": "universal folding bed rail",
+      "fr": "barrière de lit rabattable universelle"
+    },
+    {
+      "ca": "baranes",
+      "es": "barandillas",
+      "en": "bed rails",
+      "fr": "barrières de lit"
+    },
+    {
+      "ca": "taula de banyera",
+      "es": "tabla de bañera",
+      "en": "bath board",
+      "fr": "planche de bain"
+    },
+    {
+      "ca": "banqueta",
+      "es": "banqueta",
+      "en": "bath bench",
+      "fr": "tabouret de bain"
+    },
+    {
+      "ca": "tamboret",
+      "es": "taburete",
+      "en": "stool",
+      "fr": "tabouret"
+    },
+    {
+      "ca": "esterilla antilliscant",
+      "es": "alfombra antideslizante",
+      "en": "non-slip bath mat",
+      "fr": "tapis de bain antidérapant"
+    },
+    {
+      "ca": "tronc",
+      "es": "tronco",
+      "en": "trunk & spine",
+      "fr": "tronc et rachis"
+    },
+    {
+      "ca": "pediàtric",
+      "es": "pediátrico",
+      "en": "pediatric",
+      "fr": "pédiatrique"
+    },
+    {
+      "ca": "pediàtrica",
+      "es": "pediátrica",
+      "en": "pediatric",
+      "fr": "pédiatrique"
+    },
+    {
+      "ca": "plantilles",
+      "es": "plantillas",
+      "en": "orthotic insoles",
+      "fr": "semelles orthopédiques"
+    },
+    {
+      "ca": "coneixe'ns",
+      "es": "conócenos",
+      "en": "about us",
+      "fr": "à propos"
     },
     {
       "ca": "sedestació",
@@ -107,12 +621,6 @@
       "fr": "verticalisation"
     },
     {
-      "ca": "plantilles a mida",
-      "es": "plantillas a medida",
-      "en": "custom orthotic insoles",
-      "fr": "semelles orthopédiques sur mesure"
-    },
-    {
       "ca": "mastectomia",
       "es": "mastectomía",
       "en": "mastectomy",
@@ -125,22 +633,574 @@
       "fr": "pressothérapie"
     },
     {
-      "ca": "mobilitat",
-      "es": "movilidad",
-      "en": "mobility",
-      "fr": "mobilité"
+      "ca": "coixí viscoelàstic postural",
+      "es": "cojín viscoelástico postural",
+      "en": "postural viscoelastic cushion",
+      "fr": "coussin viscoélastique postural"
     },
     {
-      "ca": "descans",
-      "es": "descanso",
-      "en": "rest & homecare",
-      "fr": "repos & confort"
+      "ca": "coixí viscoelàstic anatòmic",
+      "es": "cojín viscoelástico anatómico",
+      "en": "anatomical viscoelastic cushion",
+      "fr": "coussin viscoélastique anatomique"
     },
     {
-      "ca": "bany",
-      "es": "baño",
-      "en": "bathroom safety",
-      "fr": "salle de bain"
+      "ca": "coixí amb falca pel coxis",
+      "es": "cojín cuña para coxis",
+      "en": "coccyx wedge cushion",
+      "fr": "coussin cale coccyx"
+    },
+    {
+      "ca": "coixí lumbar",
+      "es": "cojín lumbar",
+      "en": "lumbar support cushion",
+      "fr": "coussin lombaire"
+    },
+    {
+      "ca": "coixí amortidor oval",
+      "es": "cojín amortiguador oval",
+      "en": "oval pressure-relief ring cushion",
+      "fr": "coussin bouée ovale"
+    },
+    {
+      "ca": "coixins",
+      "es": "cojines",
+      "en": "cushions",
+      "fr": "coussins"
+    },
+    {
+      "ca": "coixí",
+      "es": "cojín",
+      "en": "cushion",
+      "fr": "coussin"
+    },
+    {
+      "ca": "respatllers",
+      "es": "respaldos",
+      "en": "backrests",
+      "fr": "dossiers"
+    },
+    {
+      "ca": "respatller",
+      "es": "respaldo",
+      "en": "backrest",
+      "fr": "dossier"
+    },
+    {
+      "ca": "reposapeus",
+      "es": "reposapiés",
+      "en": "footrests",
+      "fr": "repose-pieds"
+    },
+    {
+      "ca": "reposabraços",
+      "es": "reposabrazos",
+      "en": "armrests",
+      "fr": "accoudoirs"
+    },
+    {
+      "ca": "tauleta auxiliar",
+      "es": "mesita auxiliar",
+      "en": "overbed side table",
+      "fr": "table de lit inclinable"
+    },
+    {
+      "ca": "trapezi de paret",
+      "es": "trapecio de pared",
+      "en": "wall-mounted lifting pole",
+      "fr": "potence murale de lit"
+    },
+    {
+      "ca": "trapezi de sostre",
+      "es": "trapecio de techo",
+      "en": "ceiling-mounted lifting strap",
+      "fr": "potence de plafond"
+    },
+    {
+      "ca": "trapezi",
+      "es": "trapecio",
+      "en": "patient lifting pole",
+      "fr": "potence de lit"
+    },
+    {
+      "ca": "taloneres de xai",
+      "es": "taloneras de borreguito",
+      "en": "sheepskin heel protectors",
+      "fr": "talonnières en laine de mouton"
+    },
+    {
+      "ca": "botes de xai",
+      "es": "botas de borreguito",
+      "en": "sheepskin pressure-relief boots",
+      "fr": "chaussons anti-escarres en laine"
+    },
+    {
+      "ca": "bota de suspensió",
+      "es": "bota de suspensión",
+      "en": "heel suspension boot",
+      "fr": "botte de décharge du talon"
+    },
+    {
+      "ca": "talonera viscoelàstica",
+      "es": "talonera viscoelástica",
+      "en": "viscoelastic heel pad",
+      "fr": "talonnette viscoélastique"
+    },
+    {
+      "ca": "pastiller setmanal",
+      "es": "pastillero semanal",
+      "en": "weekly pill organizer",
+      "fr": "pilulier hebdomadaire"
+    },
+    {
+      "ca": "triturador de pastilles",
+      "es": "triturador de pastillas",
+      "en": "pill crusher",
+      "fr": "broyeur de comprimés"
+    },
+    {
+      "ca": "puja mitges",
+      "es": "sube medias",
+      "en": "stocking aid",
+      "fr": "enfile-bas"
+    },
+    {
+      "ca": "pintes i esponges",
+      "es": "peines y esponjas",
+      "en": "long-handled combs and sponges",
+      "fr": "peignes et éponges à long manche"
+    },
+    {
+      "ca": "calçador llarg",
+      "es": "calzador largo",
+      "en": "long shoehorn",
+      "fr": "chausse-pied long"
+    },
+    {
+      "ca": "pedaler",
+      "es": "pedalier",
+      "en": "pedal exerciser",
+      "fr": "pédalier de rééducation"
+    },
+    {
+      "ca": "pinces",
+      "es": "pinzas",
+      "en": "reaching aid",
+      "fr": "pince de préhension"
+    },
+    {
+      "ca": "coberts",
+      "es": "cubiertos",
+      "en": "adaptive cutlery",
+      "fr": "couverts ergonomiques"
+    },
+    {
+      "ca": "plats",
+      "es": "platos",
+      "en": "adaptive plates",
+      "fr": "assiettes ergonomiques"
+    },
+    {
+      "ca": "gots",
+      "es": "vasos",
+      "en": "adaptive drinking cups",
+      "fr": "verres ergonomiques"
+    },
+    {
+      "ca": "collarí cervical pediàtric",
+      "es": "collarín cervical pediátrico",
+      "en": "pediatric cervical collar",
+      "fr": "collier cervical pédiatrique"
+    },
+    {
+      "ca": "casc protector cranial",
+      "es": "casco protector craneal",
+      "en": "cranial protective helmet",
+      "fr": "casque de protection crânienne"
+    },
+    {
+      "ca": "immobilitzador de clavícula",
+      "es": "inmovilizador de clavícula",
+      "en": "clavicle brace",
+      "fr": "sangle claviculaire"
+    },
+    {
+      "ca": "immobilitzador de genoll",
+      "es": "inmovilizador de rodilla",
+      "en": "knee immobilizer",
+      "fr": "attelle d'immobilisation du genou"
+    },
+    {
+      "ca": "immobilitzador de colze",
+      "es": "inmovilizador de codo",
+      "en": "elbow immobilizer",
+      "fr": "attelle d'immobilisation du coude"
+    },
+    {
+      "ca": "cabestrell pediàtric",
+      "es": "cabestrillo pediátrico",
+      "en": "pediatric arm sling",
+      "fr": "écharpe de bras pédiatrique"
+    },
+    {
+      "ca": "cabestrell",
+      "es": "cabestrillo",
+      "en": "arm sling",
+      "fr": "écharpe de bras"
+    },
+    {
+      "ca": "braguer umbilical",
+      "es": "braguero umbilical",
+      "en": "umbilical hernia truss",
+      "fr": "bandage herniaire ombilical"
+    },
+    {
+      "ca": "genollera pediàtrica",
+      "es": "rodillera pediátrica",
+      "en": "pediatric knee brace",
+      "fr": "genouillère pédiatrique"
+    },
+    {
+      "ca": "genollera",
+      "es": "rodillera",
+      "en": "knee brace",
+      "fr": "genouillère"
+    },
+    {
+      "ca": "turmellera",
+      "es": "tobillera",
+      "en": "ankle brace",
+      "fr": "chevillère"
+    },
+    {
+      "ca": "colzera",
+      "es": "codera",
+      "en": "elbow brace",
+      "fr": "coudière"
+    },
+    {
+      "ca": "canellera",
+      "es": "muñequera",
+      "en": "wrist brace",
+      "fr": "attelle de poignet"
+    },
+    {
+      "ca": "ombrera",
+      "es": "hombrera",
+      "en": "shoulder support",
+      "fr": "épaulière"
+    },
+    {
+      "ca": "musclera",
+      "es": "muslera",
+      "en": "thigh support",
+      "fr": "cuissard"
+    },
+    {
+      "ca": "faixa",
+      "es": "faja",
+      "en": "lumbar support belt",
+      "fr": "ceinture lombaire"
+    },
+    {
+      "ca": "cotilla",
+      "es": "corsé",
+      "en": "spinal brace",
+      "fr": "corset lombaire"
+    },
+    {
+      "ca": "cotilles",
+      "es": "corsés",
+      "en": "spinal corsets",
+      "fr": "corsets orthopédiques"
+    },
+    {
+      "ca": "fèrula",
+      "es": "férula",
+      "en": "splint",
+      "fr": "attelle"
+    },
+    {
+      "ca": "fèrules",
+      "es": "férulas",
+      "en": "splints",
+      "fr": "attelles"
+    },
+    {
+      "ca": "arnès",
+      "es": "arnés",
+      "en": "harness",
+      "fr": "harnais"
+    },
+    {
+      "ca": "bandatge actiu",
+      "es": "vendaje activo",
+      "en": "active support",
+      "fr": "bandage actif"
+    },
+    {
+      "ca": "fibra de carboni",
+      "es": "fibra de carbono",
+      "en": "carbon fiber",
+      "fr": "fibre de carbone"
+    },
+    {
+      "ca": "acer inoxidable",
+      "es": "acero inoxidable",
+      "en": "stainless steel",
+      "fr": "acier inoxydable"
+    },
+    {
+      "ca": "alumini",
+      "es": "aluminio",
+      "en": "aluminum",
+      "fr": "aluminium"
+    },
+    {
+      "ca": "titani",
+      "es": "titanio",
+      "en": "titanium",
+      "fr": "titane"
+    },
+    {
+      "ca": "neoprè",
+      "es": "neopreno",
+      "en": "neoprene",
+      "fr": "néoprène"
+    },
+    {
+      "ca": "poliuretà",
+      "es": "poliuretano",
+      "en": "polyurethane",
+      "fr": "polyuréthane"
+    },
+    {
+      "ca": "silicona",
+      "es": "silicona",
+      "en": "silicone",
+      "fr": "silicone"
+    },
+    {
+      "ca": "viscoelàstica",
+      "es": "viscoelástica",
+      "en": "viscoelastic",
+      "fr": "viscoélastique"
+    },
+    {
+      "ca": "viscoelàstic",
+      "es": "viscoelástico",
+      "en": "viscoelastic",
+      "fr": "viscoélastique"
+    },
+    {
+      "ca": "bateria de liti",
+      "es": "batería de litio",
+      "en": "lithium battery",
+      "fr": "batterie au lithium"
+    },
+    {
+      "ca": "bateria de gel",
+      "es": "batería de gel",
+      "en": "gel battery",
+      "fr": "batterie gel"
+    },
+    {
+      "ca": "tracció posterior",
+      "es": "tracción trasera",
+      "en": "rear-wheel drive",
+      "fr": "traction arrière"
+    },
+    {
+      "ca": "tracció davantera",
+      "es": "tracción delantera",
+      "en": "front-wheel drive",
+      "fr": "traction avant"
+    },
+    {
+      "ca": "tracció central",
+      "es": "tracción central",
+      "en": "mid-wheel drive",
+      "fr": "traction centrale"
+    },
+    {
+      "ca": "regulable en alçada",
+      "es": "regulable en altura",
+      "en": "height-adjustable",
+      "fr": "réglable en hauteur"
+    },
+    {
+      "ca": "altura graduable",
+      "es": "altura regulable",
+      "en": "adjustable height",
+      "fr": "hauteur réglable"
+    },
+    {
+      "ca": "escares",
+      "es": "escaras",
+      "en": "pressure ulcers",
+      "fr": "escarres"
+    },
+    {
+      "ca": "úlceres per pressió",
+      "es": "úlceras por presión",
+      "en": "pressure ulcers",
+      "fr": "escarres"
+    },
+    {
+      "ca": "plegable",
+      "es": "plegable",
+      "en": "foldable",
+      "fr": "pliant"
+    },
+    {
+      "ca": "desmuntable",
+      "es": "desmontable",
+      "en": "dismountable",
+      "fr": "démontable"
+    },
+    {
+      "ca": "transpirable",
+      "es": "transpirable",
+      "en": "breathable",
+      "fr": "respirant"
+    },
+    {
+      "ca": "impermeable",
+      "es": "impermeable",
+      "en": "waterproof",
+      "fr": "imperméable"
+    },
+    {
+      "ca": "antilliscant",
+      "es": "antideslizante",
+      "en": "non-slip",
+      "fr": "antidérapant"
+    },
+    {
+      "ca": "ultralleuger",
+      "es": "ultraligero",
+      "en": "ultralight",
+      "fr": "ultraléger"
+    },
+    {
+      "ca": "ultralleugera",
+      "es": "ultraligera",
+      "en": "ultralight",
+      "fr": "ultralégère"
+    },
+    {
+      "ca": "lleuger",
+      "es": "ligero",
+      "en": "lightweight",
+      "fr": "léger"
+    },
+    {
+      "ca": "lleugera",
+      "es": "ligera",
+      "en": "lightweight",
+      "fr": "légère"
+    },
+    {
+      "ca": "peu diabètic",
+      "es": "pie diabético",
+      "en": "diabetic foot",
+      "fr": "pied diabétique"
+    },
+    {
+      "ca": "fascitis plantar",
+      "es": "fascitis plantar",
+      "en": "plantar fasciitis",
+      "fr": "fasciite plantaire"
+    },
+    {
+      "ca": "túnel carpià",
+      "es": "túnel carpiano",
+      "en": "carpal tunnel",
+      "fr": "canal carpien"
+    },
+    {
+      "ca": "epicondilitis",
+      "es": "epicondilitis",
+      "en": "epicondylitis",
+      "fr": "épicondylite"
+    },
+    {
+      "ca": "lumbàlgia",
+      "es": "lumbalgia",
+      "en": "low back pain",
+      "fr": "lombalgie"
+    },
+    {
+      "ca": "osteoporosi",
+      "es": "osteoporosis",
+      "en": "osteoporosis",
+      "fr": "ostéoporose"
+    },
+    {
+      "ca": "tendinitis",
+      "es": "tendinitis",
+      "en": "tendinitis",
+      "fr": "tendinite"
+    },
+    {
+      "ca": "artrosi",
+      "es": "artrosis",
+      "en": "osteoarthritis",
+      "fr": "arthrose"
+    },
+    {
+      "ca": "artritis",
+      "es": "artritis",
+      "en": "arthritis",
+      "fr": "arthrite"
+    },
+    {
+      "ca": "talla única",
+      "es": "talla única",
+      "en": "one size fits all",
+      "fr": "taille unique"
+    },
+    {
+      "ca": "talla universal",
+      "es": "talla universal",
+      "en": "universal size",
+      "fr": "taille universelle"
+    },
+    {
+      "ca": "genoll",
+      "es": "rodilla",
+      "en": "knee",
+      "fr": "genou"
+    },
+    {
+      "ca": "turmell",
+      "es": "tobillo",
+      "en": "ankle",
+      "fr": "cheville"
+    },
+    {
+      "ca": "colze",
+      "es": "codo",
+      "en": "elbow",
+      "fr": "coude"
+    },
+    {
+      "ca": "canell",
+      "es": "muñeca",
+      "en": "wrist",
+      "fr": "poignet"
+    },
+    {
+      "ca": "espatlla",
+      "es": "hombro",
+      "en": "shoulder",
+      "fr": "épaule"
+    },
+    {
+      "ca": "polze",
+      "es": "pulgar",
+      "en": "thumb",
+      "fr": "pouce"
     }
   ]
 }

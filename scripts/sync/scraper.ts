@@ -141,6 +141,13 @@ export function parseHomeCategories(html: string): ScrapedCategory[] {
   const seen = new Map<string, ScrapedCategory>();
   let order = 0;
 
+  const BLOCK_PARENT_MAP: Record<string, string> = {
+    'lofadva-block-2': '2',
+    'lofadva-block-3': '3',
+    'lofadva-block-4': '4',
+    'lofadva-block-5': '8',
+  };
+
   $('a[href]').each((_, el) => {
     const rawHref = $(el).attr('href');
     if (!rawHref) return;
@@ -151,7 +158,22 @@ export function parseHomeCategories(html: string): ScrapedCategory[] {
     const match = url.match(/\/ca\/(\d+)-([^/?#]+)$/);
     if (!match) return;
     const cmsId = match[1]!;
-    if (seen.has(cmsId)) return;
+
+    let parentCmsId: string | null = null;
+    for (const [cls, parentId] of Object.entries(BLOCK_PARENT_MAP)) {
+      if ($(el).closest(`.${cls}`).length > 0 && parentId !== cmsId) {
+        parentCmsId = parentId;
+        break;
+      }
+    }
+
+    if (seen.has(cmsId)) {
+      const existing = seen.get(cmsId)!;
+      if (!existing.parentCmsId && parentCmsId) {
+        existing.parentCmsId = parentCmsId;
+      }
+      return;
+    }
 
     const name = sanitizePlainText($(el).text()) || match[2]!.replace(/-/g, ' ');
     seen.set(cmsId, {
@@ -159,7 +181,7 @@ export function parseHomeCategories(html: string): ScrapedCategory[] {
       name,
       description: '',
       url,
-      parentCmsId: null,
+      parentCmsId,
       order: order++,
     });
   });
@@ -274,12 +296,51 @@ export function parseProductPage(
   };
 }
 
+function stripReadyScripts(input: string): string {
+  let out = input;
+  const markerRegex = /(?:\$|jQuery)\s*\(\s*document\s*\)\s*\.ready\s*\(/gi;
+  let match: RegExpExecArray | null;
+  while ((match = markerRegex.exec(out)) !== null) {
+    const start = match.index;
+    let idx = start + match[0].length;
+    let depth = 1;
+    while (idx < out.length && depth > 0) {
+      const ch = out[idx];
+      if (ch === '(') depth++;
+      else if (ch === ')') depth--;
+      idx++;
+    }
+    while (idx < out.length && (out[idx] === ';' || out[idx] === ' ' || out[idx] === '\t')) {
+      idx++;
+    }
+    out = out.slice(0, start) + ' ' + out.slice(idx);
+    markerRegex.lastIndex = 0;
+  }
+  return out;
+}
+
 export function cleanCmsBodyText(rawText: string, title: string): string {
-  let clean = rawText
-    // Remove inline CSS rules & JS snippets that PrestaShop CMS pages embed in text nodes
-    .replace(/\$\(document\)\.ready[\s\S]*?\}\s*\)\s*;?/gi, ' ')
-    .replace(/[a-z0-9#._-]+\s*\{[^}]*\}/gi, ' ')
-    .replace(/^(?:Inici|Inicio|Home|Accueil)\s*>\s*[^\n>]+/i, ' ')
+  let clean = stripReadyScripts(rawText)
+    // Remove inline CSS rules (must anchor on tag#id / tag.class / #id / .class so prose is untouched)
+    .replace(
+      /(?:^|\s|\})((?:[a-z][a-z0-9]*[#.][a-z0-9_-]+|[#.][a-z0-9_-]+)(?:\s+[a-z0-9#._,:>-]+){0,4}\s*\{[^}]*\})/gi,
+      ' '
+    )
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (title) {
+    const escapedTitle = title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    clean = clean
+      .replace(
+        new RegExp(`^(?:Inici|Inicio|Home|Accueil)\\s*>\\s*${escapedTitle}(?=\\s|$)`, 'i'),
+        ' '
+      )
+      .trim();
+  }
+
+  clean = clean
+    .replace(/^(?:Inici|Inicio|Home|Accueil)\s*>\s*\S+(?=\s|$)/i, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 

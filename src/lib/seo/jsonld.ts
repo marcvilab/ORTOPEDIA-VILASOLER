@@ -1,12 +1,20 @@
 import { siteConfig } from '@/config/site';
-import { Locale, Product } from '@/lib/catalog/schema';
+import { ClinicalService, LOCALES, Locale, Product } from '@/lib/catalog/schema';
+import { formatLocalizedUrl, isTrailingSlashEnabled } from './metadata';
+
+function withOptionalTrailingSlash(url: string, trailingSlash = isTrailingSlashEnabled()): string {
+  if (!trailingSlash) return url;
+  if (/[?#]/.test(url)) return url;
+  return url.endsWith('/') ? url : `${url}/`;
+}
 
 export function buildMedicalBusinessJsonLd(baseUrl: string) {
+  const cleanBase = baseUrl.replace(/\/$/, '');
   return {
     '@context': 'https://schema.org',
     '@type': 'MedicalBusiness',
     name: siteConfig.brandName,
-    url: baseUrl,
+    url: cleanBase,
     telephone: '+34972208445',
     email: siteConfig.contact.email,
     foundingDate: String(siteConfig.foundedYear),
@@ -22,6 +30,7 @@ export function buildMedicalBusinessJsonLd(baseUrl: string) {
       '@type': 'AdministrativeArea',
       name: 'Girona i Catalunya',
     },
+    availableLanguage: [...LOCALES],
     medicalSpecialty: 'Orthopedic',
   };
 }
@@ -31,14 +40,15 @@ export function buildProductJsonLd(
   locale: Locale,
   baseUrl: string
 ) {
+  const cleanBase = baseUrl.replace(/\/$/, '');
   const jsonLd: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name[locale],
     description: product.shortDescription[locale] || product.description[locale],
-    url: `${baseUrl}/${locale}/producte/${product.slugs[locale]}`,
+    url: formatLocalizedUrl(cleanBase, locale, `/producte/${product.slugs[locale]}`),
     image: product.images.map((img) =>
-      img.url.startsWith('http') ? img.url : `${baseUrl}${img.url}`
+      img.url.startsWith('http') ? img.url : `${cleanBase}${img.url}`
     ),
   };
 
@@ -67,6 +77,75 @@ export function buildProductJsonLd(
   return jsonLd;
 }
 
+export function buildServiceJsonLd(
+  service: ClinicalService,
+  locale: Locale,
+  baseUrl: string
+) {
+  const cleanBase = baseUrl.replace(/\/$/, '');
+  const pageUrl = formatLocalizedUrl(cleanBase, locale, '/serveis');
+  const serviceUrl = `${pageUrl}#${service.id}`;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': serviceUrl,
+    name: service.title[locale],
+    serviceType: service.title[locale],
+    description: service.summary[locale] || service.body[locale],
+    url: serviceUrl,
+    category: 'Orthopedic Care',
+    provider: {
+      '@type': 'MedicalBusiness',
+      name: siteConfig.brandName,
+      url: cleanBase,
+      telephone: '+34972208445',
+      email: siteConfig.contact.email,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: siteConfig.address.street,
+        postalCode: siteConfig.address.postalCode,
+        addressLocality: siteConfig.address.city,
+        addressRegion: siteConfig.address.region,
+        addressCountry: siteConfig.address.country,
+      },
+    },
+    areaServed: {
+      '@type': 'AdministrativeArea',
+      name: 'Girona i Catalunya',
+    },
+    availableLanguage: [...LOCALES],
+  };
+}
+
+export function buildServicesJsonLd(
+  services: ClinicalService[],
+  locale: Locale,
+  baseUrl: string
+) {
+  const cleanBase = baseUrl.replace(/\/$/, '');
+  const pageUrl = formatLocalizedUrl(cleanBase, locale, '/serveis');
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    url: pageUrl,
+    numberOfItems: services.length,
+    itemListElement: services.map((service, idx) => {
+      const { '@context': _ctx, ...serviceEntity } = buildServiceJsonLd(
+        service,
+        locale,
+        cleanBase
+      );
+      return {
+        '@type': 'ListItem',
+        position: idx + 1,
+        item: serviceEntity,
+      };
+    }),
+  };
+}
+
 export function buildBreadcrumbJsonLd(
   items: Array<{ name: string; url: string }>
 ) {
@@ -77,7 +156,25 @@ export function buildBreadcrumbJsonLd(
       '@type': 'ListItem',
       position: idx + 1,
       name: item.name,
-      item: item.url,
+      item: withOptionalTrailingSlash(item.url),
     })),
   };
 }
+
+export function buildFaqJsonLd(
+  faqs: Array<{ question: string; answer: string }>
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
