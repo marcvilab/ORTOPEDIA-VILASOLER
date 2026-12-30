@@ -178,3 +178,60 @@ export function buildFaqJsonLd(
   };
 }
 
+export function buildBlogJsonLd(
+  baseUrl: string,
+  locale: Locale,
+  title: string,
+  description: string
+) {
+  const cleanBase = baseUrl.replace(/\/$/, '');
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    name: title,
+    description,
+    url: formatLocalizedUrl(cleanBase, locale, '/novetats'),
+    inLanguage: locale,
+    publisher: {
+      '@type': 'MedicalBusiness',
+      name: siteConfig.brandName,
+      url: cleanBase,
+    },
+  };
+}
+
+export function buildArticleJsonLd(params: {
+  baseUrl: string;
+  locale: Locale;
+  slug: string;
+  title: string;
+  description: string;
+  publishedAt: string;
+  updatedAt?: string;
+  author: string;
+}) {
+  const cleanBase = params.baseUrl.replace(/\/$/, '');
+  const url = formatLocalizedUrl(cleanBase, params.locale, `/novetats/${params.slug}`);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: params.title,
+    description: params.description,
+    url,
+    mainEntityOfPage: url,
+    datePublished: params.publishedAt,
+    dateModified: params.updatedAt || params.publishedAt,
+    inLanguage: params.locale,
+    author: {
+      '@type': 'Organization',
+      name: params.author,
+    },
+    publisher: {
+      '@type': 'MedicalBusiness',
+      name: siteConfig.brandName,
+      url: cleanBase,
+    },
+  };
+}
+
+

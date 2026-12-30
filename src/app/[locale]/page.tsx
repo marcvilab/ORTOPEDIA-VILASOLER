@@ -16,6 +16,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Image from 'next/image';
 import Link from 'next/link';
 import { FaqSection } from '@/components/FaqSection';
+import { LatestNewsSection } from '@/components/LatestNewsSection';
 import { NeedFinder } from '@/components/NeedFinder';
 import { siteConfig } from '@/config/site';
 import {
@@ -641,6 +642,9 @@ export default async function HomePage({
           </div>
         </div>
       </section>
+
+      {/* Latest weekly orthopedic sector news */}
+      <LatestNewsSection locale={loc} />
 
       {/* Clinical FAQ accordion with FAQPage JSON-LD */}
       <FaqSection />

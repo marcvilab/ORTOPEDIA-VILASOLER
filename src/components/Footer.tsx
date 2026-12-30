@@ -20,6 +20,7 @@ export function Footer() {
     { href: `/${locale}`, label: tn('home') },
     { href: `/${locale}/cataleg`, label: tn('catalog') },
     { href: `/${locale}/serveis`, label: tn('services') },
+    { href: `/${locale}/novetats`, label: tn('news') },
     { href: `/${locale}/nosaltres`, label: tn('about') },
     { href: `/${locale}/contacte`, label: tn('contact') },
   ];

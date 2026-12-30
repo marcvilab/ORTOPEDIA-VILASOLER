@@ -13,7 +13,8 @@
     "mainAria": "Navegación principal",
     "mobileAria": "Navegación móvil",
     "openMenu": "Abrir menú de navegación",
-    "closeMenu": "Cerrar menú de navegación"
+    "closeMenu": "Cerrar menú de navegación",
+    "news": "Novedades"
   },
   "theme": {
     "toggleLabel": "Cambiar tema claro/oscuro",
@@ -227,5 +228,33 @@
     "call": "Llamar",
     "catalog": "Catálogo",
     "appointment": "Cita"
+  },
+  "news": {
+    "badge": "Actualidad semanal",
+    "title": "Novedades del sector ortopédico",
+    "subtitle": "Artículos semanales sobre innovación técnica, movilidad, prevención, órtesis y guías prácticas para pacientes y cuidadores.",
+    "metaTitle": "Novedades del sector ortopédico | Ortopèdia Soler",
+    "metaDescription": "Actualidad semanal del sector ortopédico: tecnología CAD-CAM, prótesis, órtesis, movilidad y guías prácticas de Ortopèdia Soler.",
+    "filterAria": "Filtrar artículos por categoría",
+    "filterAll": "Todas",
+    "featuredBadge": "Destacado",
+    "readingTime": "{minutes} min de lectura",
+    "readMore": "Leer artículo",
+    "empty": "Todavía no hay artículos en esta categoría.",
+    "sourcesTitle": "Fuentes y referencias",
+    "backToList": "Volver a Novedades",
+    "askSpecialist": "Consultar a un especialista",
+    "relatedTitle": "También te puede interesar",
+    "homeBadge": "Actualidad",
+    "homeTitle": "Últimas novedades del sector",
+    "homeSubtitle": "Publicaciones semanales sobre tecnología ortopédica, movilidad y bienestar.",
+    "viewAll": "Ver todas las novedades",
+    "categories": {
+      "tecnologia": "Tecnología",
+      "ortesis": "Órtesis",
+      "mobilitat": "Movilidad",
+      "salut": "Salud",
+      "normativa": "Normativa"
+    }
   }
 }

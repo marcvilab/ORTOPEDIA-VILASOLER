@@ -34,6 +34,7 @@ export function Header() {
     { href: `/${locale}`, label: t('home'), matchExact: true },
     { href: `/${locale}/cataleg`, label: t('catalog'), alsoPrefix: `/${locale}/producte` },
     { href: `/${locale}/serveis`, label: t('services') },
+    { href: `/${locale}/novetats`, label: t('news') },
     { href: `/${locale}/nosaltres`, label: t('about') },
     { href: `/${locale}/contacte`, label: t('contact') },
   ];

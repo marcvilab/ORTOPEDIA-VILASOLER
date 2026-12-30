@@ -13,7 +13,8 @@
     "mainAria": "Navegació principal",
     "mobileAria": "Navegació mòbil",
     "openMenu": "Obrir menú de navegació",
-    "closeMenu": "Tancar menú de navegació"
+    "closeMenu": "Tancar menú de navegació",
+    "news": "Novetats"
   },
   "theme": {
     "toggleLabel": "Canviar tema clar/fosc",
@@ -227,5 +228,33 @@
     "call": "Trucar",
     "catalog": "Catàleg",
     "appointment": "Cita"
+  },
+  "news": {
+    "badge": "Actualitat setmanal",
+    "title": "Novetats del sector ortopèdic",
+    "subtitle": "Articles setmanals sobre innovació tècnica, mobilitat, prevenció, òrtesis i guies pràctiques per a pacients i cuidadors.",
+    "metaTitle": "Novetats del sector ortopèdic | Ortopèdia Soler",
+    "metaDescription": "Actualitat setmanal del sector ortopèdic: tecnologia CAD-CAM, pròtesis, òrtesis, mobilitat i guies pràctiques d’Ortopèdia Soler.",
+    "filterAria": "Filtrar articles per categoria",
+    "filterAll": "Totes",
+    "featuredBadge": "Destacat",
+    "readingTime": "{minutes} min de lectura",
+    "readMore": "Llegir article",
+    "empty": "Encara no hi ha articles en aquesta categoria.",
+    "sourcesTitle": "Fonts i referències",
+    "backToList": "Tornar a Novetats",
+    "askSpecialist": "Consultar un especialista",
+    "relatedTitle": "També et pot interessar",
+    "homeBadge": "Actualitat",
+    "homeTitle": "Últimes novetats del sector",
+    "homeSubtitle": "Publicacions setmanals sobre tecnologia ortopèdica, mobilitat i benestar.",
+    "viewAll": "Veure totes les novetats",
+    "categories": {
+      "tecnologia": "Tecnologia",
+      "ortesis": "Òrtesis",
+      "mobilitat": "Mobilitat",
+      "salut": "Salut",
+      "normativa": "Normativa"
+    }
   }
 }

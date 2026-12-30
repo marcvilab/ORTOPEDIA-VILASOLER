@@ -1,0 +1,115 @@
+[
+  {
+    "id": "news-2026-w53-cadcam-protesi",
+    "slugs": {
+      "ca": "protesi-intelligents-i-disseny-cad-cam-3d",
+      "es": "protesis-inteligentes-y-diseno-cad-cam-3d",
+      "en": "smart-prosthetics-and-3d-cad-cam-design",
+      "fr": "protheses-intelligentes-et-conception-cao-fao-3d"
+    },
+    "publishedAt": "2026-12-29",
+    "category": "tecnologia",
+    "readingMinutes": 4,
+    "author": "Equip tècnic d'Ortopèdia Soler",
+    "featured": true,
+    "title": {
+      "ca": "Pròtesis intel·ligents i disseny CAD-CAM 3D: què aporta al pacient",
+      "es": "Prótesis inteligentes y diseño CAD-CAM 3D: qué aporta al paciente",
+      "en": "Smart prosthetics and 3D CAD-CAM design: what it brings to patients",
+      "fr": "Prothèses intelligentes et conception CAO-FAO 3D : quels bénéfices pour le patient"
+    },
+    "excerpt": {
+      "ca": "Com l’escaneig digital i els sistemes de microprocessador transformen la precisió d’encaix, el confort i la seguretat en la marxa.",
+      "es": "Cómo el escaneo digital y los sistemas con microprocesador transforman la precisión de encaje, el confort y la seguridad en la marcha.",
+      "en": "How digital scanning and microprocessor systems are improving socket precision, comfort, and walking safety.",
+      "fr": "Comment le scan numérique et les systèmes à microprocesseur transforment la précision d’emboîture, le confort et la sécurité de la marche."
+    },
+    "body": {
+      "ca": [
+        "La digitalització del taller ortopèdic amb tecnologia CAD-CAM ha suposat un canvi profund respecte a la presa de motlles tradicional. L’escaneig 3D sense contacte permet registrar l’anatomia del pacient amb gran precisió, repetir mesures amb facilitat i conservar l’historial morfològic per a futures adaptacions.",
+        "En combinació amb la fresadora 3D, el tècnic ortopèdic pot ajustar zones de descàrrega i pressió de manera mil·limètrica abans de fabricar l’encaix o l’òrtesi definitiva. Això es tradueix en menys proves innecessàries i una adaptació més còmoda des del primer dia.",
+        "Paral·lelament, les pròtesis amb microprocessador i control electrònic de la fase de suport i balanceig ofereixen una resposta més natural en rampes, escales i superfícies irregulars, reduint la fatiga muscular i augmentant la confiança del pacient.",
+        "Tot i l’avenç tecnològic, l’èxit real continua depenent de la valoració clínica presencial, la rehabilitació coordinada i el seguiment periòdic per part d’un establiment sanitari especialitzat."
+      ],
+      "es": [
+        "La digitalización del taller ortopédico con tecnología CAD-CAM ha supuesto un cambio profundo respecto a la toma de moldes tradicional. El escaneo 3D sin contacto permite registrar la anatomía del paciente con gran precisión, repetir mediciones con facilidad y conservar el historial morfológico para futuras adaptaciones.",
+        "En combinación con la fresadora 3D, el técnico ortopédico puede ajustar zonas de descarga y presión de forma milimétrica antes de fabricar el encaje o la órtesis definitiva. Esto se traduce en menos pruebas innecesarias y una adaptación más cómoda desde el primer día.",
+        "En paralelo, las prótesis con microprocesador y control electrónico de la fase de apoyo y balanceo ofrecen una respuesta más natural en rampas, escaleras y superficies irregulares, reduciendo la fatiga muscular y aumentando la confianza del paciente.",
+        "A pesar del avance tecnológico, el éxito real sigue dependiendo de la valoración clínica presencial, la rehabilitación coordinada y el seguimiento periódico por parte de un establecimiento sanitario especializado."
+      ],
+      "en": [
+        "Digitalizing the orthopedic workshop with CAD-CAM technology represents a major step forward compared to traditional plaster casting. Contactless 3D scanning captures patient anatomy accurately, simplifies repeatable measurements, and keeps a digital record for future adjustments.",
+        "Combined with 3D milling, the prosthetist-orthotist can fine-tune pressure and relief zones to millimeter precision before producing the final socket or orthosis. That means fewer unnecessary fittings and better comfort from day one.",
+        "At the same time, microprocessor-controlled prosthetics adapt dynamically across ramps, stairs, and uneven terrain, lowering muscular fatigue and increasing stability and confidence while walking.",
+        "Even with modern technology, successful outcomes still rely on in-person clinical evaluation, coordinated rehabilitation, and regular follow-up at an authorized orthopedic center."
+      ],
+      "fr": [
+        "La numérisation de l’atelier orthopédique grâce à la technologie CAO-FAO marque une avancée majeure par rapport au moulage traditionnel. Le scan 3D sans contact enregistre l’anatomie avec précision, facilite les mesures répétables et conserve un historique pour les futurs ajustements.",
+        "Associé à la fraiseuse 3D, l’orthoprothésiste ajuste les zones d’appui et de décharge au millimètre près avant la fabrication finale de l’emboîture ou de l’orthèse. Le résultat : moins d’essayages superflus et un confort accru dès le premier jour.",
+        "En parallèle, les prothèses à microprocesseur offrent une réponse plus naturelle sur les pentes, escaliers et terrains irréguliers, réduisant la fatigue musculaire et renforçant la sécurité à la marche.",
+        "Malgré les progrès technologiques, la réussite repose toujours sur le bilan clinique en présentiel, la rééducation coordonnée et le suivi régulier au sein d’un établissement agréé."
+      ]
+    },
+    "tags": ["CAD-CAM", "Pròtesis", "Innovació"],
+    "sources": [
+      {
+        "label": "Ortopèdia Soler · Serveis tècnics",
+        "url": "https://www.ortopediasoler.cat/ca/"
+      }
+    ]
+  },
+  {
+    "id": "news-2026-w52-prevencio-caigudes",
+    "slugs": {
+      "ca": "guia-practica-adaptacio-llar-prevencio-caigudes",
+      "es": "guia-practica-adaptacion-hogar-prevencion-caidas",
+      "en": "practical-guide-home-adaptation-fall-prevention",
+      "fr": "guide-pratique-adaptation-domicile-prevention-chutes"
+    },
+    "publishedAt": "2026-12-22",
+    "category": "mobilitat",
+    "readingMinutes": 3,
+    "author": "Equip tècnic d'Ortopèdia Soler",
+    "featured": false,
+    "title": {
+      "ca": "Guia pràctica per adaptar la llar i prevenir caigudes",
+      "es": "Guía práctica para adaptar el hogar y prevenir caídas",
+      "en": "A practical guide to adapting the home and preventing falls",
+      "fr": "Guide pratique pour adapter le domicile et prévenir les chutes"
+    },
+    "excerpt": {
+      "ca": "Punts clau al bany, al dormitori i en els desplaçaments interiors per reforçar l’autonomia i la seguretat a casa.",
+      "es": "Puntos clave en el baño, el dormitorio y los desplazamientos interiores para reforzar la autonomía y la seguridad en casa.",
+      "en": "Key improvements in the bathroom, bedroom, and indoor walkways to boost independence and safety at home.",
+      "fr": "Points clés dans la salle de bain, la chambre et les déplacements intérieurs pour renforcer l’autonomie et la sécurité."
+    },
+    "body": {
+      "ca": [
+        "El bany i el dormitori són els espais on es concentren més riscos de relliscades i pèrdua d’equilibri. Mesures senzilles com instal·lar barres de suport ben ancorades, incorporar una cadira o tamboret de dutxa estable i utilitzar un elevador de WC amb recolzabraços redueixen dràsticament l’esforç diari.",
+        "Pel que fa a la mobilitat interior, revisar l’alçada correcta de bastons i caminadors, eliminar catifes soltes i assegurar una bona il·luminació nocturna són accions preventives d’alt impacte que afavoreixen una marxa més segura.",
+        "En situacions de recuperació o permanència prolongada al llit, combinar un llit articulat amb un matalàs antiescares adequat facilita les transferències, millora la postura i protegeix la pell del pacient i l’esquena de la persona cuidadora.",
+        "Abans de triar qualsevol ajuda tècnica, convé verificar les mides reals dels passadissos, portes i dutxa, i consultar un professional ortopèdic per assegurar la compatibilitat i l’ús correcte."
+      ],
+      "es": [
+        "El baño y el dormitorio son los espacios donde se concentran más riesgos de resbalones y pérdida de equilibrio. Medidas sencillas como instalar barras de apoyo bien ancladas, incorporar una silla o taburete de ducha estable y utilizar un elevador de WC con reposabrazos reducen drásticamente el esfuerzo diario.",
+        "En cuanto a la movilidad interior, revisar la altura correcta de bastones y andadores, retirar alfombras sueltas y asegurar una buena iluminación nocturna son acciones preventivas de alto impacto que favorecen una marcha más segura.",
+        "En situaciones de recuperación o permanencia prolongada en cama, combinar una cama articulada con un colchón antiescaras adecuado facilita las transferencias, mejora la postura y protege tanto la piel del paciente como la espalda de la persona cuidadora.",
+        "Antes de elegir cualquier ayuda técnica, conviene verificar las medidas reales de pasillos, puertas y ducha, y consultar a un profesional ortopédico para garantizar la compatibilidad y el uso correcto."
+      ],
+      "en": [
+        "The bathroom and bedroom are where most slips and balance-related risks occur. Practical steps such as properly anchored grab bars, a stable shower chair or stool, and a raised toilet seat with armrests significantly lower daily strain.",
+        "For indoor mobility, checking the proper height of canes and walkers, removing loose rugs, and ensuring good night lighting are high-impact preventive measures for safer walking.",
+        "During recovery or extended bed rest, pairing an adjustable bed with an appropriate anti-decubitus mattress simplifies transfers, improves posture, and protects both patient skin integrity and caregiver ergonomics.",
+        "Before selecting any assistive device, measure hallways, doorways, and shower spaces carefully and consult an orthopedic specialist to confirm proper fit and safe use."
+      ],
+      "fr": [
+        "La salle de bain et la chambre concentrent la majorité des risques de glissade et de perte d’équilibre. Des mesures simples comme des barres d’appui solidement fixées, une chaise de douche stable et un rehausseur WC avec accoudoirs réduisent fortement l’effort quotidien.",
+        "Pour la mobilité intérieure, vérifier la hauteur des cannes et déambulateurs, retirer les tapis glissants et assurer un bon éclairage nocturne favorisent des déplacements plus sûrs.",
+        "En période de convalescence ou d’alitement prolongé, associer un lit médicalisé à un matelas anti-escarres adapté facilite les transferts, améliore la posture et préserve la peau du patient ainsi que le dos de l’aidant.",
+        "Avant de choisir une aide technique, mesurez les couloirs, portes et espaces de douche et consultez un spécialiste orthopédique pour garantir un ajustement adapté."
+      ]
+    },
+    "tags": ["Mobilitat", "Bany segur", "Prevenció"],
+    "sources": []
+  }
+]

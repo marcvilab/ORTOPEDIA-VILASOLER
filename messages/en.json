@@ -13,7 +13,8 @@
     "mainAria": "Main navigation",
     "mobileAria": "Mobile navigation",
     "openMenu": "Open navigation menu",
-    "closeMenu": "Close navigation menu"
+    "closeMenu": "Close navigation menu",
+    "news": "News"
   },
   "theme": {
     "toggleLabel": "Toggle light/dark theme",
@@ -227,5 +228,33 @@
     "call": "Call",
     "catalog": "Catalog",
     "appointment": "Book"
+  },
+  "news": {
+    "badge": "Weekly updates",
+    "title": "Orthopedic sector news",
+    "subtitle": "Weekly articles on technical innovation, mobility, prevention, orthoses, and practical guides for patients and caregivers.",
+    "metaTitle": "Orthopedic sector news | Ortopèdia Soler",
+    "metaDescription": "Weekly news from the orthopedic sector: CAD-CAM technology, prosthetics, orthoses, mobility, and practical guides by Ortopèdia Soler.",
+    "filterAria": "Filter articles by category",
+    "filterAll": "All",
+    "featuredBadge": "Featured",
+    "readingTime": "{minutes} min read",
+    "readMore": "Read article",
+    "empty": "No articles in this category yet.",
+    "sourcesTitle": "Sources and references",
+    "backToList": "Back to News",
+    "askSpecialist": "Ask a specialist",
+    "relatedTitle": "You may also like",
+    "homeBadge": "Updates",
+    "homeTitle": "Latest sector news",
+    "homeSubtitle": "Weekly publications on orthopedic technology, mobility, and well-being.",
+    "viewAll": "View all news",
+    "categories": {
+      "tecnologia": "Technology",
+      "ortesis": "Orthoses",
+      "mobilitat": "Mobility",
+      "salut": "Health",
+      "normativa": "Regulations"
+    }
   }
 }
