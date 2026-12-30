@@ -59,7 +59,7 @@
       "name": "scooter",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/13-scooter",
-      "parentCmsId": null,
+      "parentCmsId": "2",
       "order": 6,
       "esUrl": "https://www.ortopediasoler.cat/es/13-scooter"
     },
@@ -68,7 +68,7 @@
       "name": "Cadira Rodes",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/14-cadira-rodes",
-      "parentCmsId": null,
+      "parentCmsId": "2",
       "order": 7,
       "esUrl": "https://www.ortopediasoler.cat/es/14-sillas-de-ruedas"
     },
@@ -77,7 +77,7 @@
       "name": "Cadira rodes elèctrica",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/15-cadira-rodes-electrica",
-      "parentCmsId": null,
+      "parentCmsId": "2",
       "order": 8,
       "esUrl": "https://www.ortopediasoler.cat/es/15-sillas-de-ruedas-electrica"
     },
@@ -86,7 +86,7 @@
       "name": "Cadira rodes infantil",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/16-cadira-rodes-infantil",
-      "parentCmsId": null,
+      "parentCmsId": "2",
       "order": 9,
       "esUrl": "https://www.ortopediasoler.cat/es/16-silla-de-ruedas-infantil"
     },
@@ -95,7 +95,7 @@
       "name": "Crosses i bastons",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/18-crosses-i-bastons",
-      "parentCmsId": null,
+      "parentCmsId": "2",
       "order": 10,
       "esUrl": "https://www.ortopediasoler.cat/es/18-muletas-y-bastones"
     },
@@ -104,7 +104,7 @@
       "name": "Accessoris",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/19-accessoris",
-      "parentCmsId": null,
+      "parentCmsId": "2",
       "order": 11,
       "esUrl": "https://www.ortopediasoler.cat/es/19-accesorios"
     },
@@ -113,7 +113,7 @@
       "name": "Llits",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/20-llits",
-      "parentCmsId": null,
+      "parentCmsId": "3",
       "order": 12,
       "esUrl": "https://www.ortopediasoler.cat/es/20-camas"
     },
@@ -122,7 +122,7 @@
       "name": "Matalassos",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/21-matalassos",
-      "parentCmsId": null,
+      "parentCmsId": "3",
       "order": 13,
       "esUrl": "https://www.ortopediasoler.cat/es/21-colchones"
     },
@@ -131,7 +131,7 @@
       "name": "Grues i elevadors",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/22-grues-i-elevadors",
-      "parentCmsId": null,
+      "parentCmsId": "3",
       "order": 14,
       "esUrl": "https://www.ortopediasoler.cat/es/22-gruas-y-elevadores"
     },
@@ -140,7 +140,7 @@
       "name": "Butaca",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/23-butaca",
-      "parentCmsId": null,
+      "parentCmsId": "3",
       "order": 15,
       "esUrl": "https://www.ortopediasoler.cat/es/23-butacas"
     },
@@ -149,7 +149,7 @@
       "name": "Accessoris",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/24-accessoris",
-      "parentCmsId": null,
+      "parentCmsId": "3",
       "order": 16,
       "esUrl": "https://www.ortopediasoler.cat/es/24-accesorios"
     },
@@ -158,7 +158,7 @@
       "name": "Cadira i seient de dutxa",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/25-cadira-i-seient-de-dutxa",
-      "parentCmsId": null,
+      "parentCmsId": "4",
       "order": 17,
       "esUrl": "https://www.ortopediasoler.cat/es/25-silla-i-asiento-de-ducha"
     },
@@ -167,7 +167,7 @@
       "name": "Seient i banqueta de banyera",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/26-seient-i-banqueta-de-banyera",
-      "parentCmsId": null,
+      "parentCmsId": "4",
       "order": 18,
       "esUrl": "https://www.ortopediasoler.cat/es/26-asiento-y-banqueta-de-banera-"
     },
@@ -176,7 +176,7 @@
       "name": "Ajudes vàter",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/27-ajudes-vater",
-      "parentCmsId": null,
+      "parentCmsId": "4",
       "order": 19,
       "esUrl": "https://www.ortopediasoler.cat/es/27-ayudas-wc"
     },
@@ -185,7 +185,7 @@
       "name": "Barres",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/28-barres",
-      "parentCmsId": null,
+      "parentCmsId": "4",
       "order": 20,
       "esUrl": "https://www.ortopediasoler.cat/es/28-barras"
     },
@@ -194,7 +194,7 @@
       "name": "Accessoris",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/29-accessoris",
-      "parentCmsId": null,
+      "parentCmsId": "4",
       "order": 21,
       "esUrl": "https://www.ortopediasoler.cat/es/29-accesorios"
     },
@@ -203,7 +203,7 @@
       "name": "Cadires WC",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/37-cadires-wc",
-      "parentCmsId": null,
+      "parentCmsId": "4",
       "order": 22,
       "esUrl": "https://www.ortopediasoler.cat/es/37-sillas-wc"
     },
@@ -212,7 +212,7 @@
       "name": "Extremitat superior",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/30-extremitat-superior",
-      "parentCmsId": null,
+      "parentCmsId": "8",
       "order": 23,
       "esUrl": "https://www.ortopediasoler.cat/es/30-extremidad-superior"
     },
@@ -221,7 +221,7 @@
       "name": "Extremidades inferiores",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/31-extremitat-inferior",
-      "parentCmsId": null,
+      "parentCmsId": "8",
       "order": 24,
       "esUrl": "https://www.ortopediasoler.cat/es/31-extremidad-inferior"
     },
@@ -230,7 +230,7 @@
       "name": "Tronc",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/32-tronc",
-      "parentCmsId": null,
+      "parentCmsId": "8",
       "order": 25,
       "esUrl": "https://www.ortopediasoler.cat/es/32-tronco"
     },
@@ -239,7 +239,7 @@
       "name": "Pediàtric",
       "description": "",
       "url": "https://www.ortopediasoler.cat/ca/41-pediatric",
-      "parentCmsId": null,
+      "parentCmsId": "8",
       "order": 26,
       "esUrl": "https://www.ortopediasoler.cat/es/41-pediatrico"
     }
@@ -4079,52 +4079,52 @@
       "urlCa": "https://www.ortopediasoler.cat/ca/content/6-protesis",
       "urlEs": "https://www.ortopediasoler.cat/es/content/6-protesis",
       "titleCa": "Pròtesis",
-      "summaryCa": "Inici>Pròtesis Pròtesis Quan per una malaltia o per un accident es perd una part del cos afectant al seu funcionament, es pot requerir la seva substitució per un component artificial que imita la forma i/o funció. Aquest…",
-      "bodyCa": "Inici>Pròtesis Pròtesis Quan per una malaltia o per un accident es perd una part del cos afectant al seu funcionament, es pot requerir la seva substitució per un component artificial que imita la forma i/o funció. Aquests substituts són les pròtesis. Per tant una pròtesi és una extensió artificial que substituteix o proveeix una part del cos que falta per diverses raons. El seu principal objectiu és substituir una part del cos que ha estat perduda per una amputació o que no existeix a causa d'agenèsia, complint les mateixes funcions de la part que falta. La tècnica de confecció d'una pròtesi no és generalitzada ja que per a cada cas seguim indicacions i criteris indiviudals. div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float:left; margin:0 10px 10px 0; border:2px solid #CCCCCC; } div#galcontainer{ display: inline-block; float: left; width: 280px; } $(document).ready(function(){ $(\"a.thumb\").click(function(){ var url = $(this).attr(\"href\"); $(\"#imatgegran\").fadeOut(\"slow\", function(){ $(\"#imatgegran\").attr(\"src\", url); }); $(\"#imatgegran\").fadeIn(\"slow\"); return false; }); }) PRÒTESIS EXTREMITAT INFERIOR A l’Ortopèdia Soler oferim una àmplia gamma de components per a protetitzacions d’amputacions de les extremitats. En el cas de les pròtesis d’extremitat inferior, fabriquem pròtesis exoesquelètiques, endoesquelètiques i estètiques; amb sistema convensional, o tecnologia CAD-CAM (pròtesis que es dissenyen per ordinador) o amb el sistema d’alineament Laser Posture. Els nostres tècnics estan certificats per Otto Bock, i per tant se’ns permet la protetizació amb sistemes C-leg i Genium. A més a més, disposem d’una àmplia gamma de genolls i adaptadors per a poder confeccionar la seva pròtesis. PRÒTESIS EXTREMITAT SUPERIORS A l’Ortopèdia Soler oferim una àmplia gamma de components per a protetitzacions d’amputacions de les extremitats. En el cas de les pròtesis d’extremitat superior, fabriquem pròtesis estètiques, mecàniques, i mioelèctriques. Els nostres tècnics estan certificats per Otto Bock en sistemes mioelèctrics."
+      "summaryCa": "Quan per una malaltia o per un accident es perd una part del cos afectant al seu funcionament, es pot requerir la seva substitució per un component artificial que imita la forma i/o funció. Aquests substituts són les prò…",
+      "bodyCa": "Quan per una malaltia o per un accident es perd una part del cos afectant al seu funcionament, es pot requerir la seva substitució per un component artificial que imita la forma i/o funció. Aquests substituts són les pròtesis. Per tant una pròtesi és una extensió artificial que substituteix o proveeix una part del cos que falta per diverses raons. El seu principal objectiu és substituir una part del cos que ha estat perduda per una amputació o que no existeix a causa d'agenèsia, complint les mateixes funcions de la part que falta. La tècnica de confecció d'una pròtesi no és generalitzada ja que per a cada cas seguim indicacions i criteris indiviudals. PRÒTESIS EXTREMITAT INFERIOR A l’Ortopèdia Soler oferim una àmplia gamma de components per a protetitzacions d’amputacions de les extremitats. En el cas de les pròtesis d’extremitat inferior, fabriquem pròtesis exoesquelètiques, endoesquelètiques i estètiques; amb sistema convensional, o tecnologia CAD-CAM (pròtesis que es dissenyen per ordinador) o amb el sistema d’alineament Laser Posture. Els nostres tècnics estan certificats per Otto Bock, i per tant se’ns permet la protetizació amb sistemes C-leg i Genium. A més a més, disposem d’una àmplia gamma de genolls i adaptadors per a poder confeccionar la seva pròtesis. PRÒTESIS EXTREMITAT SUPERIORS A l’Ortopèdia Soler oferim una àmplia gamma de components per a protetitzacions d’amputacions de les extremitats. En el cas de les pròtesis d’extremitat superior, fabriquem pròtesis estètiques, mecàniques, i mioelèctriques. Els nostres tècnics estan certificats per Otto Bock en sistemes mioelèctrics."
     },
     {
       "cmsId": "7",
       "urlCa": "https://www.ortopediasoler.cat/ca/content/7-ortesis",
       "urlEs": "https://www.ortopediasoler.cat/es/content/7-ortesis",
       "titleCa": "Òrtesis",
-      "summaryCa": "Inici>Òrtesis Òrtesis Una ortesi és un suport extern que, aplicat al cos, modifica els aspectes funcionals o estructurals del sistema neuromusclesquelètic. Les ortesis no reemplacen, sino que reforcen, corregeixen, estab…",
-      "bodyCa": "Inici>Òrtesis Òrtesis Una ortesi és un suport extern que, aplicat al cos, modifica els aspectes funcionals o estructurals del sistema neuromusclesquelètic. Les ortesis no reemplacen, sino que reforcen, corregeixen, estabilitzen i/o immobilitzen total o parcialment el membre afectat, per tal de recuperar les seves funcions. Nosaltres disposem d’una gran varietat d’ortesis actives, passives i compressives, amb una fabricació o adaptació personalitzada, tant per extremitat superior, inferior, columna, com per a infants. div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float:left; margin:0 10px 10px 0; border:2px solid #CCCCCC; } div#galcontainer{ display: inline-block; float: left; width: 280px; } $(document).ready(function(){ $(\"a.thumb\").click(function(){ var url = $(this).attr(\"href\"); $(\"#imatgegran\").fadeOut(\"slow\", function(){ $(\"#imatgegran\").attr(\"src\", url); }); $(\"#imatgegran\").fadeIn(\"slow\"); return false; }); }) ÒRTESIS EXTREMITAT INFERIOR També tenim una gamma molt diversa d’ortesis d’extremitat inferior com fèrules d’ajuda a la marxa, fèrules immobilitzadores i fèrules de correcció.A més, oferim antiequins nocturns; antiequins per a la marxa d’última generació, ortesis de genoll, ortesis de cama, ortesis de turmell, i aparells bitutors també d’última generació. COTILLES Disposem d’ortesis de columna com poden ser cotilles rígides amb tancament de cremallera o velcro, cotilles correctores, cotilles semirígides i espatlleres.A més a més, oferim una varietat d'ortesis cervicals."
+      "summaryCa": "Una ortesi és un suport extern que, aplicat al cos, modifica els aspectes funcionals o estructurals del sistema neuromusclesquelètic. Les ortesis no reemplacen, sino que reforcen, corregeixen, estabilitzen i/o immobilitz…",
+      "bodyCa": "Una ortesi és un suport extern que, aplicat al cos, modifica els aspectes funcionals o estructurals del sistema neuromusclesquelètic. Les ortesis no reemplacen, sino que reforcen, corregeixen, estabilitzen i/o immobilitzen total o parcialment el membre afectat, per tal de recuperar les seves funcions. Nosaltres disposem d’una gran varietat d’ortesis actives, passives i compressives, amb una fabricació o adaptació personalitzada, tant per extremitat superior, inferior, columna, com per a infants. ÒRTESIS EXTREMITAT INFERIOR També tenim una gamma molt diversa d’ortesis d’extremitat inferior com fèrules d’ajuda a la marxa, fèrules immobilitzadores i fèrules de correcció.A més, oferim antiequins nocturns; antiequins per a la marxa d’última generació, ortesis de genoll, ortesis de cama, ortesis de turmell, i aparells bitutors també d’última generació. COTILLES Disposem d’ortesis de columna com poden ser cotilles rígides amb tancament de cremallera o velcro, cotilles correctores, cotilles semirígides i espatlleres.A més a més, oferim una varietat d'ortesis cervicals."
     },
     {
       "cmsId": "10",
       "urlCa": "https://www.ortopediasoler.cat/ca/content/10-plantilles",
       "urlEs": "https://www.ortopediasoler.cat/es/content/10-plantillas",
       "titleCa": "Plantilles",
-      "summaryCa": "Inici>Plantilles INSOLER · Salut pels vostres peus div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float…",
-      "bodyCa": "Inici>Plantilles INSOLER · Salut pels vostres peus div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float:left; margin:0 10px 10px 0; border:2px solid #CCCCCC; } div#galcontainer{ display: inline-block; float: left; width: 280px; } $(document).ready(function(){ $(\"a.thumb\").click(function(){ var url = $(this).attr(\"href\"); $(\"#imatgegran\").fadeOut(\"slow\", function(){ $(\"#imatgegran\").attr(\"src\", url); }); $(\"#imatgegran\").fadeIn(\"slow\"); return false; }); }) INSOLER és el nou projecte d’Ortopèdia Soler, dedicat exclusivament a tot tipus de plantilles individualitzades. Es tracta d’un sistema integral per la fabricació de plantilles en 3D, amb la més alta tecnologia. A més a més, es tracta d’un centre especialitzat en el peu diabètic. Per tot això disposem de: - Plataforma baropodomètrica- Plantilles sensoritzades - Escàner 2D - Escàner 3D - Fresadora CAD-CAM - Sistema de filmació en vídeo INSOLER fabrica les plantilles individualitzades per cada pacient en el seu centre, controlant així tot el procés de fabricació, sense necessitat d’externalitzar cap servei. Aquest fet, l’hi permet oferir la màxima qualitat als seus clients en el menor temps possible. Les plantilles dissenyades amb tecnologia 2D i 3D són fabricades amb fresadores 3D, que permeten la combinació de materials amb diferents dureses, flexibilitats i absorcions, minimitzant l’ús dels adhesius i millorant el comportament dels materials, ja que no és necessari que s’exposin a temperatures elevades durant el procés de fabricació. La utilització de forros de pell amb curtició ecològica sense crom o certificats de no toxicitat, coles sense tuolè són garantia del nostre compromís amb els seus peus."
+      "summaryCa": "INSOLER · Salut pels vostres peus INSOLER és el nou projecte d’Ortopèdia Soler, dedicat exclusivament a tot tipus de plantilles individualitzades. Es tracta d’un sistema integral per la fabricació de plantilles en 3D, am…",
+      "bodyCa": "INSOLER · Salut pels vostres peus INSOLER és el nou projecte d’Ortopèdia Soler, dedicat exclusivament a tot tipus de plantilles individualitzades. Es tracta d’un sistema integral per la fabricació de plantilles en 3D, amb la més alta tecnologia. A més a més, es tracta d’un centre especialitzat en el peu diabètic. Per tot això disposem de: - Plataforma baropodomètrica- Plantilles sensoritzades - Escàner 2D - Escàner 3D - Fresadora CAD-CAM - Sistema de filmació en vídeo INSOLER fabrica les plantilles individualitzades per cada pacient en el seu centre, controlant així tot el procés de fabricació, sense necessitat d’externalitzar cap servei. Aquest fet, l’hi permet oferir la màxima qualitat als seus clients en el menor temps possible. Les plantilles dissenyades amb tecnologia 2D i 3D són fabricades amb fresadores 3D, que permeten la combinació de materials amb diferents dureses, flexibilitats i absorcions, minimitzant l’ús dels adhesius i millorant el comportament dels materials, ja que no és necessari que s’exposin a temperatures elevades durant el procés de fabricació. La utilització de forros de pell amb curtició ecològica sense crom o certificats de no toxicitat, coles sense tuolè són garantia del nostre compromís amb els seus peus."
     },
     {
       "cmsId": "8",
       "urlCa": "https://www.ortopediasoler.cat/ca/content/8-masectomia-i-presoterapia",
       "urlEs": "https://www.ortopediasoler.cat/es/content/8-masectomia-y-presoterapia",
       "titleCa": "Masectomia i presoteràpia",
-      "summaryCa": "Inici>Masectomia i presoteràpia Masectomia i presoteràpia div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li…",
-      "bodyCa": "Inici>Masectomia i presoteràpia Masectomia i presoteràpia div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float:left; margin:0 10px 10px 0; border:2px solid #CCCCCC; } div#galcontainer{ display: inline-block; float: left; width: 280px; } $(document).ready(function(){ $(\"a.thumb\").click(function(){ var url = $(this).attr(\"href\"); $(\"#imatgegran\").fadeOut(\"slow\", function(){ $(\"#imatgegran\").attr(\"src\", url); }); $(\"#imatgegran\").fadeIn(\"slow\"); return false; }); }) La masectomia és l'extirpació quirúrgica parcial o total de la mama. La pressoteràpia és un tractament mèdic que utilitza la pressió d'aire per a realitzar un drenatge limfàtic. Entre els seus beneficis es destaquen el tractament d'edemes, la correcció d'alteracions en el sistema circulatori i els tractaments per a cremades. També disposem de mitges terapèutiques que treballen comprimint el sistema venós. A través d’una compressió ben equilibrada, es fomenta el retorn sanguini. Per a obtenir l’adaptació terapèuticament idònia d’una mitja de compressió, és imprescindible prendre les mides amb precisió. Vegeu taula de mesures A l’Ortopèdia Soler podem fer peces compressives per a totes les parts del cos."
+      "summaryCa": "La masectomia és l'extirpació quirúrgica parcial o total de la mama. La pressoteràpia és un tractament mèdic que utilitza la pressió d'aire per a realitzar un drenatge limfàtic. Entre els seus beneficis es destaquen el t…",
+      "bodyCa": "La masectomia és l'extirpació quirúrgica parcial o total de la mama. La pressoteràpia és un tractament mèdic que utilitza la pressió d'aire per a realitzar un drenatge limfàtic. Entre els seus beneficis es destaquen el tractament d'edemes, la correcció d'alteracions en el sistema circulatori i els tractaments per a cremades. També disposem de mitges terapèutiques que treballen comprimint el sistema venós. A través d’una compressió ben equilibrada, es fomenta el retorn sanguini. Per a obtenir l’adaptació terapèuticament idònia d’una mitja de compressió, és imprescindible prendre les mides amb precisió. Vegeu taula de mesures A l’Ortopèdia Soler podem fer peces compressives per a totes les parts del cos."
     },
     {
       "cmsId": "9",
       "urlCa": "https://www.ortopediasoler.cat/ca/content/9-ortopedia-esportiva",
       "urlEs": "https://www.ortopediasoler.cat/es/content/9-ortopedia-deportiva",
       "titleCa": "Ortopèdia esportiva",
-      "summaryCa": "Inici>Ortopèdia esportiva Ortopèdia Esportiva div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float:left…",
-      "bodyCa": "Inici>Ortopèdia esportiva Ortopèdia Esportiva div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float:left; margin:0 10px 10px 0; border:2px solid #CCCCCC; } div#galcontainer{ display: inline-block; float: left; width: 280px; } $(document).ready(function(){ $(\"a.thumb\").click(function(){ var url = $(this).attr(\"href\"); $(\"#imatgegran\").fadeOut(\"slow\", function(){ $(\"#imatgegran\").attr(\"src\", url); }); $(\"#imatgegran\").fadeIn(\"slow\"); return false; }); }) La pràctica de l’esport requereix, moltes vegades, l’ús de productes que permetin un bon desenvolupament de l’activitat esportiva i evitin lesions. A l’Ortopèdia Soler et podem assessorar sobre la nostra amplia gamma de productes destinats a tot tipus d’esportistes. Disposem de diferents línees de productes segons el nivell de la pràctica esportiva: plantilles, canalleres, genolleres, turmelleres, colzeres, roba tèrmica, etc."
+      "summaryCa": "La pràctica de l’esport requereix, moltes vegades, l’ús de productes que permetin un bon desenvolupament de l’activitat esportiva i evitin lesions. A l’Ortopèdia Soler et podem assessorar sobre la nostra amplia gamma de…",
+      "bodyCa": "La pràctica de l’esport requereix, moltes vegades, l’ús de productes que permetin un bon desenvolupament de l’activitat esportiva i evitin lesions. A l’Ortopèdia Soler et podem assessorar sobre la nostra amplia gamma de productes destinats a tot tipus d’esportistes. Disposem de diferents línees de productes segons el nivell de la pràctica esportiva: plantilles, canalleres, genolleres, turmelleres, colzeres, roba tèrmica, etc."
     },
     {
       "cmsId": "11",
       "urlCa": "https://www.ortopediasoler.cat/ca/content/11-coneixe-ns",
       "urlEs": "https://www.ortopediasoler.cat/es/content/11-conocenos",
       "titleCa": "Coneixe'ns",
-      "summaryCa": "Inici>Coneixe'ns Qui som L’Ortopèdia Soler és una empresa familiar amb més de 50 anys d’experiència en el sector. El seu fundador va ser Narcís Soler Tomàs. Anys més tard, el seu fill i actual propietari, Joan Soler i Ga…",
-      "bodyCa": "Inici>Coneixe'ns Qui som L’Ortopèdia Soler és una empresa familiar amb més de 50 anys d’experiència en el sector. El seu fundador va ser Narcís Soler Tomàs. Anys més tard, el seu fill i actual propietari, Joan Soler i Galí va formar-se com a Tècnic Ortopeda i va començar a treballar a l’Ortopèdia Soler. Actualment, la tercera generació de la família també està treballant i estudiant el sector. L’Ortopèdia Soler compta amb una plantilla veterana d’experts que, a més de cuidar i satisfer les necessitats dels clients, visiten i ajuden als pacients a diversos hospitals, residències geriàtriques, etc. div#big_image{ width:256px; height:256px; border:2px solid #CCCCCC; } div#thumbs{ width:270px; } div#thumbs ul{ margin:10px 0 0 0; padding:0px; } div#thumbs ul li{ float:left; margin:0 10px 10px 0; border:2px solid #CCCCCC; } div#galcontainer{ display: inline-block; float: left; width: 280px; } $(document).ready(function(){ $(\"a.thumb\").click(function(){ var url = $(this).attr(\"href\"); $(\"#imatgegran\").fadeOut(\"slow\", function(){ $(\"#imatgegran\").attr(\"src\", url); }); $(\"#imatgegran\").fadeIn(\"slow\"); return false; }); }) RESPONSABILITAT SOCIAL CORPORATIVA Ajudar a la societat més desafavorida és un dels valors de l’empresa, exemple n’és la col·laboració de l’Ortopeda Joan Soler amb la ONG Gerds amb la qual va realitzar diversos viatges a Cuba. En un d’ells, van portar cadires usades i van ensenyar als disminuïts de Guantánamo (Cuba) a reciclar-les i adaptar-les pel seu correcte ús. En altres viatges a Cuba van col·laborar en la instal·lació d’una fàbrica per produir cadires de rodes per la gent d’allà, també van fer una conferència sobre noves tecnologies en l’Ortopèdia a la Universitat d’Holguín (Cuba). A més, van realitzar cursos específics per la protetització d’amputats d’extremitat inferior destinat als ortoprotesistes del Cuba radar, entitat que aglutina totes les Ortopèdies Cubanes. A mode d’exemple, també es pot destacar el material d’ajuda que es va enviar, des de l’Ortopèdia Soler, a Haití l’any 2010, quan va haver-hi el terratrèmol. Vegeu vídeo de TV3: http://www.tv3.cat/videos/196318685/Capacos-de-tot"
+      "summaryCa": "Qui som L’Ortopèdia Soler és una empresa familiar amb més de 50 anys d’experiència en el sector. El seu fundador va ser Narcís Soler Tomàs. Anys més tard, el seu fill i actual propietari, Joan Soler i Galí va formar-se c…",
+      "bodyCa": "Qui som L’Ortopèdia Soler és una empresa familiar amb més de 50 anys d’experiència en el sector. El seu fundador va ser Narcís Soler Tomàs. Anys més tard, el seu fill i actual propietari, Joan Soler i Galí va formar-se com a Tècnic Ortopeda i va començar a treballar a l’Ortopèdia Soler. Actualment, la tercera generació de la família també està treballant i estudiant el sector. L’Ortopèdia Soler compta amb una plantilla veterana d’experts que, a més de cuidar i satisfer les necessitats dels clients, visiten i ajuden als pacients a diversos hospitals, residències geriàtriques, etc. RESPONSABILITAT SOCIAL CORPORATIVA Ajudar a la societat més desafavorida és un dels valors de l’empresa, exemple n’és la col·laboració de l’Ortopeda Joan Soler amb la ONG Gerds amb la qual va realitzar diversos viatges a Cuba. En un d’ells, van portar cadires usades i van ensenyar als disminuïts de Guantánamo (Cuba) a reciclar-les i adaptar-les pel seu correcte ús. En altres viatges a Cuba van col·laborar en la instal·lació d’una fàbrica per produir cadires de rodes per la gent d’allà, també van fer una conferència sobre noves tecnologies en l’Ortopèdia a la Universitat d’Holguín (Cuba). A més, van realitzar cursos específics per la protetització d’amputats d’extremitat inferior destinat als ortoprotesistes del Cuba radar, entitat que aglutina totes les Ortopèdies Cubanes. A mode d’exemple, també es pot destacar el material d’ajuda que es va enviar, des de l’Ortopèdia Soler, a Haití l’any 2010, quan va haver-hi el terratrèmol. Vegeu vídeo de TV3: http://www.tv3.cat/videos/196318685/Capacos-de-tot"
     }
   ],
   "stats": {
-    "requests": 291,
+    "requests": 250,
     "errors": 0,
     "errorRatio": 0
   }
