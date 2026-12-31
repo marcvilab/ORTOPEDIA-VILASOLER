@@ -29,8 +29,14 @@ jobs:
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
           HEALTHCHECK_PING_URL: ${{ secrets.HEALTHCHECK_PING_URL }}
         run: npx tsx scripts/sync/run-sync.ts
-      - name: Validate generated catalog
-        run: npx tsx scripts/validate-data.ts
+      - name: Run typecheck and unit tests
+        run: |
+          npx tsc --noEmit
+          npx vitest run
+      - name: Validate generated catalog & links
+        run: |
+          npx tsx scripts/validate-data.ts
+          npx tsx scripts/check-links.ts
       - name: Commit updated data if changed
         run: |
           git config user.name "ortopedia-sync-bot"
