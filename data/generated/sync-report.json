@@ -1,14 +1,14 @@
 {
-  "runId": "2026-12-30T11-03-55-467Z",
-  "finishedAt": "2026-12-30T11:09:01.766Z",
+  "runId": "2026-12-31T11-25-15-999Z",
+  "finishedAt": "2026-12-31T11:30:21.335Z",
   "scrapeStats": {
-    "requests": 250,
+    "requests": 247,
     "errors": 0,
     "errorRatio": 0
   },
   "translationStats": {
     "charsTranslated": 0,
-    "cacheHits": 1455,
+    "cacheHits": 1431,
     "cacheMisses": 0
   },
   "counts": {

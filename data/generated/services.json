@@ -50,8 +50,8 @@
     ],
     "syncMeta": {
       "contentHash": "3bb04a5250452a094a31303cc55c228bc40d8b9f94aa9b7efde399869dc64cbe",
-      "lastSeenAt": "2026-12-30T11:09:01.766Z",
-      "lastChangedAt": "2026-12-30T11:09:01.766Z"
+      "lastSeenAt": "2026-12-31T11:30:21.335Z",
+      "lastChangedAt": "2026-12-31T11:30:21.335Z"
     },
     "translations": {
       "es": {
@@ -60,7 +60,7 @@
         "sourceHash": "2f327c609c7f90eb5efb22084b4d5c8f464330566d67fde78a87b9414d41747f",
         "glossaryVersion": "2.0.0",
         "provider": "origin-es",
-        "updatedAt": "2026-12-30T11:09:01.766Z",
+        "updatedAt": "2026-12-31T11:30:21.335Z",
         "reviewRequired": false
       },
       "en": {
@@ -134,8 +134,8 @@
     ],
     "syncMeta": {
       "contentHash": "d314df0fa32253ec84641c0ebb7170e28c9d59a56bb779c218eb606ffede4fab",
-      "lastSeenAt": "2026-12-30T11:09:01.766Z",
-      "lastChangedAt": "2026-12-30T11:09:01.766Z"
+      "lastSeenAt": "2026-12-31T11:30:21.335Z",
+      "lastChangedAt": "2026-12-31T11:30:21.335Z"
     },
     "translations": {
       "es": {
@@ -144,7 +144,7 @@
         "sourceHash": "8ec82209f44383339a1bb2885c33d2a6b8a84b0be61e808ab7c38efc11e13a15",
         "glossaryVersion": "2.0.0",
         "provider": "origin-es",
-        "updatedAt": "2026-12-30T11:09:01.766Z",
+        "updatedAt": "2026-12-31T11:30:21.335Z",
         "reviewRequired": false
       },
       "en": {
@@ -218,8 +218,8 @@
     ],
     "syncMeta": {
       "contentHash": "ff85eb21a80a496d530465cdf5e86167ed49852f2654933e07df0c47f4a1eb00",
-      "lastSeenAt": "2026-12-30T11:09:01.766Z",
-      "lastChangedAt": "2026-12-30T11:09:01.766Z"
+      "lastSeenAt": "2026-12-31T11:30:21.335Z",
+      "lastChangedAt": "2026-12-31T11:30:21.335Z"
     },
     "translations": {
       "es": {
@@ -228,7 +228,7 @@
         "sourceHash": "cf9a907442af6aa6f3bd77b04d0961442094e01d7399fb650a4149184f3d333b",
         "glossaryVersion": "2.0.0",
         "provider": "origin-es",
-        "updatedAt": "2026-12-30T11:09:01.766Z",
+        "updatedAt": "2026-12-31T11:30:21.335Z",
         "reviewRequired": false
       },
       "en": {
@@ -302,8 +302,8 @@
     ],
     "syncMeta": {
       "contentHash": "275c04cbca4984039e8f066caac76f6f95f5e76ab97a8498cd940a7b57b123e1",
-      "lastSeenAt": "2026-12-30T11:09:01.766Z",
-      "lastChangedAt": "2026-12-30T11:09:01.766Z"
+      "lastSeenAt": "2026-12-31T11:30:21.335Z",
+      "lastChangedAt": "2026-12-31T11:30:21.335Z"
     },
     "translations": {
       "es": {
@@ -312,7 +312,7 @@
         "sourceHash": "f98b61b3d971f72b472c7de10f9ecfd775ef762df981c2adc75d84fcb5257448",
         "glossaryVersion": "2.0.0",
         "provider": "origin-es",
-        "updatedAt": "2026-12-30T11:09:01.766Z",
+        "updatedAt": "2026-12-31T11:30:21.335Z",
         "reviewRequired": false
       },
       "en": {
@@ -380,8 +380,8 @@
     ],
     "syncMeta": {
       "contentHash": "f8add44721ca230b28895cf08252314bce3b61b4201ceeb162413e24f465553d",
-      "lastSeenAt": "2026-12-30T11:09:01.766Z",
-      "lastChangedAt": "2026-12-30T11:09:01.766Z"
+      "lastSeenAt": "2026-12-31T11:30:21.335Z",
+      "lastChangedAt": "2026-12-31T11:30:21.335Z"
     },
     "translations": {
       "es": {
@@ -390,7 +390,7 @@
         "sourceHash": "58eb861d9137efb17282c8b4d195d8f1b4d108c2f945b15f15382b59043cf023",
         "glossaryVersion": "2.0.0",
         "provider": "origin-es",
-        "updatedAt": "2026-12-30T11:09:01.766Z",
+        "updatedAt": "2026-12-31T11:30:21.335Z",
         "reviewRequired": false
       },
       "en": {
@@ -445,8 +445,8 @@
     "highlights": [],
     "syncMeta": {
       "contentHash": "b3d6f886b3d8bdbcdca7a842912b58e9c805ca28244c9154a649ec1a2ae5a0c3",
-      "lastSeenAt": "2026-12-30T11:09:01.766Z",
-      "lastChangedAt": "2026-12-30T11:09:01.766Z"
+      "lastSeenAt": "2026-12-31T11:30:21.335Z",
+      "lastChangedAt": "2026-12-31T11:30:21.335Z"
     },
     "translations": {
       "es": {
@@ -455,7 +455,7 @@
         "sourceHash": "67bcf579e03b4675cdc3ff9281147d1eba40fb80acf13094477524509ee3d76a",
         "glossaryVersion": "2.0.0",
         "provider": "origin-es",
-        "updatedAt": "2026-12-30T11:09:01.766Z",
+        "updatedAt": "2026-12-31T11:30:21.335Z",
         "reviewRequired": false
       },
       "en": {
