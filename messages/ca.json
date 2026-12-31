@@ -119,7 +119,19 @@
     "homeVisitsTitle": "Atenció a hospitals, residències i domicilis",
     "homeVisitsDesc": "Ens desplacem per fer preses de mides, adaptacions de cadires de rodes, llits articulats i seguiment ortoprotètic quan el pacient no pot venir al centre.",
     "ctaTitle": "Tens dubtes sobre un tractament o adaptació a mida?",
-    "ctaButton": "Contactar amb l'equip clínic"
+    "ctaButton": "Contactar amb l'equip clínic",
+    "paoBadge": "PAO CatSalut · Finançament públic amb prescripció",
+    "paoGuideBadge": "Establiment sanitari autoritzat E.4 Ortopèdies",
+    "paoGuideTitle": "Guia pràctica: Prestació Ortoprotètica (PAO) del CatSalut",
+    "paoGuideSubtitle": "Com tramitar a Girona les pròtesis, òrtesis i articles ortoprotètics finançats pel sistema públic de salut o mútues.",
+    "paoStep1Title": "1. Prescripció mèdica oficial (PAO)",
+    "paoStep1Desc": "El metge especialista de l’hospital o CAP emet el document oficial PAO amb el codi de l’article indicat.",
+    "paoStep2Title": "2. Validació i presa de mides a Girona",
+    "paoStep2Desc": "Porta el document PAO i la Targeta Sanitària (TSI) a Ortopèdia Soler per comprovar la cobertura i fer l’adaptació a mida.",
+    "paoStep3Title": "3. Tramitació, lliurament i seguiment",
+    "paoStep3Desc": "Gestionem la documentació aplicable (aportació reduïda o exempció segons el cas), fem la prova clínica i l’ajust definitiu.",
+    "paoCtaButton": "Consultar cobertura PAO o demanar cita",
+    "paoFaqLink": "Veure preguntes freqüents"
   },
   "about": {
     "title": "Qui som · Ortopèdia Soler Girona",
@@ -206,7 +218,10 @@
     "needCustomTitle": "Ortopèdia a mida",
     "needCustomDesc": "Pròtesis, plantilles CAD-CAM, cotilles i biomecànica.",
     "needSportTitle": "Esport i recuperació",
-    "needSportDesc": "Material de rehabilitació, suport articular i prevenció."
+    "needSportDesc": "Material de rehabilitació, suport articular i prevenció.",
+    "ctaTitle": "Necessites assessorament clínic personalitzat o informació sobre la prestació PAO CatSalut?",
+    "ctaAppointment": "Demanar cita clínica",
+    "ctaPaoGuide": "Guia PAO CatSalut"
   },
   "faq": {
     "badge": "Preguntes freqüents",
@@ -245,6 +260,11 @@
     "backToList": "Tornar a Novetats",
     "askSpecialist": "Consultar un especialista",
     "relatedTitle": "També et pot interessar",
+    "relatedSolutionsTitle": "Serveis clínics i solucions relacionades",
+    "ctaClinicalTitle": "Tens dubtes o necessites una valoració personalitzada?",
+    "ctaClinicalSubtitle": "El nostre equip ortoprotètic de Girona t’assessora en pròtesis, òrtesis, plantilles INSOLER i tràmits PAO CatSalut.",
+    "serviceLinkLabel": "Servei clínic",
+    "categoryLinkLabel": "Àrea del catàleg",
     "homeBadge": "Actualitat",
     "homeTitle": "Últimes novetats del sector",
     "homeSubtitle": "Publicacions setmanals sobre tecnologia ortopèdica, mobilitat i benestar.",

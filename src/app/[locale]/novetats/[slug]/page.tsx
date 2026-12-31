@@ -1,8 +1,10 @@
-import { ArrowLeft, ArrowRight, Calendar, Clock, ExternalLink, User } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, Clock, ExternalLink, Grid2x2, Phone, Stethoscope, User } from 'lucide-react';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { siteConfig } from '@/config/site';
+import { getCategories, getClinicalServices } from '@/lib/catalog/repository';
 import { LOCALES, Locale } from '@/lib/catalog/schema';
 import { getAllArticles, getArticleBySlug } from '@/lib/news/repository';
 import { getArticleSlug } from '@/lib/news/schema';
@@ -69,17 +71,25 @@ export default async function NewsArticlePage({
   const loc = locale as Locale;
   setRequestLocale(loc);
 
-  const [t, tn, article, allArticles] = await Promise.all([
+  const [t, tn, article, allArticles, allServices, allCategories] = await Promise.all([
     getTranslations('news'),
     getTranslations('nav'),
     getArticleBySlug(loc, slug),
     getAllArticles(),
+    getClinicalServices(),
+    getCategories(),
   ]);
 
   if (!article) {
     notFound();
   }
 
+  const relatedServices = allServices.filter((svc) =>
+    article.relatedServiceIds.includes(svc.id)
+  );
+  const relatedCategories = allCategories.filter((cat) =>
+    article.relatedCategoryIds.includes(cat.id)
+  );
   const related = allArticles.filter((a) => a.id !== article.id).slice(0, 2);
   const baseUrl = resolveSiteBaseUrl();
   const articleJsonLd = buildArticleJsonLd({
@@ -196,21 +206,103 @@ export default async function NewsArticlePage({
         )}
       </article>
 
-      <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
+      {(relatedServices.length > 0 || relatedCategories.length > 0) && (
+        <section
+          aria-labelledby="related-solutions-title"
+          className="mt-8 rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8"
+        >
+          <h2 id="related-solutions-title" className="text-lg font-extrabold text-[var(--fg)]">
+            {t('relatedSolutionsTitle')}
+          </h2>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            {relatedServices.map((svc) => (
+              <Link
+                key={svc.id}
+                href={`/${loc}/serveis#${svc.id}`}
+                className="clinical-card group flex items-center justify-between gap-3 rounded-2xl bg-[var(--bg)] p-4"
+              >
+                <div className="flex min-w-0 items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
+                    <Stethoscope className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <div className="min-w-0">
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-[var(--accent)]">
+                      {t('serviceLinkLabel')}
+                    </span>
+                    <span className="block truncate text-sm font-bold text-[var(--fg)] group-hover:text-[var(--accent)]">
+                      {svc.title[loc]}
+                    </span>
+                  </div>
+                </div>
+                <ArrowRight
+                  className="h-4 w-4 shrink-0 text-[var(--fg-muted)] transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--accent)]"
+                  aria-hidden="true"
+                />
+              </Link>
+            ))}
+            {relatedCategories.map((cat) => (
+              <Link
+                key={cat.id}
+                href={`/${loc}/cataleg?cat=${cat.id}`}
+                className="clinical-card group flex items-center justify-between gap-3 rounded-2xl bg-[var(--bg)] p-4"
+              >
+                <div className="flex min-w-0 items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
+                    <Grid2x2 className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <div className="min-w-0">
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-[var(--accent)]">
+                      {t('categoryLinkLabel')}
+                    </span>
+                    <span className="block truncate text-sm font-bold text-[var(--fg)] group-hover:text-[var(--accent)]">
+                      {cat.name[loc]}
+                    </span>
+                  </div>
+                </div>
+                <ArrowRight
+                  className="h-4 w-4 shrink-0 text-[var(--fg-muted)] transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--accent)]"
+                  aria-hidden="true"
+                />
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="mt-8 flex flex-col justify-between gap-5 rounded-3xl border border-[var(--accent-border)] bg-[var(--accent-soft)] p-6 sm:flex-row sm:items-center sm:p-8">
+        <div className="max-w-xl">
+          <h2 className="text-lg font-extrabold text-[var(--fg)] sm:text-xl">
+            {t('ctaClinicalTitle')}
+          </h2>
+          <p className="mt-1.5 text-sm leading-relaxed text-[var(--fg-muted)]">
+            {t('ctaClinicalSubtitle')}
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link
+            href={`/${loc}/contacte?product=${encodeURIComponent(article.title[loc])}`}
+            className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[var(--accent)] px-5 text-sm font-bold text-[var(--accent-fg)] transition hover:bg-[var(--accent-hover)]"
+          >
+            <span>{t('askSpecialist')}</span>
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+          <a
+            href={siteConfig.contact.phoneHref}
+            className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-sm font-bold text-[var(--fg)] transition hover:border-[var(--accent)] tabular-nums"
+          >
+            <Phone className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+            <span>{siteConfig.contact.phoneDisplay}</span>
+          </a>
+        </div>
+      </section>
+
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
         <Link
           href={`/${loc}/novetats`}
           className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-sm font-bold text-[var(--fg)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>{t('backToList')}</span>
-        </Link>
-
-        <Link
-          href={`/${loc}/contacte`}
-          className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[var(--accent)] px-5 text-sm font-bold text-[var(--accent-fg)] transition hover:bg-[var(--accent-hover)]"
-        >
-          <span>{t('askSpecialist')}</span>
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>
 

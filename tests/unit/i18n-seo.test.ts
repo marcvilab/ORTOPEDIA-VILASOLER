@@ -188,6 +188,8 @@ describe('SEO JSON-LD builders', () => {
 
     expect(result['@context']).toBe('https://schema.org');
     expect(result['@type']).toBe('MedicalBusiness');
+    expect(result['@id']).toBe(`${baseUrl}/#medical-business`);
+    expect(result.additionalType).toBe('https://schema.org/LocalBusiness');
     expect(result.name).toBe('Ortopèdia Soler');
     expect(result.url).toBe(baseUrl);
     expect(result.telephone).toBe('+34972208445');
@@ -202,6 +204,12 @@ describe('SEO JSON-LD builders', () => {
       addressRegion: 'Catalunya',
       addressCountry: 'ES',
     });
+    expect(result.geo).toEqual({
+      '@type': 'GeoCoordinates',
+      latitude: 41.9765,
+      longitude: 2.8168,
+    });
+    expect(result.knowsAbout).toContain('CatSalut PAO');
     expect(result.areaServed).toEqual({
       '@type': 'AdministrativeArea',
       name: 'Girona i Catalunya',

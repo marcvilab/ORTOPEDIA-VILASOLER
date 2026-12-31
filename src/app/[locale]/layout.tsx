@@ -10,9 +10,8 @@ import { Header } from '@/components/Header';
 import { MobileActionBar } from '@/components/MobileActionBar';
 import { routing } from '@/i18n/routing';
 import { Locale } from '@/lib/catalog/schema';
-import { getEnv } from '@/lib/env';
 import { buildMedicalBusinessJsonLd } from '@/lib/seo/jsonld';
-import { buildAlternates } from '@/lib/seo/metadata';
+import { buildAlternates, resolveSiteBaseUrl } from '@/lib/seo/metadata';
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -53,7 +52,7 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const baseUrl = getEnv().NEXT_PUBLIC_SITE_URL.replace(/\/$/, '');
+  const baseUrl = resolveSiteBaseUrl();
   const jsonLd = buildMedicalBusinessJsonLd(baseUrl);
 
   return (

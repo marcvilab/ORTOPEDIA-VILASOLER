@@ -119,7 +119,19 @@
     "homeVisitsTitle": "Interventions à l'hôpital, en résidence et à domicile",
     "homeVisitsDesc": "Nous nous déplaçons pour prendre les mesures, adapter les fauteuils roulants et lits médicalisés et assurer le suivi clinique lorsque le patient ne peut pas se déplacer.",
     "ctaTitle": "Des questions sur un appareillage ou une adaptation sur mesure ?",
-    "ctaButton": "Contacter l'équipe clinique"
+    "ctaButton": "Contacter l'équipe clinique",
+    "paoBadge": "PAO CatSalut · Prise en charge publique sur ordonnance",
+    "paoGuideBadge": "Établissement de santé agréé (E.4 Ortopedias)",
+    "paoGuideTitle": "Guide pratique : Prestation orthoprothétique (PAO) du CatSalut",
+    "paoGuideSubtitle": "Comment effectuer les démarches à Gérone pour les prothèses, orthèses et dispositifs pris en charge par CatSalut ou votre mutuelle.",
+    "paoStep1Title": "1. Ordonnance médicale officielle (PAO)",
+    "paoStep1Desc": "Votre médecin spécialiste à l’hôpital ou en centre de soins délivre la prescription officielle PAO.",
+    "paoStep2Title": "2. Validation et prise de mesures à Gérone",
+    "paoStep2Desc": "Apportez le document PAO et votre carte de santé (TSI) chez Ortopèdia Soler pour vérifier la prise en charge et prendre vos mesures.",
+    "paoStep3Title": "3. Démarches, délivrance et suivi",
+    "paoStep3Desc": "Nous vous accompagnons dans le dossier administratif, l’essayage clinique et l’ajustement final.",
+    "paoCtaButton": "Vérifier la prise en charge PAO",
+    "paoFaqLink": "Voir les questions fréquentes"
   },
   "about": {
     "title": "À propos · Ortopèdia Soler Gérone",
@@ -206,7 +218,10 @@
     "needCustomTitle": "Orthopédie sur mesure",
     "needCustomDesc": "Prothèses, semelles CAD-CAM, corsets et biomécanique.",
     "needSportTitle": "Sport et récupération",
-    "needSportDesc": "Matériel de rééducation, maintien articulaire et prévention."
+    "needSportDesc": "Matériel de rééducation, maintien articulaire et prévention.",
+    "ctaTitle": "Besoin d’un bilan clinique personnalisé ou d’informations sur la prise en charge PAO CatSalut ?",
+    "ctaAppointment": "Prendre rendez-vous",
+    "ctaPaoGuide": "Guide PAO CatSalut"
   },
   "faq": {
     "badge": "Questions fréquentes",
@@ -245,6 +260,11 @@
     "backToList": "Retour aux actualités",
     "askSpecialist": "Consulter un spécialiste",
     "relatedTitle": "À lire également",
+    "relatedSolutionsTitle": "Services cliniques et solutions associées",
+    "ctaClinicalTitle": "Des questions ou besoin d’une évaluation clinique personnalisée ?",
+    "ctaClinicalSubtitle": "Notre équipe orthoprothésique de Gérone vous conseille sur les prothèses, orthèses, semelles INSOLER et démarches PAO CatSalut.",
+    "serviceLinkLabel": "Service clinique",
+    "categoryLinkLabel": "Gamme du catalogue",
     "homeBadge": "Actualités",
     "homeTitle": "Dernières actualités du secteur",
     "homeSubtitle": "Publications hebdomadaires sur la technologie orthopédique, la mobilité et le bien-être.",

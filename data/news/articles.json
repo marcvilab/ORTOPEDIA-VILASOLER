@@ -56,7 +56,9 @@
         "label": "Ortopèdia Soler · Serveis tècnics",
         "url": "https://www.ortopediasoler.cat/ca/"
       }
-    ]
+    ],
+    "relatedServiceIds": ["svc-6", "svc-10", "svc-7"],
+    "relatedCategoryIds": ["cat-8", "cat-2"]
   },
   {
     "id": "news-2026-w52-prevencio-caigudes",
@@ -110,6 +112,8 @@
       ]
     },
     "tags": ["Mobilitat", "Bany segur", "Prevenció"],
-    "sources": []
+    "sources": [],
+    "relatedServiceIds": [],
+    "relatedCategoryIds": ["cat-4", "cat-2", "cat-3"]
   }
 ]

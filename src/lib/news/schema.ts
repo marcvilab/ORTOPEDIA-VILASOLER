@@ -44,6 +44,8 @@ export const NewsArticleSchema = z.object({
   body: LocalizedParagraphsSchema,
   tags: z.array(z.string().min(1)).default([]),
   sources: z.array(NewsSourceSchema).default([]),
+  relatedServiceIds: z.array(z.string().min(1)).default([]),
+  relatedCategoryIds: z.array(z.string().min(1)).default([]),
 });
 
 export type NewsArticle = z.infer<typeof NewsArticleSchema>;

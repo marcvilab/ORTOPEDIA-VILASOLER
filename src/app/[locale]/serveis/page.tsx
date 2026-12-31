@@ -5,6 +5,7 @@ import {
   CheckCircle2,
   ChevronRight,
   Cpu,
+  FileCheck2,
   Footprints,
   HeartPulse,
   Phone,
@@ -14,7 +15,7 @@ import {
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { siteConfig } from '@/config/site';
-import { getClinicalServices } from '@/lib/catalog/repository';
+import { getClinicalServices, getServiceOverrides } from '@/lib/catalog/repository';
 import { Locale } from '@/lib/catalog/schema';
 import { buildBreadcrumbJsonLd, buildServicesJsonLd } from '@/lib/seo/jsonld';
 import { buildAlternates, formatLocalizedUrl, resolveSiteBaseUrl } from '@/lib/seo/metadata';
@@ -147,11 +148,12 @@ export default async function ServicesPage({
   const loc = locale as Locale;
   setRequestLocale(loc);
 
-  const [t, tn] = await Promise.all([
+  const [t, tn, services, serviceOverrides] = await Promise.all([
     getTranslations('services'),
     getTranslations('nav'),
+    getClinicalServices(),
+    getServiceOverrides(),
   ]);
-  const services = await getClinicalServices();
   const clinicalServices = services.filter((svc) => svc.id !== 'svc-11');
 
   const baseUrl = resolveSiteBaseUrl();
@@ -253,6 +255,7 @@ export default async function ServicesPage({
           const Icon = getServiceIcon(svc.id);
           const rawBody = svc.body[loc] || svc.body.ca || svc.body.es;
           const sections = parseServiceBody(rawBody);
+          const hasPaoCoverage = serviceOverrides[svc.id]?.paoCatSalut === true;
 
           return (
             <article
@@ -269,6 +272,18 @@ export default async function ServicesPage({
                     {svc.title[loc]}
                   </h2>
                 </div>
+
+                {hasPaoCoverage && (
+                  <div className="mt-4">
+                    <a
+                      href="#pao-catsalut"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[var(--accent-border)] bg-[var(--accent-soft)] px-3 py-1 text-xs font-bold text-[var(--accent)] transition hover:bg-[var(--accent)] hover:text-[var(--accent-fg)]"
+                    >
+                      <FileCheck2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <span>{t('paoBadge')}</span>
+                    </a>
+                  </div>
+                )}
 
                 {svc.highlights.length > 0 && (
                   <ul className="mt-5 flex flex-wrap gap-2">
@@ -378,6 +393,74 @@ export default async function ServicesPage({
             </a>
           </div>
         </article>
+      </section>
+
+      {/* CatSalut PAO Practical Guide */}
+      <section
+        id="pao-catsalut"
+        aria-labelledby="pao-guide-title"
+        className="scroll-mt-28 rounded-3xl border border-[var(--accent-border)] bg-[var(--surface)] p-6 sm:p-10"
+      >
+        <div className="max-w-3xl">
+          <span className="inline-flex items-center gap-2 rounded-full bg-[var(--accent-soft)] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[var(--accent)]">
+            <FileCheck2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>{t('paoGuideBadge')}</span>
+          </span>
+          <h2
+            id="pao-guide-title"
+            className="mt-3 text-2xl font-extrabold tracking-tight text-[var(--fg)] sm:text-3xl"
+          >
+            {t('paoGuideTitle')}
+          </h2>
+          <p className="mt-2.5 text-sm leading-relaxed text-[var(--fg-muted)] sm:text-base">
+            {t('paoGuideSubtitle')}
+          </p>
+        </div>
+
+        <ol className="mt-7 grid gap-4 md:grid-cols-3">
+          <li className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-5">
+            <h3 className="text-sm font-extrabold text-[var(--fg)]">{t('paoStep1Title')}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-[var(--fg-muted)]">
+              {t('paoStep1Desc')}
+            </p>
+          </li>
+          <li className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-5">
+            <h3 className="text-sm font-extrabold text-[var(--fg)]">{t('paoStep2Title')}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-[var(--fg-muted)]">
+              {t('paoStep2Desc')}
+            </p>
+          </li>
+          <li className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-5">
+            <h3 className="text-sm font-extrabold text-[var(--fg)]">{t('paoStep3Title')}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-[var(--fg-muted)]">
+              {t('paoStep3Desc')}
+            </p>
+          </li>
+        </ol>
+
+        <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[var(--border)] pt-6">
+          <Link
+            href={`/${loc}/contacte?product=${encodeURIComponent('PAO CatSalut')}`}
+            className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[var(--accent)] px-5 text-sm font-bold text-[var(--accent-fg)] transition hover:bg-[var(--accent-hover)]"
+          >
+            <span>{t('paoCtaButton')}</span>
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+          <a
+            href={siteConfig.contact.phoneHref}
+            className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 text-sm font-bold text-[var(--fg)] transition hover:border-[var(--accent)] tabular-nums"
+          >
+            <Phone className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+            <span>{siteConfig.contact.phoneDisplay}</span>
+          </a>
+          <Link
+            href={`/${loc}#faq-section-title`}
+            className="inline-flex min-h-11 items-center gap-1.5 px-3 text-sm font-bold text-[var(--accent)] hover:underline"
+          >
+            <span>{t('paoFaqLink')}</span>
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>
       </section>
 
       {/* Bottom clinical CTA */}

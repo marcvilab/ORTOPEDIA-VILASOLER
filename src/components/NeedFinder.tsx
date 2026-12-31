@@ -6,6 +6,9 @@ import {
   ArrowRight,
   Bath,
   BedDouble,
+  CalendarCheck,
+  FileCheck2,
+  Phone,
   Search,
   ShieldCheck,
   Stethoscope,
@@ -14,6 +17,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { FormEvent, useState } from 'react';
+import { siteConfig } from '@/config/site';
 
 export function NeedFinder() {
   const locale = useLocale();
@@ -158,6 +162,35 @@ export function NeedFinder() {
               </Link>
             );
           })}
+        </div>
+
+        <div className="mt-8 flex flex-col justify-between gap-4 rounded-2xl border border-[var(--accent-border)] bg-[var(--accent-soft)] p-5 sm:flex-row sm:items-center sm:p-6">
+          <p className="text-sm font-bold text-[var(--fg)] sm:text-base">
+            {t('ctaTitle')}
+          </p>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <Link
+              href={`/${locale}/contacte`}
+              className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[var(--accent)] px-4 text-sm font-bold text-[var(--accent-fg)] transition hover:bg-[var(--accent-hover)]"
+            >
+              <CalendarCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>{t('ctaAppointment')}</span>
+            </Link>
+            <a
+              href={siteConfig.contact.phoneHref}
+              className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-sm font-bold text-[var(--fg)] transition hover:border-[var(--accent)] tabular-nums"
+            >
+              <Phone className="h-4 w-4 shrink-0 text-[var(--accent)]" aria-hidden="true" />
+              <span>{siteConfig.contact.phoneDisplay}</span>
+            </a>
+            <Link
+              href={`/${locale}/serveis#pao-catsalut`}
+              className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-sm font-bold text-[var(--fg)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
+            >
+              <FileCheck2 className="h-4 w-4 shrink-0 text-[var(--accent)]" aria-hidden="true" />
+              <span>{t('ctaPaoGuide')}</span>
+            </Link>
+          </div>
         </div>
       </div>
     </section>

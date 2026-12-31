@@ -119,7 +119,19 @@
     "homeVisitsTitle": "Hospital, care home, and home visits",
     "homeVisitsDesc": "Our team travels to take measurements, fit wheelchairs and medical beds, and provide ongoing clinical follow-up whenever visiting the clinic is not possible.",
     "ctaTitle": "Questions about a custom fitting or clinical treatment?",
-    "ctaButton": "Contact our clinical team"
+    "ctaButton": "Contact our clinical team",
+    "paoBadge": "CatSalut PAO · Public healthcare coverage with prescription",
+    "paoGuideBadge": "Authorized orthopedic health center (E.4 Ortopedias)",
+    "paoGuideTitle": "Practical guide: CatSalut Orthopedic & Prosthetic Benefit (PAO)",
+    "paoGuideSubtitle": "How to process CatSalut or private-insurer prescriptions for prostheses, orthoses, and orthopedic devices in Girona.",
+    "paoStep1Title": "1. Official medical prescription (PAO)",
+    "paoStep1Desc": "Your hospital or primary care specialist issues the official PAO prescription specifying the approved device code.",
+    "paoStep2Title": "2. Validation and fitting in Girona",
+    "paoStep2Desc": "Bring your PAO document and Catalan Health Card (TSI) to Ortopèdia Soler to confirm coverage and take custom measurements.",
+    "paoStep3Title": "3. Processing, delivery, and follow-up",
+    "paoStep3Desc": "We guide you through applicable co-pay or exemption paperwork and complete the clinical fitting and follow-up.",
+    "paoCtaButton": "Ask about PAO coverage or book",
+    "paoFaqLink": "View frequently asked questions"
   },
   "about": {
     "title": "About Us · Ortopèdia Soler Girona",
@@ -206,7 +218,10 @@
     "needCustomTitle": "Custom orthopedics",
     "needCustomDesc": "Prosthetics, CAD-CAM insoles, corsets, and biomechanics.",
     "needSportTitle": "Sport & recovery",
-    "needSportDesc": "Rehabilitation equipment, joint support, and injury prevention."
+    "needSportDesc": "Rehabilitation equipment, joint support, and injury prevention.",
+    "ctaTitle": "Need personalized clinical advice or guidance on CatSalut (PAO) public coverage?",
+    "ctaAppointment": "Book clinical appointment",
+    "ctaPaoGuide": "PAO CatSalut guide"
   },
   "faq": {
     "badge": "Frequently asked questions",
@@ -245,6 +260,11 @@
     "backToList": "Back to News",
     "askSpecialist": "Ask a specialist",
     "relatedTitle": "You may also like",
+    "relatedSolutionsTitle": "Related clinical services and solutions",
+    "ctaClinicalTitle": "Have questions or need a personalized clinical assessment?",
+    "ctaClinicalSubtitle": "Our Girona orthotic-prosthetic team advises you on prosthetics, orthoses, INSOLER insoles, and CatSalut PAO coverage.",
+    "serviceLinkLabel": "Clinical service",
+    "categoryLinkLabel": "Catalog area",
     "homeBadge": "Updates",
     "homeTitle": "Latest sector news",
     "homeSubtitle": "Weekly publications on orthopedic technology, mobility, and well-being.",

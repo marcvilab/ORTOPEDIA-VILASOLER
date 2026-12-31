@@ -3,11 +3,14 @@ import path from 'node:path';
 import {
   Category,
   CategorySchema,
+  ClinicalService,
+  ClinicalServiceSchema,
   Locale,
   LOCALES,
   Product,
   ProductSchema,
 } from '../src/lib/catalog/schema';
+import { NewsArticle, NewsCollectionSchema } from '../src/lib/news/schema';
 
 const VALID_SLUG_REGEX = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const VALID_ID_REGEX = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -18,6 +21,7 @@ const STATIC_ROUTES = [
   '',
   '/cataleg',
   '/serveis',
+  '/novetats',
   '/nosaltres',
   '/contacte',
   '/avis-legal',
@@ -268,6 +272,96 @@ export async function runLinkChecks(root = process.cwd()): Promise<CheckLinksRes
         if (activeOwner && activeOwner !== product.id) {
           errors.push(
             `Product ${product.id} [${locA}] legacySlug "${legacySlug}" collides with active product ${activeOwner}`
+          );
+        }
+      }
+    }
+  }
+
+  // 4. Validate news articles slugs, 4-locale reciprocity & relatedServiceIds/relatedCategoryIds
+  let services: ClinicalService[] = [];
+  let articles: NewsArticle[] = [];
+
+  try {
+    const servicesRaw = JSON.parse(
+      await fs.readFile(path.join(generatedDir, 'services.json'), 'utf8')
+    );
+    services = ClinicalServiceSchema.array().parse(servicesRaw);
+  } catch (err) {
+    errors.push(
+      `Failed to read or validate data/generated/services.json: ${
+        err instanceof Error ? err.message : String(err)
+      }`
+    );
+  }
+
+  try {
+    const newsPath = path.join(root, 'data', 'news', 'articles.json');
+    const newsRaw = JSON.parse(await fs.readFile(newsPath, 'utf8'));
+    articles = NewsCollectionSchema.parse(newsRaw);
+  } catch (err) {
+    errors.push(
+      `Failed to read or validate data/news/articles.json: ${
+        err instanceof Error ? err.message : String(err)
+      }`
+    );
+  }
+
+  const serviceIdSet = new Set(services.map((s) => s.id));
+  const categoryIdSet = new Set(categories.map((c) => c.id));
+  const newsSlugMap: Record<Locale, Map<string, string>> = {
+    ca: new Map(),
+    es: new Map(),
+    en: new Map(),
+    fr: new Map(),
+  };
+
+  for (const article of articles) {
+    for (const locale of LOCALES) {
+      const slug = article.slugs[locale];
+      const slugErr = validateSlug(slug);
+      if (slugErr) {
+        errors.push(`News ${article.id} [${locale}]: ${slugErr}`);
+      } else {
+        const existingId = newsSlugMap[locale].get(slug);
+        if (existingId && existingId !== article.id) {
+          errors.push(
+            `Duplicate news slug "${slug}" in locale "${locale}" (articles ${existingId} and ${article.id})`
+          );
+        }
+        newsSlugMap[locale].set(slug, article.id);
+
+        const articleUrl = `/${locale}/novetats/${slug}`;
+        internalUrlsChecked++;
+        const urlErr = validateInternalUrl(articleUrl);
+        if (urlErr) {
+          errors.push(`News ${article.id} [${locale}] URL error: ${urlErr}`);
+        }
+      }
+    }
+
+    for (const svcId of article.relatedServiceIds ?? []) {
+      if (!serviceIdSet.has(svcId)) {
+        errors.push(`News ${article.id} references unknown serviceId "${svcId}"`);
+      }
+    }
+    for (const catId of article.relatedCategoryIds ?? []) {
+      if (!categoryIdSet.has(catId)) {
+        errors.push(`News ${article.id} references unknown categoryId "${catId}"`);
+      }
+    }
+  }
+
+  for (const article of articles) {
+    for (const locA of LOCALES) {
+      for (const locB of LOCALES) {
+        if (locA === locB) continue;
+        reciprocalPairsChecked++;
+        const ownerA = newsSlugMap[locA].get(article.slugs[locA]);
+        const ownerB = newsSlugMap[locB].get(article.slugs[locB]);
+        if (ownerA !== article.id || ownerB !== article.id) {
+          errors.push(
+            `News ${article.id} failed slug reciprocity between "${locA}" and "${locB}"`
           );
         }
       }

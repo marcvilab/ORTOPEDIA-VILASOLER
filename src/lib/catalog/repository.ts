@@ -1,3 +1,4 @@
+import { z } from 'zod';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {
@@ -13,6 +14,16 @@ import {
 } from './schema';
 
 const GENERATED_DIR = path.join(process.cwd(), 'data', 'generated');
+const OVERRIDES_DIR = path.join(process.cwd(), 'data', 'overrides');
+
+const ServiceOverrideSchema = z.record(
+  z.string(),
+  z.object({
+    paoCatSalut: z.boolean().optional(),
+  })
+);
+
+export type ServiceOverridesMap = z.infer<typeof ServiceOverrideSchema>;
 
 async function readGeneratedJson<T>(filename: string): Promise<T | null> {
   try {
@@ -68,6 +79,18 @@ export async function getClinicalServices(): Promise<ClinicalService[]> {
   const data = await readGeneratedJson<unknown>('services.json');
   if (!data) return [];
   return ClinicalServiceSchema.array().parse(data);
+}
+
+export async function getServiceOverrides(): Promise<ServiceOverridesMap> {
+  try {
+    const raw = await fs.readFile(
+      path.join(OVERRIDES_DIR, 'services.overrides.json'),
+      'utf8'
+    );
+    return ServiceOverrideSchema.parse(JSON.parse(raw));
+  } catch {
+    return {};
+  }
 }
 
 export async function getSyncManifest(): Promise<SyncManifest | null> {

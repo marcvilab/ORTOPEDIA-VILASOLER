@@ -13,11 +13,14 @@ export function buildMedicalBusinessJsonLd(baseUrl: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'MedicalBusiness',
+    '@id': `${cleanBase}/#medical-business`,
+    additionalType: 'https://schema.org/LocalBusiness',
     name: siteConfig.brandName,
     url: cleanBase,
     telephone: '+34972208445',
     email: siteConfig.contact.email,
     foundingDate: String(siteConfig.foundedYear),
+    isAcceptingNewPatients: true,
     address: {
       '@type': 'PostalAddress',
       streetAddress: siteConfig.address.street,
@@ -26,12 +29,27 @@ export function buildMedicalBusinessJsonLd(baseUrl: string) {
       addressRegion: siteConfig.address.region,
       addressCountry: siteConfig.address.country,
     },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: siteConfig.address.geo.lat,
+      longitude: siteConfig.address.geo.lng,
+    },
+    hasMap: 'https://www.google.com/maps/search/?api=1&query=Bernat+Boades+15-17+17005+Girona',
     areaServed: {
       '@type': 'AdministrativeArea',
       name: 'Girona i Catalunya',
     },
     availableLanguage: [...LOCALES],
     medicalSpecialty: 'Orthopedic',
+    knowsAbout: [
+      'Prosthetics',
+      'Orthotics',
+      'CAD-CAM',
+      'INSOLER 3D Orthopedic Insoles',
+      'Diabetic Foot Care',
+      'CatSalut PAO',
+    ],
+    sameAs: [siteConfig.social.sourceSiteUrl],
   };
 }
 
