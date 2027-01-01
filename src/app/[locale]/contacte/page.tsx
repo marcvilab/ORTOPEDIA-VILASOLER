@@ -2,7 +2,7 @@ import { Clock, Mail, MapPin, Phone } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Suspense } from 'react';
 import { ContactForm } from '@/components/ContactForm';
-import { siteConfig } from '@/config/site';
+import { isConfirmedField, siteConfig } from '@/config/site';
 import { Locale } from '@/lib/catalog/schema';
 import { buildAlternates } from '@/lib/seo/metadata';
 
@@ -92,17 +92,19 @@ export default async function ContactPage({
             </div>
           </div>
 
-          <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
-            <div className="flex items-start gap-3">
-              <Clock className="mt-1 h-5 w-5 text-[var(--accent)]" />
-              <div>
-                <p className="text-sm font-bold text-[var(--fg)]">{t('hoursLabel')}</p>
-                <p className="mt-1 text-sm text-[var(--fg-muted)]">
-                  {siteConfig.contact.openingHours}
-                </p>
+          {isConfirmedField(siteConfig.contact.openingHours) && (
+            <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
+              <div className="flex items-start gap-3">
+                <Clock className="mt-1 h-5 w-5 text-[var(--accent)]" />
+                <div>
+                  <p className="text-sm font-bold text-[var(--fg)]">{t('hoursLabel')}</p>
+                  <p className="mt-1 text-sm text-[var(--fg-muted)]">
+                    {siteConfig.contact.openingHours}
+                  </p>
+                </div>
               </div>
             </div>
-          </div>
+          )}
         </div>
 
         <div className="lg:col-span-8">

@@ -1,4 +1,5 @@
 import type { Metadata, MetadataRoute } from 'next';
+import { siteConfig } from '@/config/site';
 import { LOCALES, Locale, Product } from '@/lib/catalog/schema';
 import { getEnv } from '@/lib/env';
 
@@ -16,6 +17,59 @@ export function resolveSiteBaseUrl(): string {
     return `${base}${basePath}`;
   }
   return base;
+}
+
+const OG_LOCALE_MAP: Record<Locale, string> = {
+  ca: 'ca_ES',
+  es: 'es_ES',
+  en: 'en_US',
+  fr: 'fr_FR',
+};
+
+export function buildRobotsMetadata(): NonNullable<Metadata['robots']> {
+  const indexingEnabled = getEnv().NEXT_PUBLIC_ENABLE_INDEXING === 'true';
+  return indexingEnabled
+    ? { index: true, follow: true }
+    : { index: false, follow: false };
+}
+
+export function buildOpenGraphMetadata(params: {
+  locale: Locale;
+  title: string;
+  description: string;
+  routePath?: string;
+}): {
+  openGraph: NonNullable<Metadata['openGraph']>;
+  twitter: NonNullable<Metadata['twitter']>;
+} {
+  const baseUrl = resolveSiteBaseUrl();
+  const url = formatLocalizedUrl(baseUrl, params.locale, params.routePath ?? '');
+  const ogImageUrl = `${baseUrl}/logo-ortopedia-soler.png`;
+
+  return {
+    openGraph: {
+      type: 'website',
+      siteName: siteConfig.brandName,
+      locale: OG_LOCALE_MAP[params.locale],
+      title: params.title,
+      description: params.description,
+      url,
+      images: [
+        {
+          url: ogImageUrl,
+          width: 215,
+          height: 71,
+          alt: siteConfig.brandName,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary',
+      title: params.title,
+      description: params.description,
+      images: [ogImageUrl],
+    },
+  };
 }
 
 export function formatLocalizedUrl(

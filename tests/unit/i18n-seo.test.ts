@@ -14,7 +14,10 @@ import {
   buildServiceJsonLd,
   buildServicesJsonLd,
 } from '../../src/lib/seo/jsonld';
+import { isConfirmedField } from '../../src/config/site';
 import {
+  buildOpenGraphMetadata,
+  buildRobotsMetadata,
   buildSitemapEntries,
   formatLocalizedUrl,
 } from '../../src/lib/seo/metadata';
@@ -473,5 +476,65 @@ describe('i18n message placeholder parity', () => {
         expect(phLoc, `Placeholder mismatch at ${loc}.${key}`).toEqual(phCa);
       }
     }
+  });
+});
+
+describe('Publication safety & AI/social metadata', () => {
+  afterEach(() => {
+    delete process.env.NEXT_PUBLIC_ENABLE_INDEXING;
+    delete process.env.NEXT_PUBLIC_SITE_URL;
+    delete process.env.NEXT_PUBLIC_BASE_PATH;
+    delete process.env.GITHUB_PAGES;
+  });
+
+  it('isConfirmedField filters out TBD placeholders and empty values', () => {
+    expect(isConfirmedField('TBD (Raó social oficial)')).toBe(false);
+    expect(isConfirmedField('  tbd ')).toBe(false);
+    expect(isConfirmedField('')).toBe(false);
+    expect(isConfirmedField(undefined)).toBe(false);
+    expect(isConfirmedField('972 20 84 45')).toBe(true);
+  });
+
+  it('buildRobotsMetadata defaults to noindex/nofollow unless NEXT_PUBLIC_ENABLE_INDEXING=true', () => {
+    delete process.env.NEXT_PUBLIC_ENABLE_INDEXING;
+    expect(buildRobotsMetadata()).toEqual({ index: false, follow: false });
+
+    process.env.NEXT_PUBLIC_ENABLE_INDEXING = 'false';
+    expect(buildRobotsMetadata()).toEqual({ index: false, follow: false });
+
+    process.env.NEXT_PUBLIC_ENABLE_INDEXING = 'true';
+    expect(buildRobotsMetadata()).toEqual({ index: true, follow: true });
+  });
+
+  it('buildOpenGraphMetadata produces valid Open Graph and Twitter metadata respecting basePath', () => {
+    process.env.GITHUB_PAGES = 'true';
+    process.env.NEXT_PUBLIC_SITE_URL = 'https://marcvilab.github.io';
+    process.env.NEXT_PUBLIC_BASE_PATH = '/ORTOPEDIA-VILASOLER';
+
+    const meta = buildOpenGraphMetadata({
+      locale: 'ca',
+      title: 'Ortopèdia Soler · Girona',
+      description: 'Ortopèdia tècnica a Girona',
+    });
+
+    expect(meta.openGraph).toMatchObject({
+      type: 'website',
+      siteName: 'Ortopèdia Soler',
+      locale: 'ca_ES',
+      url: 'https://marcvilab.github.io/ORTOPEDIA-VILASOLER/ca/',
+    });
+    expect(meta.twitter).toMatchObject({
+      card: 'summary',
+      title: 'Ortopèdia Soler · Girona',
+      images: ['https://marcvilab.github.io/ORTOPEDIA-VILASOLER/logo-ortopedia-soler.png'],
+    });
+  });
+
+  it('provides public/llms.txt without TBD placeholders', async () => {
+    const llmsPath = path.join(process.cwd(), 'public', 'llms.txt');
+    const content = await fs.readFile(llmsPath, 'utf8');
+    expect(content).toContain('Ortopèdia Soler');
+    expect(content).toContain('972 20 84 45');
+    expect(content.toUpperCase()).not.toContain('TBD');
   });
 });

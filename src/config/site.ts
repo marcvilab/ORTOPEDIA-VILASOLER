@@ -33,3 +33,7 @@ export const siteConfig = {
     sourceSiteUrl: 'https://www.ortopediasoler.cat/ca/',
   },
 } as const;
+
+export function isConfirmedField(value: string | undefined): value is string {
+  return Boolean(value && !value.trim().toUpperCase().startsWith('TBD'));
+}

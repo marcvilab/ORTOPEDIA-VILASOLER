@@ -11,7 +11,12 @@ import { MobileActionBar } from '@/components/MobileActionBar';
 import { routing } from '@/i18n/routing';
 import { Locale } from '@/lib/catalog/schema';
 import { buildMedicalBusinessJsonLd } from '@/lib/seo/jsonld';
-import { buildAlternates, resolveSiteBaseUrl } from '@/lib/seo/metadata';
+import {
+  buildAlternates,
+  buildOpenGraphMetadata,
+  buildRobotsMetadata,
+  resolveSiteBaseUrl,
+} from '@/lib/seo/metadata';
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -30,11 +35,16 @@ export async function generateMetadata({
   const { locale } = await params;
   const loc = (routing.locales.includes(locale as Locale) ? locale : 'ca') as Locale;
   const t = await getTranslations({ locale: loc, namespace: 'meta' });
+  const title = t('siteTitle');
+  const description = t('siteDescription');
+  const social = buildOpenGraphMetadata({ locale: loc, title, description });
 
   return {
-    title: t('siteTitle'),
-    description: t('siteDescription'),
+    title,
+    description,
+    robots: buildRobotsMetadata(),
     alternates: buildAlternates(loc, { ca: '', es: '', en: '', fr: '' }),
+    ...social,
   };
 }
 

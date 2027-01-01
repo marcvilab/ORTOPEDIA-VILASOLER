@@ -1,0 +1,25 @@
+# Ortopèdia Soler · Girona
+
+> Establiment sanitari d'ortopèdia tècnica a Girona (des de 1970, 3a generació familiar). Especialistes en pròtesis a mida (CAD-CAM, Laser Posture, certificació Otto Bock C-Leg, Genium i sistemes mioelèctrics), òrtesis personalitzades, plantilles 3D INSOLER, mobilitat, descans, bany segur, mastectomia/pressoteràpia i tramitació de la prestació ortoprotètica (PAO) del CatSalut.
+
+## Dades de contacte i ubicació
+
+- Adreça: Bernat Boades, 15 - 17, 17005 Girona, Catalunya (Espanya)
+- Telèfon: +34 972 20 84 45
+- Correu electrònic: comercial@ortopediasoler.cat
+- Acreditació sanitària: Establiment sanitari E.4 Ortopedias (RD 1277/2003 / Decret 203/2026)
+- Idiomes disponibles: Català (`ca`), Castellà (`es`), Anglès (`en`), Francès (`fr`)
+
+## Seccions principals
+
+- [Inici (Català)](/ca/): Presentació clínica, cercador per necessitat (NeedFinder), productes destacats, serveis, novetats i preguntes freqüents.
+- [Catàleg de productes](/ca/cataleg/): 196 productes en 27 categories (mobilitat, cadires de rodes, descans, llits articulats, bany segur, òrtesis, esport).
+- [Serveis Clínics i Guia PAO CatSalut](/ca/serveis/): Pròtesis, òrtesis, plantilles 3D INSOLER, mastectomia i pressoteràpia, ortopèdia esportiva, atenció a hospitals/residències/domicilis i guia en 3 passos de la prestació PAO del CatSalut.
+- [Novetats del sector](/ca/novetats/): Articles divulgatius i tècnics sobre tecnologia ortopèdica, CAD-CAM i prevenció de caigudes.
+- [Qui som](/ca/nosaltres/): Història familiar des de 1970, certificacions i compromís social.
+- [Contacte i cites](/ca/contacte/): Formulari de consulta, telèfon directe i mapa d'ubicació.
+
+## Notes clíniques i de compliment
+
+- La informació publicada té caràcter orientatiu i no substitueix la prescripció mèdica ni la valoració presencial d'un tècnic ortoprotètic.
+- El web no recull diagnòstics mèdics, historials clínics ni receptes mitjançant formularis en línia (minimització de dades RGPD art. 9).
